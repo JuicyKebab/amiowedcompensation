@@ -11,19 +11,23 @@ Jij verstuurt de mails zelf (geen verzending via Claude). Alle adressen hieronde
 
 **Geen targets (concurrenten/claim-firma's):** AirHelp, AirAdvisor, Flightright, Click2Refund, Autopilot, HeyGyro, tripbuffer, travelshifu, flightcompensationchecker, uncompromised.travel. Die verkopen zelf claims en linken niet naar een rivaal. Enkel nuttig als positioneringsreferentie.
 
-## Targetlijst (zelf contact + rel-check doen voor verzending)
+## Targetlijst (contact geverifieerd okt 2026 — rel-check nog zelf doen)
 
-| Site | Type | Waarom fit | Vraag | Contactpad |
-|---|---|---|---|---|
-| editorialge.com/best-flight-delay-compensation-apps/ | Roundup | "8 Best Flight Delay Compensation Apps" — expliciete lijst | Inclusion | editor-mail op /about of /contact |
-| thriftytraveler.com/guides/flights/eu261-compensation/ | Gids | Uitlegpagina zonder eigen tool | Embed of "tool you can use"-vermelding | redactie/auteur-byline |
-| thepointsguy.com/airline/guide-eu261-flight-compensation/ | Gids | Grote travel-autoriteit, EU261-gids, verkoopt geen claims | Embed of reader-tool-link | tips@/auteur (moeilijk, hoge waarde) |
-| travelinsurenow.com/flight-delay-compensation-guide.html | Gids | Reisverzekering-content, geen claim-firma | Embed | /contact |
-| legalshield.com/blog/know-your-rights-airline-passenger | Consumentenrecht-blog | Passagiersrechten-gids, niet-concurrerend | Reader-tool-link | blog/redactie-contact |
-| chasingwhereabouts.com/tools/flight-delay-compensation-calculator | Tool-pagina | Heeft al een tool-sectie | Kruislink/vermelding (eerst checken of concurrent) | /about |
-| govtschemes.org/flight-delay-compensation-2026/ | Info-artikel | Uitleg-/schema-pagina, geen tool | Reader-tool-link | /contact |
+Prioriteit: begin bij de twee HOOG-zekerheid directe adressen (TPG + Chasing Whereabouts). Laatste twee (editorialge, legalshield) = laag, overweeg te skippen.
+
+| # | Site / pagina | Type | Contact | Persoon | Personalisatie-haak | Zekerheid |
+|---|---|---|---|---|---|---|
+| 1 | thepointsguy.com/airline/guide-eu261-flight-compensation/ | Gids | caroline.tanner@thepointsguy.com (alt: tips@/questions@) | Caroline Tanner, news reporter | Artikel noemt dat VS-reizigers op Lufthansa vanuit EU ook recht hebben, zelfs bij aansluitingen bij andere maatschappijen | Hoog |
+| 2 | chasingwhereabouts.com/tools/flight-delay-compensation-calculator | Tool-pagina | collab@chasingwhereabouts.com (alt: contact@) | Sankalp Singh, founder (Frankfurt) | Zijn tool linkt door naar betaalde partners (Compensair/AirHelp, %-fee); die van jou niet | Hoog |
+| 3 | travelinsurenow.com/flight-delay-compensation-guide.html | Gids | hello@travelinsurenow.com | geen byline ("Now Travel"-netwerk) | Artikel noemt claimtermijnen per land (UK 3j, FR 5j, NL 6j) | Hoog |
+| 4 | govtschemes.org/flight-delay-compensation-2026/ | Info | editor@govtschemes.org (alt: news@) | "Sam" (geen achternaam) | Vergelijkt regimes EU261/UK261/APPR/VS; vraag EU261-detail aan te vullen met gratis checker | Midden |
+| 5 | thriftytraveler.com/guides/flights/eu261-compensation/ | Gids | geen email; contactformulier via footer (/contact gaf 404, pad zelf zoeken) | Peter Thornton, senior analyst | Artikel: collega wachtte 20+ weken op Air France-payout; + voorstel drempel 3u→5u | Midden |
+| 6 | editorialge.com/best-flight-delay-compensation-apps/ | Roundup | geen email bevestigd; /contact (JS-gated, handmatig verifiëren). Mogelijk PBN — voorzichtig | Sayed Haq (auteur) | Alle 8 tools in de lijst nemen 25-44% fee; die van jou is gratis | Laag |
+| 7 | legalshield.com/blog/know-your-rights-airline-passenger | Consumentenrecht | alleen generiek /contact (403 bij fetch); groot corporate, lage kans | onbevestigd | geen hard detail (403) | Laag |
 
 Uitbreiden: zoek verder op "flight delay compensation" + ("resources" OR "tools we recommend" OR "useful links"), en op reis/expat-blogs met een EU-vluchtgids. Mik op ~10 nieuwe/maand (cadans uit de directory-playbook).
+
+Live embed-URL (gedeployd, geverifieerd 200): pagina `https://amiowedcompensation.com/embed/`, widget `https://amiowedcompensation.com/embed/eu261`.
 
 ## Templates
 
@@ -86,12 +90,12 @@ Personaliseer regel 1 altijd met iets concreets uit hun artikel (titel, een zin,
 EU261-hervorming goedgekeurd 7 jul 2026: bedragen (€250/€400/€600) en 3u-drempel ongewijzigd, maar claimtermijn wordt 9 maanden. Bruikbaar als pitch-opener naar journalisten die over de hervorming schreven ("we updated our free calculator/guide for the new 9-month window"). Vereist wel eerst dat de site/widget die 9-maanden-info toont (nu nog niet — losse to-do).
 
 ## Tracker
-| Site | Angle | Verzonden | Follow-up | Status |
-|---|---|---|---|---|
-| editorialge.com | Inclusion (tmpl 2) | | | todo |
-| thriftytraveler.com | Embed (tmpl 1) | | | todo |
-| thepointsguy.com | Embed (tmpl 1) | | | todo |
-| travelinsurenow.com | Embed (tmpl 1) | | | todo |
-| legalshield.com | Resource-link (tmpl 3) | | | todo |
-| chasingwhereabouts.com | Kruislink (tmpl 2) | | | todo |
-| govtschemes.org | Resource-link (tmpl 3) | | | todo |
+| # | Site | Contact | Angle | Verzonden | Follow-up | Status |
+|---|---|---|---|---|---|---|
+| 1 | thepointsguy.com | caroline.tanner@thepointsguy.com | Embed (tmpl 1) | | | todo |
+| 2 | chasingwhereabouts.com | collab@chasingwhereabouts.com | Kruislink (tmpl 2) | | | todo |
+| 3 | travelinsurenow.com | hello@travelinsurenow.com | Embed (tmpl 1) | | | todo |
+| 4 | govtschemes.org | editor@govtschemes.org | Resource-link (tmpl 3) | | | todo |
+| 5 | thriftytraveler.com | footer-formulier | Embed (tmpl 1) | | | todo |
+| 6 | editorialge.com | /contact (verifiëren) | Inclusion (tmpl 2) | | | laag/optioneel |
+| 7 | legalshield.com | /contact generiek | Resource-link (tmpl 3) | | | laag/optioneel |
