@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>EU261 flight compensation calculator</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#0f172a; --muted:#64748b; --line:#e2e8f0;
+    --accent:#1d4ed8; --accent-fg:#ffffff; --good:#047857; --good-bg:#ecfdf5;
+    --bad:#b45309; --bad-bg:#fffbeb; --radius:12px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:var(--bg); color:var(--fg);
+    font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .card{max-width:440px;margin:0 auto;padding:20px}
+  h1{font-size:18px;margin:0 0 2px;font-weight:700}
+  .sub{color:var(--muted);font-size:13px;margin:0 0 16px}
+  label{display:block;font-weight:600;font-size:13px;margin:14px 0 6px}
+  select{
+    width:100%;padding:10px 12px;font-size:16px;color:var(--fg);background:#fff;
+    border:1px solid var(--line);border-radius:10px;appearance:none;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='%2364748b' d='M1 1l5 5 5-5'/></svg>");
+    background-repeat:no-repeat;background-position:right 12px center;
+  }
+  select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .hint{color:var(--muted);font-size:12px;margin:4px 0 0}
+  .result{margin-top:18px;border-radius:var(--radius);padding:16px;border:1px solid var(--line)}
+  .result.good{background:var(--good-bg);border-color:#a7f3d0}
+  .result.bad{background:var(--bad-bg);border-color:#fde68a}
+  .amount{font-size:30px;font-weight:800;line-height:1.1;margin:0 0 4px}
+  .amount.good{color:var(--good)} .verdict{font-weight:700;margin:0 0 6px}
+  .result p{margin:6px 0 0;font-size:13px}
+  .caveat{color:var(--muted);font-size:12px;margin-top:10px}
+  .cta{
+    display:block;text-align:center;margin-top:14px;padding:12px 16px;
+    background:var(--accent);color:var(--accent-fg);font-weight:700;font-size:15px;
+    text-decoration:none;border-radius:10px;
+  }
+  .cta:hover{filter:brightness(.95)}
+  .foot{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .foot a{color:var(--accent);text-decoration:none;font-weight:600}
+  details{margin-top:10px;font-size:12px;color:var(--muted)}
+  summary{cursor:pointer;font-weight:600}
+  textarea{width:100%;margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;border:1px solid var(--line);border-radius:8px;padding:8px;color:var(--fg)}
+</style>
+</head>
+<body>
+<main class="card">
+  <h1>EU261 compensation calculator</h1>
+  <p class="sub">See what a delayed or cancelled flight could owe you under EU Regulation 261/2004.</p>
+
+  <label for="dist">Flight distance</label>
+  <select id="dist">
+    <option value="short">Up to 1,500 km (e.g. Brussels–Berlin)</option>
+    <option value="medium">1,500–3,500 km (e.g. Paris–Athens)</option>
+    <option value="long">Over 3,500 km (e.g. Amsterdam–New York)</option>
+  </select>
+  <p class="hint">Distance of the whole flight, not how far you got.</p>
+
+  <label for="delay">What happened?</label>
+  <select id="delay">
+    <option value="" selected>Select what happened…</option>
+    <option value="under3">Arrived less than 3 hours late</option>
+    <option value="3to4">Arrived 3 to 4 hours late</option>
+    <option value="over4">Arrived 4 or more hours late</option>
+    <option value="cancelled">Flight was cancelled</option>
+  </select>
+
+  <div id="result" class="result" aria-live="polite"></div>
+</main>
+
+<script>
+// EU261 rules (Regulation (EC) 261/2004), mirrored from lib/rules.js + lib/engine.js.
+// Amounts fixed in law: 250 / 400 / 600 EUR by distance band.
+var BANDS = { short: 250, medium: 400, long: 600 };
+var SITE = "https://amiowedcompensation.com";
+var CTA = SITE + "/?utm_source=widget&utm_medium=embed&utm_campaign=eu261-calc";
+
+function euro(n){ return "€" + n; }
+
+function assess(band, delay){
+  var full = BANDS[band];
+  if (delay === "cancelled"){
+    return { ok:true, amount: full,
+      note:"Applies if the airline gave you less than 14 days' notice and did not offer a suitable rerouting." };
+  }
+  if (delay === "under3"){
+    return { ok:false, note:"A delay under 3 hours does not qualify for compensation under EU261 (you may still be owed care and refunds)." };
+  }
+  // Delay of 3h+. 50% reduction only for the long band delayed 3–4h.
+  if (delay === "3to4" && band === "long"){
+    return { ok:true, amount: Math.round(full/2),
+      note:"Long-haul flights delayed 3 to 4 hours receive half the €600 amount." };
+  }
+  return { ok:true, amount: full };
+}
+
+function render(){
+  var band = document.getElementById("dist").value;
+  var delay = document.getElementById("delay").value;
+  var el = document.getElementById("result");
+  if (!delay){
+    el.className = "result";
+    el.innerHTML = "<p class='verdict'>Select your flight details above to see your estimate.</p>";
+    postHeight();
+    return;
+  }
+  var r = assess(band, delay);
+  var caveat = "<p class='caveat'>Estimate only, not legal advice. Compensation is not due if the disruption was an extraordinary circumstance outside the airline's control (e.g. severe weather, ATC strike).</p>";
+  if (r.ok){
+    el.className = "result good";
+    el.innerHTML =
+      "<p class='amount good'>" + euro(r.amount) + "</p>" +
+      "<p class='verdict'>You may be entitled to compensation under EU261.</p>" +
+      (r.note ? "<p>" + r.note + "</p>" : "") +
+      caveat +
+      "<a class='cta' href='" + CTA + "' target='_blank' rel='noopener'>Check if your specific flight qualifies →</a>";
+  } else {
+    el.className = "result bad";
+    el.innerHTML =
+      "<p class='verdict'>Likely no fixed compensation.</p>" +
+      "<p>" + r.note + "</p>" +
+      caveat +
+      "<a class='cta' href='" + CTA + "' target='_blank' rel='noopener'>Check your flight anyway →</a>";
+  }
+  postHeight();
+}
+
+// Auto-resize the embedding iframe (parent listens for this message).
+function postHeight(){
+  if (window.parent === window) return;
+  var h = document.body.scrollHeight;
+  window.parent.postMessage({ amiowedWidget: "eu261", height: h }, "*");
+}
+
+document.getElementById("dist").addEventListener("change", render);
+document.getElementById("delay").addEventListener("change", render);
+window.addEventListener("load", render);
+</script>
+
+<footer class="card foot">
+  <span>Powered by <a href="https://amiowedcompensation.com" target="_blank" rel="noopener">AmIOwed</a></span>
+  <details>
+    <summary>Embed this calculator</summary>
+    <textarea readonly rows="6" onclick="this.select()">&lt;iframe src="https://amiowedcompensation.com/embed/eu261.html" title="EU261 compensation calculator" width="100%" height="560" style="border:1px solid #e2e8f0;border-radius:12px;max-width:440px" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;addEventListener("message",function(e){if(e.data&&e.data.amiowedWidget==="eu261"){var f=document.querySelector('iframe[src*="amiowedcompensation.com/embed/eu261"]');if(f)f.style.height=e.data.height+"px"}});&lt;/script&gt;</textarea>
+  </details>
+</footer>
+</body>
+</html>
