@@ -8,7 +8,7 @@ import { articleJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 const uk = RULES.UK261, eu = RULES.EU261;
 
 export const metadata = {
-  title: `Flight delay & cancellation compensation (${2026}): UK261 & EU261 by airline`,
+  title: `Flight delay compensation by airline (UK261, EU261)`,
   description: `If your flight was delayed 3+ hours or cancelled, you could be owed ${uk.symbol}${uk.bands.short}–${uk.symbol}${uk.bands.long} (UK261) or ${eu.symbol}${eu.bands.short}–${eu.symbol}${eu.bands.long} (EU261). Check your flight and claim it free.`,
   alternates: { canonical: "/flight-delay-compensation/" },
 };

@@ -5,13 +5,16 @@ import { SITE } from "@/lib/site";
 import { organizationJsonLd } from "@/lib/schema";
 
 const DESCRIPTION =
-  "Independent UK261 & EU261 flight compensation checker. See if a delayed or cancelled flight owes you up to £520, then claim it free yourself or via an agency — your choice.";
+  "Independent UK261 and EU261 flight compensation checker. See if a delayed or cancelled flight owes you up to 520 pounds, then claim it free yourself or via an agency.";
 
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `${SITE.name}: ${SITE.tagline}`, template: `%s | ${SITE.name}` },
   description: DESCRIPTION,
-  openGraph: { type: "website", url: SITE.url, siteName: SITE.name, title: `${SITE.name}: ${SITE.tagline}`, description: DESCRIPTION },
+  // Only non-page-specific OG fields here. Leaving out title/description/url lets Next
+  // derive og:title, og:description and og:url per page from each page's title/description/
+  // canonical, instead of every subpage inheriting the homepage card (SEO/share fix).
+  openGraph: { type: "website", siteName: SITE.name },
   twitter: { card: "summary_large_image" },
 };
 
@@ -38,6 +41,7 @@ export default function RootLayout({ children }) {
               <Link href="/claim-letter" className="hover:text-sky-700">Free claim letter</Link>
               <Link href="/about" className="hover:text-sky-700">About & affiliate disclosure</Link>
               <Link href="/methodology" className="hover:text-sky-700">Methodology</Link>
+              <Link href="/alternatives" className="hover:text-sky-700">Alternatives</Link>
               <Link href="/changelog" className="hover:text-sky-700">Changelog</Link>
               <Link href="/privacy" className="hover:text-sky-700">Privacy</Link>
               <Link href="/terms" className="hover:text-sky-700">Terms</Link>

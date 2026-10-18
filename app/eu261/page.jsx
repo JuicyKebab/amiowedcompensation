@@ -7,7 +7,7 @@ import { articleJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
 
 const r = RULES.EU261;
 export const metadata = {
-  title: `EU261 compensation explained (${2026}): amounts, rules & how to claim`,
+  title: `EU261 compensation: amounts, rules and how to claim`,
   description: `EU261 gives ${r.symbol}${r.bands.short}–${r.symbol}${r.bands.long} for delayed or cancelled flights from the EU. Who qualifies, how much, and how to claim for free.`,
   alternates: { canonical: "/eu261/" },
 };
