@@ -40,6 +40,7 @@ export default function RootLayout({ children }) {
               <Link href="/methodology" className="hover:text-sky-700">Methodology</Link>
               <Link href="/changelog" className="hover:text-sky-700">Changelog</Link>
               <Link href="/privacy" className="hover:text-sky-700">Privacy</Link>
+              <Link href="/terms" className="hover:text-sky-700">Terms</Link>
               <a href="https://www.instagram.com/amiowedcomp/" target="_blank" rel="me noopener" className="hover:text-sky-700">Instagram</a>
               <a href="https://www.facebook.com/profile.php?id=61595377379267" target="_blank" rel="me noopener" className="hover:text-sky-700">Facebook</a>
             </div>
