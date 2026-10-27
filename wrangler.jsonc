@@ -5,7 +5,11 @@
   "name": "flightcomp",
   "main": "worker.js",
   "compatibility_date": "2026-10-01",
-  "assets": { "directory": "./out", "binding": "ASSETS" },
+  // run_worker_first: zonder dit serveert Cloudflare statische assets rechtstreeks
+  // vanaf de assets-laag, VOORDAT worker.js draait -- de securityheaders/redirect-
+  // wrapper liep daardoor nooit (ontdekt bij deploy 27 okt, 0 effect ondanks
+  // succesvolle deploy).
+  "assets": { "directory": "./out", "binding": "ASSETS", "run_worker_first": true },
   "observability": { "enabled": true },
   // Custom domain: Worker serveert op de apex. CF maakt DNS + cert automatisch aan bij deploy.
   // www -> apex redirect regel je los (dashboard Redirect Rule); canonical = apex.
