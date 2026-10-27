@@ -3,13 +3,30 @@
 // en verlaat de server nooit richting de client.
 const ADB_HOST = "aerodatabox.p.rapidapi.com";
 
+// site-xray (27 okt) vond: amiowedcompensation.com had GEEN securityheaders
+// (geen HSTS/CSP/X-Frame-Options/X-Content-Type-Options/Referrer-Policy) terwijl
+// alle andere Cloudflare-Worker-sites (o.a. dealoco.be) die wel hebben.
+const SECURITY_HEADERS = {
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "DENY",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+};
+
+function withSecurityHeaders(res) {
+  const headers = new Headers(res.headers);
+  for (const [k, v] of Object.entries(SECURITY_HEADERS)) headers.set(k, v);
+  return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname === "/api/flight-status") {
-      return flightStatus(url, env);
-    }
-    return env.ASSETS.fetch(request);
+    const res = url.pathname === "/api/flight-status"
+      ? await flightStatus(url, env)
+      : await env.ASSETS.fetch(request);
+    return withSecurityHeaders(res);
   },
 };
 
