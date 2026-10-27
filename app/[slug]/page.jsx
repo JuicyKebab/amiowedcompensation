@@ -36,6 +36,9 @@ export default async function AirlinePage({ params }) {
   ];
   const counterpart = scenario === "delay" ? "cancellation" : "delay";
   const counterpartSlug = pageSlug(airline, counterpart);
+  // jet2-flight-cancellation-compensation redirect (worker.js, GSC-cannibalisatie
+  // 27 okt) -- de "Also see counterpart" link zou anders naar zichzelf terugwijzen.
+  const counterpartRetired = counterpartSlug === "jet2-flight-cancellation-compensation";
   const siblings = siblingAirlines(airline.slug, 5);
 
   return (
@@ -96,11 +99,17 @@ export default async function AirlinePage({ params }) {
       <section className="mt-12 border-t border-slate-200 pt-8">
         <h2 className="text-xl font-semibold text-slate-900">Related</h2>
         <p className="mt-3 text-slate-700">
-          Also see{" "}
-          <Link href={`/${counterpartSlug}/`} className="font-medium text-sky-700 underline">
-            {airline.name} flight {counterpart} compensation
-          </Link>
-          , or the rules: <Link href="/uk261" className="text-sky-700 underline">UK261</Link> and{" "}
+          {!counterpartRetired && (
+            <>
+              Also see{" "}
+              <Link href={`/${counterpartSlug}/`} className="font-medium text-sky-700 underline">
+                {airline.name} flight {counterpart} compensation
+              </Link>
+              , or the rules:{" "}
+            </>
+          )}
+          {counterpartRetired && "See the rules: "}
+          <Link href="/uk261" className="text-sky-700 underline">UK261</Link> and{" "}
           <Link href="/eu261" className="text-sky-700 underline">EU261</Link>.
         </p>
         <h3 className="mt-5 text-sm font-semibold uppercase tracking-wide text-slate-500">Other airlines</h3>

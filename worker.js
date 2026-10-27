@@ -20,9 +20,23 @@ function withSecurityHeaders(res) {
   return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
 }
 
+// GSC (27 okt) vond "jet2 delay compensation" rankend op TWEE eigen pagina's
+// (jet2-flight-cancellation-compensation pos 66, jet2-flight-delay-compensation
+// pos 56) -- klassieke cannibalisatie. lib/content.js bouwt beide varianten uit
+// dezelfde template (enkel delayed/cancelled woordwissel + identieke
+// compensatietabel), dus Google ziet ze terecht als near-duplicate. Dit patroon
+// zit potentieel in elk airline-paar in data/airlines.js, maar enkel voor jet2
+// is er GSC-bewijs -- scope bewust beperkt tot jet2, niet de hele template
+// herschrijven. 301 consolideert naar de sterkere delay-variant.
+const REDIRECTS = {
+  "/jet2-flight-cancellation-compensation/": "/jet2-flight-delay-compensation/",
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const target = REDIRECTS[url.pathname];
+    if (target) return Response.redirect(new URL(target, url).toString(), 301);
     const res = url.pathname === "/api/flight-status"
       ? await flightStatus(url, env)
       : await env.ASSETS.fetch(request);

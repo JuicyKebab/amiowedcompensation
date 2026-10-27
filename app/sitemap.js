@@ -9,6 +9,10 @@ export default function sitemap() {
   const statics = ["/", "/flight-delay-compensation/", "/flight-status/", "/claim-letter/", "/uk261/", "/eu261/", "/uk261-vs-eu261/", "/changelog/", "/about/", "/methodology/", "/privacy/", "/terms/", "/alternatives/"];
   return [
     ...statics.map((p) => ({ url: absoluteUrl(p), lastModified, changeFrequency: "monthly", priority: p === "/" ? 1 : 0.5 })),
-    ...allAirlinePages().map((p) => ({ url: absoluteUrl(`/${p.slug}/`), lastModified, changeFrequency: "monthly", priority: 0.8 })),
+    // jet2-flight-cancellation-compensation redirect naar de delay-variant
+    // (worker.js, GSC-cannibalisatie 27 okt) -- niet in de sitemap als redirect-URL.
+    ...allAirlinePages()
+      .filter((p) => p.slug !== "jet2-flight-cancellation-compensation")
+      .map((p) => ({ url: absoluteUrl(`/${p.slug}/`), lastModified, changeFrequency: "monthly", priority: 0.8 })),
   ];
 }
