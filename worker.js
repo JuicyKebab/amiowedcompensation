@@ -1,6 +1,8 @@
 // Cloudflare Worker. Alleen /api/flight-status draait hier; al het andere valt door naar
 // de statische assets (out/). De AeroDataBox-key staat als Worker-secret (env.AERODATABOX_KEY)
 // en verlaat de server nooit richting de client.
+import { handleMcpRequest } from "./lib/mcp.js";
+
 const ADB_HOST = "aerodatabox.p.rapidapi.com";
 
 // site-xray (27 okt) vond: amiowedcompensation.com had GEEN securityheaders
@@ -37,6 +39,10 @@ export default {
     const url = new URL(request.url);
     const target = REDIRECTS[url.pathname];
     if (target) return Response.redirect(new URL(target, url).toString(), 301);
+    // MCP-server (JSON-RPC over POST). Dynamisch -> kan niet in de statische Next-export, dus hier.
+    if (url.pathname === "/mcp" || url.pathname === "/mcp/") {
+      return withSecurityHeaders(await handleMcpRequest(request, url.origin));
+    }
     const res = url.pathname === "/api/flight-status"
       ? await flightStatus(url, env)
       : await env.ASSETS.fetch(request);

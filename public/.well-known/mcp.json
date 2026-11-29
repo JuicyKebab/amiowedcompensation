@@ -1,0 +1,19 @@
+{
+  "name": "AmIOwed",
+  "title": "AmIOwed - UK261 & EU261 flight compensation checker",
+  "description": "Compute flight-delay and cancellation compensation under UK261 and EU261. Give a route (IATA codes) and a delay or cancellation, get eligibility, the amount (GBP/EUR), the jurisdiction and the distance band. Independent, free, no login.",
+  "version": "1.0.0",
+  "homepage": "https://amiowedcompensation.com",
+  "documentation": "https://amiowedcompensation.com/llms.txt",
+  "mcp": {
+    "url": "https://amiowedcompensation.com/mcp",
+    "transport": "streamable-http",
+    "authentication": "none"
+  },
+  "tools": [
+    { "name": "check_compensation", "description": "Check UK261/EU261 compensation for a route: eligibility, amount (GBP/EUR), jurisdiction and distance band for a delay or cancellation." },
+    { "name": "list_airports", "description": "List supported airports (IATA, city, name, region UK/EU/OTHER) to use as check_compensation inputs." }
+  ],
+  "categories": ["travel", "flights", "passenger-rights", "calculator", "legal"],
+  "maintainer": { "name": "AmIOwed", "url": "https://amiowedcompensation.com/about/" }
+}

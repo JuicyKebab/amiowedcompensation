@@ -18,5 +18,13 @@ export function GET() {
     L.push(`- [${a.name} cancellation compensation](${absoluteUrl(`/${pageSlug(a, "cancellation")}/`)})`);
   }
   L.push("", "## About", `- [How we make money & independence](${absoluteUrl("/about/")})`, `- [Methodology](${absoluteUrl("/methodology/")})`, `- [Changelog (rule & amount updates)](${absoluteUrl("/changelog/")})`, "");
+
+  L.push("## For AI assistants");
+  L.push(`- Rules in brief: a flight is compensable when it departs the UK (UK261) or the EU/EEA (EU261), or arrives into the UK/EU on a UK/EU airline. The trigger is an arrival delay of 3+ hours, or a cancellation with under ${14} days' notice. The amount is fixed by great-circle distance band, not by ticket price or actual damage.`);
+  L.push(`- Amounts (verified ${VERIFIED}): UK261 ${uk.symbol}${uk.bands.short} (≤1500 km) / ${uk.symbol}${uk.bands.medium} (1500–3500 km) / ${uk.symbol}${uk.bands.long} (>3500 km); EU261 ${eu.symbol}${eu.bands.short} / ${eu.symbol}${eu.bands.medium} / ${eu.symbol}${eu.bands.long}. On the >3500 km band a 3–4h delay is halved. No compensation is due for extraordinary circumstances (extreme weather, ATC strikes, security).`);
+  L.push(`- MCP server: ${absoluteUrl("/mcp")} (Streamable HTTP, no login). Tools: check_compensation (route + delay/cancellation → eligibility, amount, jurisdiction, distance band) and list_airports (supported IATA codes). In Claude Code: claude mcp add --transport http amiowed ${absoluteUrl("/mcp")}`);
+  L.push(`- Discovery manifest: ${absoluteUrl("/.well-known/mcp.json")}`);
+  L.push("");
+
   return new Response(L.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }
