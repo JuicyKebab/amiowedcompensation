@@ -36,7 +36,7 @@ export default function ClaimLetter() {
         <p className="mt-4">[Date]</p>
         <p className="mt-4">[Airline name] — Customer Relations<br />[Airline address or claims email]</p>
 
-        <p className="mt-6"><strong>Re: Compensation claim under {uk.label}/{eu.label} — flight [flight number], [date]</strong></p>
+        <p className="mt-6"><strong>Re: Compensation claim under {uk.label}/{eu.label}, flight [flight number], [date]</strong></p>
 
         <p className="mt-4">Dear Sir or Madam,</p>
 
@@ -86,7 +86,7 @@ export default function ClaimLetter() {
           <li>No reply in 14 days, or a refusal you disagree with? Escalate to the regulator.</li>
         </ol>
         <p className="mt-3">
-          Rather not do the paperwork? An agency can file it for a success fee — see your options on any{" "}
+          Rather not do the paperwork? An agency can file it for a success fee. See your options on any{" "}
           <Link href="/flight-delay-compensation" className="text-sky-700 hover:underline">airline page</Link>.
         </p>
       </div>

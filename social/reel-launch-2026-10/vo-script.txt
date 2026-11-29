@@ -1,0 +1,12 @@
+AmIOwed reel — voice-over script (female, English, upbeat-confident)
+Structure: 3-6-9 (hook / value / CTA). Brand name and amounts spoken aloud. Short lines so they don't clash with the on-screen text. No em dashes.
+
+[0.0-3.0]  Flight delayed, or cancelled? You might be owed money.
+[3.0-6.5]  Under UK two-six-one and EU two-six-one, up to five hundred and twenty pounds, or six hundred euros.
+[6.5-10.5] Just enter your flight number and date. AmIOwed checks it in seconds.
+[10.5-14.0] No flight number? Work it out by route. Independent, and no account needed.
+[14.0-16.5] Claim it free yourself, or let an agency do it. Your choice.
+[16.5-19.0] AmIOwed. See what you're owed. amiowedcompensation.com
+
+~58 words over 19s. Brand "AmIOwed" said 3x, amounts spoken.
+NOTE: VO audio not generated (no voice profile set up yet, and this is English not NL). The reel currently ships with music + SFX only; drop this VO in later once a female EN voice is available, then rebalance the music bed down ~3 dB under the voice.

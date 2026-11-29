@@ -1,0 +1,176 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-font-smoothing:antialiased; }
+  :root{
+    --sky:#1d7fc4; --sky2:#2b93dd; --ink:#17263d; --slate:#5b6b82; --emerald:#059669;
+    --bg:#eef4fa; --card:#ffffff; --amber:#e8a33d; --alert:#d9534f; --line:#dbe6f1;
+    --f: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  }
+  html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:var(--f);}
+  #stage{position:relative;width:1080px;height:1920px;
+    background:radial-gradient(130% 80% at 50% 8%, #ffffff 0%, #eef4fa 48%, #e2edf7 100%);}
+  .scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;will-change:opacity,transform;padding:0 110px;}
+  .kick{font-weight:700;letter-spacing:.32em;font-size:30px;color:var(--sky);text-transform:uppercase;}
+  .ink{color:var(--ink);} .slate{color:var(--slate);} .em{color:var(--emerald);} .sky{color:var(--sky);}
+
+  /* S1 board */
+  #board{background:#12202f;border-radius:28px;padding:46px 54px;width:860px;box-shadow:0 40px 90px -30px rgba(18,32,47,.55);}
+  #board .bhead{display:flex;justify-content:space-between;color:#9db4cc;font-weight:700;letter-spacing:.14em;font-size:26px;text-transform:uppercase;margin-bottom:30px;}
+  .brow{display:grid;grid-template-columns:200px 1fr 300px;align-items:center;gap:20px;padding:20px 0;border-top:1px solid #243span;border-top:1px solid #243a52;color:#e8f1fb;font-weight:800;font-size:40px;letter-spacing:.04em;}
+  .flap{justify-self:end;font-weight:900;letter-spacing:.06em;padding:8px 20px;border-radius:10px;}
+  #h1{font-weight:900;font-size:96px;line-height:1.02;letter-spacing:-.02em;text-align:center;margin-top:70px;}
+
+  /* S2 reveal */
+  .r-lead{font-weight:700;font-size:54px;}
+  .r-big{font-weight:900;font-size:216px;line-height:.96;letter-spacing:-.03em;margin-top:6px;}
+  .r-or{font-weight:800;font-size:92px;margin-top:4px;}
+  .r-sub{font-weight:700;font-size:38px;margin-top:40px;letter-spacing:.01em;}
+
+  /* cards */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:30px;box-shadow:0 36px 80px -34px rgba(23,38,61,.35);}
+  #c-check{width:820px;padding:56px;}
+  .clabel{font-weight:700;font-size:34px;color:var(--slate);margin-bottom:22px;}
+  .cinput{height:120px;border:2px solid var(--line);border-radius:18px;display:flex;align-items:center;padding:0 34px;font-weight:800;font-size:52px;color:var(--ink);}
+  .caret{display:inline-block;width:4px;height:58px;background:var(--sky);margin-left:6px;transform:translateY(6px);}
+  .cbtn{margin-top:34px;height:120px;border-radius:18px;background:var(--sky);color:#fff;font-weight:800;font-size:46px;display:flex;align-items:center;justify-content:center;letter-spacing:.01em;}
+  #c-result{width:820px;padding:48px 56px;margin-top:34px;display:flex;align-items:center;gap:34px;}
+  .rcheck{width:96px;height:96px;border-radius:50%;background:var(--emerald);color:#fff;display:flex;align-items:center;justify-content:center;font-size:58px;font-weight:900;flex:0 0 auto;}
+  .rres{font-weight:800;font-size:44px;color:var(--ink);} .rres b{color:var(--emerald);font-size:72px;display:block;}
+  .rex{font-weight:700;font-size:26px;color:var(--slate);margin-left:auto;align-self:flex-start;}
+
+  /* S4 route */
+  .chip{display:inline-flex;align-items:center;gap:26px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:30px 52px;font-weight:900;font-size:56px;color:var(--ink);box-shadow:0 26px 60px -30px rgba(23,38,61,.3);}
+  .arrow{color:var(--sky);font-size:56px;}
+  .route-eq{font-weight:900;font-size:150px;margin-top:50px;letter-spacing:-.02em;}
+  .tag{margin-top:46px;font-weight:700;font-size:36px;color:var(--slate);}
+
+  /* S5 honest */
+  .honest{font-weight:900;font-size:92px;line-height:1.12;text-align:center;letter-spacing:-.01em;}
+
+  /* S6 cta */
+  .wm{font-weight:900;font-size:150px;letter-spacing:-.03em;}
+  .cta-sub{font-weight:700;font-size:52px;color:var(--slate);margin-top:18px;}
+  .pill{margin-top:52px;background:var(--sky);color:#fff;font-weight:800;font-size:46px;padding:30px 60px;border-radius:999px;}
+  .handle{margin-top:34px;font-weight:700;font-size:38px;color:var(--slate);letter-spacing:.02em;}
+  .hr-top{position:absolute;top:120px;left:0;right:0;text-align:center;}
+</style></head>
+<body><div id="stage">
+
+  <div class="scene" id="s1">
+    <div id="board">
+      <div class="bhead"><span>Departures</span><span>Status</span></div>
+      <div class="brow"><span>LH 1762</span><span class="slate" style="color:#9db4cc;font-size:30px;font-weight:700">Frankfurt 06:40</span><span class="flap" id="flap1">ON TIME</span></div>
+      <div class="brow"><span>BA 0432</span><span class="slate" style="color:#9db4cc;font-size:30px;font-weight:700">London 09:15</span><span class="flap" id="flap2">DELAYED</span></div>
+    </div>
+    <div id="h1" class="ink">Flight delayed<br>or cancelled?</div>
+  </div>
+
+  <div class="scene" id="s2">
+    <div class="r-lead slate" id="s2lead">You could be owed</div>
+    <div class="r-big em" id="s2big">up to £0</div>
+    <div class="r-or ink" id="s2or">or <span class="em">€600</span></div>
+    <div class="r-sub slate" id="s2sub">UK261 &amp; EU261 &nbsp;·&nbsp; £220–£520 / €250–€600</div>
+  </div>
+
+  <div class="scene" id="s3">
+    <div class="kick" style="margin-bottom:34px" id="s3k">Check a flight · last ~6 months</div>
+    <div class="card" id="c-check">
+      <div class="clabel">Flight number &amp; date</div>
+      <div class="cinput"><span id="typed"></span><span class="caret" id="caret"></span></div>
+      <div class="cbtn" id="cbtn">Check flight</div>
+    </div>
+    <div class="card" id="c-result">
+      <div class="rcheck">✓</div>
+      <div class="rres">Eligible<b>€400</b></div>
+      <div class="rex">example</div>
+    </div>
+  </div>
+
+  <div class="scene" id="s4">
+    <div class="kick" style="margin-bottom:46px">Or work it out by route</div>
+    <div class="chip" id="chip"><span>LHR</span><span class="arrow">→</span><span>JFK</span><span class="slate" style="font-size:40px;font-weight:700;color:var(--slate)">· 4h delay</span></div>
+    <div class="route-eq ink" id="routeeq">= <span class="em">€600</span></div>
+    <div class="tag" id="s4tag">Independent checker · no account</div>
+  </div>
+
+  <div class="scene" id="s5">
+    <div class="honest"><span class="ink" id="h5a">Claim it free yourself.</span><br><span class="slate" id="h5b">Or via an agency.</span><br><span class="sky" id="h5c">Your choice.</span></div>
+  </div>
+
+  <div class="scene" id="s6">
+    <div class="wm"><span class="ink">Am</span><span class="ink">I</span><span class="sky">Owed</span></div>
+    <div class="cta-sub" id="s6sub">See what you're owed.</div>
+    <div class="pill" id="s6pill">amiowedcompensation.com</div>
+    <div class="handle" id="s6h">@amiowedcomp</div>
+  </div>
+
+</div>
+<script>
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const eOut=t=>1-Math.pow(1-t,3);
+const eInOut=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const eBack=t=>{const c=1.70158,c3=c+1;return 1+c3*Math.pow(t-1,3)+c*Math.pow(t-1,2);};
+// local progress within [a,b]
+const seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+// scene opacity: fade in over fi after start, out over fo before end
+function vis(t,a,b,fi=0.42,fo=0.34){ if(t<a-0.001||t>b+0.001)return 0; return Math.min(seg(t,a,a+fi), 1-seg(t,b-fo,b)); }
+const px=(el,p)=>el.style.transform=p;
+const set=(id,o)=>{const e=document.getElementById(id);for(const k in o)e.style[k]=o[k];};
+
+const S=[['s1',0,3.0],['s2',3.0,6.5],['s3',6.5,10.5],['s4',10.5,14.0],['s5',14.0,16.5],['s6',16.5,19.0]];
+
+function seek(t){
+  for(const [id,a,b] of S){ const el=document.getElementById(id); const v=vis(t,a,b); el.style.opacity=v; el.style.pointerEvents='none'; el.style.display = v>0? 'flex':'none'; }
+
+  // S1
+  {const a=0; const p=seg(t,a,3.0);
+   // flap flips to DELAYED around .5-1.1
+   const f=document.getElementById('flap2'); const fp=seg(t,.5,1.15);
+   f.textContent = fp<.5? 'ON TIME':'DELAYED';
+   f.style.background = fp<.5? '#1c3purple':'';
+   f.style.background = fp<.45? '#24415a' : lerpColor('#e8a33d','#d9534f',seg(t,1.0,1.5));
+   f.style.color = fp<.45? '#9db4cc':'#12202f';
+   f.style.transform = `scaleY(${fp>.45? lerp(.2,1,eOut(seg(t,.95,1.3))) : 1})`;
+   document.getElementById('flap1').style.background='#24415a';
+   document.getElementById('flap1').style.color='#9db4cc';
+   const h=document.getElementById('h1'); const hp=seg(t,1.25,1.9);
+   h.style.opacity=hp; h.style.transform=`translateY(${lerp(34,0,eOut(hp))}px)`;
+   document.getElementById('board').style.transform=`translateY(${lerp(26,0,eOut(seg(t,.0,.5)))}px) scale(${lerp(.97,1,eOut(seg(t,0,.6)))})`;
+  }
+  // S2
+  {const lead=seg(t,3.05,3.5); set('s2lead',{opacity:lead,transform:`translateY(${lerp(20,0,eOut(lead))}px)`});
+   const cp=seg(t,3.35,4.6); const val=Math.round(lerp(0,520,eOut(cp)));
+   document.getElementById('s2big').textContent='up to £'+val;
+   set('s2big',{opacity:seg(t,3.3,3.7),transform:`scale(${lerp(.92,1,eOut(seg(t,3.3,4.0)))})`});
+   const orp=seg(t,4.6,5.1); set('s2or',{opacity:orp,transform:`translateY(${lerp(18,0,eOut(orp))}px)`});
+   const sp=seg(t,5.0,5.5); set('s2sub',{opacity:sp,transform:`translateY(${lerp(16,0,eOut(sp))}px)`});
+  }
+  // S3
+  {const txt='BA 432 · 12 Jun'; const tp=seg(t,7.0,8.3); const n=Math.round(tp*txt.length);
+   document.getElementById('typed').textContent=txt.slice(0,n);
+   document.getElementById('caret').style.opacity = (Math.floor(t*2)%2 && tp<1)?1:(tp>=1?0:1);
+   const press=seg(t,8.45,8.7); document.getElementById('cbtn').style.transform=`scale(${1-0.06*Math.sin(press*Math.PI)})`;
+   const kp=seg(t,6.6,7.0); set('s3k',{opacity:kp});
+   const cardp=seg(t,6.65,7.05); set('c-check',{opacity:cardp,transform:`translateY(${lerp(28,0,eOut(cardp))}px)`});
+   const rp=seg(t,8.75,9.25); set('c-result',{opacity:rp,transform:`translateY(${lerp(40,0,eBack(clamp(rp,0,1)))}px)`});
+  }
+  // S4
+  {const chip=seg(t,10.6,11.2); set('chip',{opacity:chip,transform:`translateY(${lerp(26,0,eOut(chip))}px)`});
+   const eq=seg(t,11.9,12.5); const eqEl=document.getElementById('routeeq'); eqEl.style.opacity=eq; eqEl.style.transform=`scale(${lerp(.8,1,eBack(clamp(eq,0,1)))})`;
+   const tg=seg(t,12.6,13.1); set('s4tag',{opacity:tg});
+  }
+  // S5
+  {const a=seg(t,14.1,14.6),b=seg(t,14.55,15.05),c=seg(t,15.0,15.5);
+   set('h5a',{opacity:a}); set('h5b',{opacity:b}); set('h5c',{opacity:c,transform:`scale(${lerp(.96,1,eOut(c))})`});
+   const base=document.querySelector('#s5 .honest'); base.style.transform=`translateY(${lerp(18,0,eOut(seg(t,14.1,14.7)))}px)`;
+  }
+  // S6
+  {const w=seg(t,16.6,17.1); const wm=document.querySelector('#s6 .wm'); wm.style.opacity=w; wm.style.transform=`translateY(${lerp(24,0,eOut(w))}px) scale(${lerp(.95,1,eOut(w))})`;
+   set('s6sub',{opacity:seg(t,17.1,17.5)});
+   const pl=seg(t,17.45,17.95); set('s6pill',{opacity:pl,transform:`translateY(${lerp(16,0,eBack(clamp(pl,0,1)))}px)`});
+   set('s6h',{opacity:seg(t,17.9,18.3)});
+  }
+}
+function lerpColor(c1,c2,t){const h=c=>{c=c.replace('#','');return[parseInt(c.slice(0,2),16),parseInt(c.slice(2,4),16),parseInt(c.slice(4,6),16)];};const a=h(c1),b=h(c2);const m=a.map((v,i)=>Math.round(lerp(v,b[i],clamp(t,0,1))));return`rgb(${m[0]},${m[1]},${m[2]})`;}
+window.seek=seek; seek(0);
+</script></body></html>
