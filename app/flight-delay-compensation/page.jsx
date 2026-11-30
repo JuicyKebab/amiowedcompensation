@@ -1,6 +1,7 @@
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { AIRLINES, pageSlug } from "@/data/airlines";
+import { REASONS } from "@/lib/reasons";
 import { RULES, VERIFIED } from "@/lib/rules";
 import { absoluteUrl } from "@/lib/site";
 import { articleJsonLd, breadcrumbJsonLd } from "@/lib/schema";
@@ -46,6 +47,22 @@ export default function Pillar() {
           </tbody>
         </table>
       </div>
+
+      <h2 id="reasons" className="mt-10 scroll-mt-20 text-2xl font-semibold text-slate-900">Was it the airline&rsquo;s fault? Compensation by cause</h2>
+      <p className="mt-3 text-slate-700">
+        What takes compensation off the table is a cause outside the airline&rsquo;s control, an &ldquo;extraordinary
+        circumstance&rdquo;. Here&rsquo;s how the common reasons for a disruption are treated.
+      </p>
+      <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+        {REASONS.map((r) => (
+          <li key={r.slug} className="rounded-lg border border-slate-200 bg-white p-4">
+            <Link href={`/flight-delay-compensation/${r.slug}/`} className="font-medium text-sky-700 hover:underline">
+              {r.nav} →
+            </Link>
+            <span className="mt-1.5 block text-sm text-slate-600">{r.short}</span>
+          </li>
+        ))}
+      </ul>
 
       <h2 className="mt-10 text-2xl font-semibold text-slate-900">Compensation by airline</h2>
       <ul className="mt-4 grid gap-3 sm:grid-cols-2">

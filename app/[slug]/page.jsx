@@ -96,7 +96,18 @@ export default async function AirlinePage({ params }) {
       <h2 className="mt-10 text-2xl font-semibold text-slate-900">Common questions about {airline.name} compensation</h2>
       <Faq faqs={c.faqs} />
 
-      <p className="mt-8 text-sm text-slate-500">
+      <p className="mt-6 text-slate-700">
+        Whether you&rsquo;re owed often comes down to the cause: a{" "}
+        <Link href="/flight-delay-compensation/technical-fault" className="text-sky-700 underline">technical fault</Link> or an{" "}
+        <Link href="/flight-delay-compensation/airline-strike" className="text-sky-700 underline">airline staff strike</Link>{" "}
+        usually still pays, while{" "}
+        <Link href="/flight-delay-compensation/weather" className="text-sky-700 underline">weather</Link> or an{" "}
+        <Link href="/flight-delay-compensation/atc-strike" className="text-sky-700 underline">ATC strike</Link>{" "}
+        usually doesn&rsquo;t. See all{" "}
+        <Link href="/flight-delay-compensation#reasons" className="text-sky-700 underline">causes and how each is treated</Link>.
+      </p>
+
+      <p className="mt-6 text-sm text-slate-500">
         {SITE.name} gives general information, not legal advice. Check {airline.name}&rsquo;s stated reason before claiming.
       </p>
 

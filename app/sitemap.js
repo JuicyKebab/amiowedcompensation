@@ -1,5 +1,6 @@
 import { absoluteUrl } from "@/lib/site";
 import { allAirlinePages } from "@/data/airlines";
+import { allReasonSlugs } from "@/lib/reasons";
 import { VERIFIED } from "@/lib/rules";
 
 export const dynamic = "force-static";
@@ -14,5 +15,7 @@ export default function sitemap() {
     ...allAirlinePages()
       .filter((p) => p.slug !== "jet2-flight-cancellation-compensation")
       .map((p) => ({ url: absoluteUrl(`/${p.slug}/`), lastModified, changeFrequency: "monthly", priority: 0.8 })),
+    // Per-cause ("extraordinary circumstances") pages under the hub.
+    ...allReasonSlugs().map((slug) => ({ url: absoluteUrl(`/flight-delay-compensation/${slug}/`), lastModified, changeFrequency: "monthly", priority: 0.7 })),
   ];
 }
