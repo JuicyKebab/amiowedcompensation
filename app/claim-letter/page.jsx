@@ -38,7 +38,7 @@ export default function ClaimLetter() {
           <li>Check the amount for your flight on the <Link href="/#check" className="text-sky-700 hover:underline">home page</Link> (distance band + delay decide it).</li>
           <li>Fill in every <span className="rounded bg-amber-100 px-1">[highlighted]</span> field.</li>
           <li>Send it to the airline&rsquo;s customer-relations or claims email; keep proof of sending.</li>
-          <li>No reply in 14 days, or a refusal you disagree with? Escalate to the regulator.</li>
+          <li>No reply, or a refusal you disagree with? <Link href="/flight-compensation-airline-rejected" className="text-sky-700 hover:underline">Escalate it free</Link> — independent ADR, CAA PACT, then small claims.</li>
         </ol>
         <p className="mt-3">
           Rather not do the paperwork? An agency can file it for a success fee. See your options on any{" "}

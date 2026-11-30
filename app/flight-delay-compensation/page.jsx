@@ -64,6 +64,17 @@ export default function Pillar() {
         ))}
       </ul>
 
+      <section className="mt-8 rounded-xl border border-sky-200 bg-sky-50 p-5">
+        <h2 className="text-xl font-semibold text-slate-900">Airline already said no?</h2>
+        <p className="mt-1 text-sm text-slate-600">
+          A rejection isn&rsquo;t the end. There&rsquo;s a free escalation ladder — independent ADR, CAA PACT, then
+          small claims.
+        </p>
+        <Link href="/flight-compensation-airline-rejected" className="mt-3 inline-block rounded-md bg-sky-700 px-4 py-2 text-sm font-medium text-white hover:bg-sky-800">
+          How to escalate a rejected claim →
+        </Link>
+      </section>
+
       <h2 className="mt-10 text-2xl font-semibold text-slate-900">Compensation by airline</h2>
       <ul className="mt-4 grid gap-3 sm:grid-cols-2">
         {AIRLINES.map((a) => (

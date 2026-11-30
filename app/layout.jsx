@@ -40,6 +40,7 @@ export default function RootLayout({ children }) {
             <div className="flex flex-wrap gap-x-5 gap-y-2">
               <Link href="/flight-delay-compensation" className="hover:text-sky-700">Compensation by airline</Link>
               <Link href="/claim-letter" className="hover:text-sky-700">Free claim letter</Link>
+              <Link href="/flight-compensation-airline-rejected" className="hover:text-sky-700">Airline said no?</Link>
               <Link href="/about" className="hover:text-sky-700">About & affiliate disclosure</Link>
               <Link href="/methodology" className="hover:text-sky-700">Methodology</Link>
               <Link href="/alternatives" className="hover:text-sky-700">Alternatives</Link>

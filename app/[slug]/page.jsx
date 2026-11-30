@@ -5,6 +5,7 @@ import Byline from "@/components/Byline";
 import KeepWidget from "@/components/KeepWidget";
 import JsonLd from "@/components/JsonLd";
 import { allAirlinePages, findAirlinePage, siblingAirlines, pageSlug } from "@/data/airlines";
+import { getAirlineAdr } from "@/lib/adr";
 import { buildAirlinePage } from "@/lib/content";
 import { RULES, VERIFIED } from "@/lib/rules";
 import { SITE, absoluteUrl } from "@/lib/site";
@@ -43,6 +44,7 @@ export default async function AirlinePage({ params }) {
   // 27 okt) -- de "Also see counterpart" link zou anders naar zichzelf terugwijzen.
   const counterpartRetired = counterpartSlug === "jet2-flight-cancellation-compensation";
   const siblings = siblingAirlines(airline.slug, 5);
+  const adr = getAirlineAdr(airline.slug);
   // Worked keep-100% example on the highest (long-haul) band of the regime that
   // primarily applies to this carrier. Real band amount, not an invented figure.
   const exRule = airline.region === "EU" ? eu : uk;
@@ -106,6 +108,19 @@ export default async function AirlinePage({ params }) {
         usually doesn&rsquo;t. See all{" "}
         <Link href="/flight-delay-compensation#reasons" className="text-sky-700 underline">causes and how each is treated</Link>.
       </p>
+
+      <section className="mt-8 rounded-xl border border-amber-200 bg-amber-50 p-5">
+        <h2 className="text-xl font-semibold text-slate-900">{airline.name} rejected your claim?</h2>
+        <p className="mt-2 text-sm text-slate-700">
+          You can escalate for free.{" "}
+          {adr.scheme.approved
+            ? <>{airline.name} is in the <strong>{adr.scheme.name}</strong> ADR scheme — free to you, funded by the airline, and binding on it if you accept the decision{adr.changing ? " (though this is changing — see the guide)" : ""}.</>
+            : <>{airline.name} is not in an approved ADR scheme, so the <strong>CAA&rsquo;s PACT team</strong> reviews complaints (it can&rsquo;t make a binding decision) and small claims is the backstop.</>}
+        </p>
+        <Link href="/flight-compensation-airline-rejected" className="mt-3 inline-block rounded-md bg-sky-700 px-4 py-2 text-sm font-medium text-white hover:bg-sky-800">
+          How to escalate a rejected claim →
+        </Link>
+      </section>
 
       <p className="mt-6 text-sm text-slate-500">
         {SITE.name} gives general information, not legal advice. Check {airline.name}&rsquo;s stated reason before claiming.
