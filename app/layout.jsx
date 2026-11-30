@@ -48,6 +48,7 @@ export default function RootLayout({ children }) {
               <a href="https://www.instagram.com/amiowedcomp/" target="_blank" rel="me noopener" className="hover:text-sky-700">Instagram</a>
               <a href="https://www.facebook.com/profile.php?id=61595377379267" target="_blank" rel="me noopener" className="hover:text-sky-700">Facebook</a>
               <a href="https://github.com/JuicyKebab/amiowed-mcp" target="_blank" rel="noopener" className="hover:text-sky-700">GitHub</a>
+              <a href="/mcp-server" className="hover:text-sky-700">MCP server</a>
             </div>
             <p className="mt-4 max-w-2xl">
               {SITE.name} gives general information on air passenger rights, not legal advice. Compensation is never
