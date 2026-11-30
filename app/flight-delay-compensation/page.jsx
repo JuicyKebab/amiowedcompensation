@@ -71,7 +71,7 @@ export default function Pillar() {
           small claims.
         </p>
         <Link href="/flight-compensation-airline-rejected" className="mt-3 inline-block rounded-md bg-sky-700 px-4 py-2 text-sm font-medium text-white hover:bg-sky-800">
-          How to escalate a rejected claim →
+          Flight compensation after a rejected claim →
         </Link>
       </section>
 
@@ -81,11 +81,11 @@ export default function Pillar() {
           <li key={a.slug} className="rounded-lg border border-slate-200 bg-white p-4">
             <span className="font-medium text-slate-900">{a.name}</span>
             <span className="mt-1.5 flex gap-4 text-sm">
-              <Link href={`/${pageSlug(a, "delay")}/`} className="text-sky-700 hover:underline">delay →</Link>
+              <Link href={`/${pageSlug(a, "delay")}/`} className="text-sky-700 hover:underline">flight delay compensation →</Link>
               {/* jet2-flight-cancellation-compensation redirect naar de delay-variant
                   (worker.js, GSC-cannibalisatie 27 okt) -- geen eigen link meer. */}
               {a.slug !== "jet2" && (
-                <Link href={`/${pageSlug(a, "cancellation")}/`} className="text-sky-700 hover:underline">cancellation →</Link>
+                <Link href={`/${pageSlug(a, "cancellation")}/`} className="text-sky-700 hover:underline">flight cancellation compensation →</Link>
               )}
             </span>
           </li>

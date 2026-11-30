@@ -43,7 +43,7 @@ export default function EU261() {
       </div>
       <Faq faqs={faqs} />
       <p className="mt-6 text-sm text-slate-500">
-        Compare with <Link href="/uk261" className="underline">UK261</Link> or see <Link href="/uk261-vs-eu261" className="underline">the differences</Link>. Source: <a className="underline" href={r.source} rel="nofollow">EU Reg 261/2004</a>.
+        Compare with <Link href="/uk261" className="underline">UK261</Link> or see the <Link href="/uk261-vs-eu261" className="underline">UK261 vs EU261 differences</Link>. Source: <a className="underline" href={r.source} rel="nofollow">EU Reg 261/2004</a>.
       </p>
       <JsonLd data={articleJsonLd({ url: absoluteUrl("/eu261/"), headline: "EU261 flight compensation, explained", description: metadata.description, modified: VERIFIED })} />
       <JsonLd data={breadcrumbJsonLd(trail)} />

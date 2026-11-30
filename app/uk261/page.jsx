@@ -33,7 +33,7 @@ export default function UK261() {
       </p>
       <Faq faqs={faqs} />
       <p className="mt-6 text-sm text-slate-500">
-        Compare with <Link href="/eu261" className="underline">EU261</Link> or see <Link href="/uk261-vs-eu261" className="underline">the differences</Link>. Source: <a className="underline" href={r.source} rel="nofollow">CAA</a>.
+        Compare with <Link href="/eu261" className="underline">EU261</Link> or see <Link href="/uk261-vs-eu261" className="underline">how UK261 and EU261 differ</Link>. Source: <a className="underline" href={r.source} rel="nofollow">CAA</a>.
       </p>
       <JsonLd data={articleJsonLd({ url: absoluteUrl("/uk261/"), headline: "UK261 flight compensation, explained", description: metadata.description, modified: VERIFIED })} />
       <JsonLd data={breadcrumbJsonLd(trail)} />

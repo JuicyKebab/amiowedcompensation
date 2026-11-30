@@ -35,24 +35,28 @@ const CITES = {
 const REBUTTALS = [
   {
     reason: "“It was a technical / maintenance fault.”",
+    anchor: "Technical fault compensation",
     slug: "technical-fault",
     verdict: "Usually still owed",
     text: "Routine technical and maintenance problems are inherent in running an airline, not an extraordinary circumstance — the European Court said so in Wallentin-Hermann (C-549/07) and van der Lans v KLM (C-257/14). “A technical issue” in vague terms is rarely enough to refuse you.",
   },
   {
     reason: "“Our staff were on strike.”",
+    anchor: "Airline strike compensation",
     slug: "airline-strike",
     verdict: "Usually still owed",
     text: "A strike by the airline's own pilots or cabin crew — lawful (Airhelp v SAS, C-28/20) or wildcat (Krüsemann, C-195/17) — is part of normal operations, so compensation can still be due. This is different from a strike by people the airline doesn't employ.",
   },
   {
     reason: "“It was the weather.”",
+    anchor: "Weather delay compensation",
     slug: "weather",
     verdict: "Often genuinely extraordinary",
     text: "Severe weather that makes the flight unsafe is usually an extraordinary circumstance, so cash compensation normally isn't owed — be realistic here. But the airline must prove the weather actually hit your flight and that it took all reasonable measures; if comparable flights operated, the defence can fail.",
   },
   {
     reason: "“Air-traffic control / an ATC strike caused it.”",
+    anchor: "ATC strike compensation",
     slug: "atc-strike",
     verdict: "Usually genuinely extraordinary",
     text: "ATC is run by national authorities, not the airline, so an ATC decision or strike is normally outside its control and compensation usually isn't due. Your right to care and to a refund or re-routing still stands.",
@@ -259,7 +263,7 @@ export default function RejectedPage() {
             </div>
             <p className="mt-2 text-slate-700">{r.text}</p>
             <Link href={`/flight-delay-compensation/${r.slug}/`} className="mt-2 inline-block text-sm text-sky-700 underline">
-              Full breakdown →
+              {r.anchor} →
             </Link>
           </div>
         ))}

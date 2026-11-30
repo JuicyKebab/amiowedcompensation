@@ -34,18 +34,18 @@ export default function Home() {
       <section className="mt-14">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="text-xl font-semibold text-slate-900">Compensation by airline</h2>
-          <Link href="/flight-delay-compensation" className="text-sm font-medium text-sky-700 hover:underline">See all airlines &amp; scenarios →</Link>
+          <Link href="/flight-delay-compensation" className="text-sm font-medium text-sky-700 hover:underline">Flight delay compensation by airline →</Link>
         </div>
         <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {AIRLINES.map((a) => (
             <li key={a.slug} className="rounded-lg border border-slate-200 bg-white p-4">
               <span className="font-medium text-slate-900">{a.name} compensation</span>
               <span className="mt-1.5 flex gap-4 text-sm">
-                <Link href={`/${pageSlug(a, "delay")}/`} className="text-sky-700 hover:underline">delay →</Link>
+                <Link href={`/${pageSlug(a, "delay")}/`} className="text-sky-700 hover:underline">delay compensation →</Link>
                 {/* jet2-flight-cancellation-compensation redirect naar de delay-variant
                     (worker.js, GSC-cannibalisatie 27 okt) -- geen eigen link meer. */}
                 {a.slug !== "jet2" && (
-                  <Link href={`/${pageSlug(a, "cancellation")}/`} className="text-sky-700 hover:underline">cancellation →</Link>
+                  <Link href={`/${pageSlug(a, "cancellation")}/`} className="text-sky-700 hover:underline">cancellation compensation →</Link>
                 )}
               </span>
             </li>

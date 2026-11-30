@@ -118,7 +118,7 @@ export default async function AirlinePage({ params }) {
             : <>{airline.name} is not in an approved ADR scheme, so the <strong>CAA&rsquo;s PACT team</strong> reviews complaints (it can&rsquo;t make a binding decision) and small claims is the backstop.</>}
         </p>
         <Link href="/flight-compensation-airline-rejected" className="mt-3 inline-block rounded-md bg-sky-700 px-4 py-2 text-sm font-medium text-white hover:bg-sky-800">
-          How to escalate a rejected claim →
+          What to do if the airline rejects your claim →
         </Link>
       </section>
 
