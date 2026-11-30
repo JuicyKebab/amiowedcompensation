@@ -46,9 +46,9 @@ export default function Verdict({ result, context }) {
           <span className="text-emerald-700">Amounts verified {VERIFIED}.</span>
         </p>
         <p className="mt-3 text-sm text-slate-700">
-          This assumes the {result.trigger === "cancellation" ? "cancellation" : "delay"} was within the airline's
-          control. No compensation is due for <strong>extraordinary circumstances</strong> (extreme weather, ATC
-          strikes, security). You may be owed this whether or not you also get a refund.
+          That figure holds if the {result.trigger === "cancellation" ? "cancellation" : "delay"} was within the
+          airline&rsquo;s control. Nothing is due for <strong>extraordinary circumstances</strong> (extreme weather, ATC
+          strikes, security). And this is separate from any refund — you can be owed both.
         </p>
         <KeepWidget symbol={result.symbol} amount={result.amount} />
         <Routes claimHref={claimLetterHref(result, context)} />
@@ -78,8 +78,8 @@ function Routes({ claimHref = "/claim-letter/" }) {
       <div className="rounded-lg border border-slate-200 bg-white p-4">
         <p className="font-semibold text-slate-900">Claim it yourself — free</p>
         <p className="mt-1 text-sm text-slate-600">
-          Write to the airline citing UK261/EU261 with your flight details. If refused, escalate to the CAA (UK) or the
-          national enforcement body (EU). Keeps 100% of the payout.
+          Write to the airline, cite UK261/EU261 and give your flight details. If it refuses, take it to the CAA (UK) or
+          the national enforcement body (EU). You keep every penny of the payout.
         </p>
         <a href={claimHref} className="mt-2 inline-block text-sm font-medium text-sky-700 hover:underline">
           Use our free claim letter, pre-filled →

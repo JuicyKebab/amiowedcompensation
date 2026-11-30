@@ -25,8 +25,9 @@ export default function Compare() {
     <div className="mx-auto max-w-3xl px-4 py-10">
       <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">UK261 vs EU261</h1>
       <p className="mt-4 text-lg text-slate-700">
-        After Brexit the UK kept EU261 almost word-for-word as UK261. The rules and thresholds match; the differences are
-        which flights each covers, the currency, and who enforces it. (As of {VERIFIED}.)
+        After Brexit the UK copied EU261 almost word-for-word into UK261, so the thresholds and the payouts match. The
+        gap is narrow and practical: the departure points each one covers, pounds versus euros, and who you escalate to
+        if a claim is refused. (As of {VERIFIED}.)
       </p>
       <div className="mt-6 overflow-x-auto">
         <table className="w-full border-collapse text-sm">

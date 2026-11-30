@@ -14,11 +14,11 @@ export const metadata = {
 };
 
 const faqs = [
-  { q: "What is EU261?", a: "EU Regulation 261/2004 gives air passengers a fixed cash payment when a flight departing the EU (or arriving in the EU on an EU airline) is delayed 3+ hours at arrival, cancelled with under 14 days' notice, or overbooked, and the cause was within the airline's control." },
-  { q: "How much is EU261 compensation?", a: `${r.symbol}${r.bands.short} for flights up to 1,500 km, ${r.symbol}${r.bands.medium} for 1,500–3,500 km, and ${r.symbol}${r.bands.long} for over 3,500 km. For 3–4 hour delays on the longest band the amount can be halved. Verified ${VERIFIED}.` },
-  { q: "When is EU261 compensation not due?", a: "For extraordinary circumstances outside the airline's control (extreme weather, ATC strikes, security), or cancellations notified 14+ days ahead." },
-  { q: "How do I claim EU261 compensation?", a: "Write to the airline citing Regulation 261/2004; if refused, escalate to the national enforcement body in the relevant EU country. Claiming yourself is free, or a claim agency can handle it for a success fee." },
-  { q: "Is there a deadline to claim EU261 compensation?", a: "Today the deadline follows national law, often two to six years depending on the country. Under the 2026 reform approved on 7 July 2026, it will be cut to 9 months from your flight's departure once the new rules take effect (expected from 2027). The compensation amounts do not change." },
+  { q: "What is EU261?", a: "EU Regulation 261/2004 is the law that hands air passengers a fixed cash payment when a flight departing the EU — or arriving in the EU on an EU airline — is delayed 3+ hours at arrival, cancelled with under 14 days' notice, or overbooked, and the cause was within the airline's control." },
+  { q: "How much is EU261 compensation?", a: `It's ${r.symbol}${r.bands.short} up to 1,500 km, ${r.symbol}${r.bands.medium} from 1,500–3,500 km, and ${r.symbol}${r.bands.long} beyond 3,500 km. A 3–4 hour delay on the longest band can be halved. Verified ${VERIFIED}.` },
+  { q: "When is EU261 compensation not due?", a: "When an extraordinary circumstance outside the airline's control is to blame (extreme weather, ATC strikes, security), or when a cancellation was notified 14+ days ahead." },
+  { q: "How do I claim EU261 compensation?", a: "Write to the airline and cite Regulation 261/2004. If it refuses, escalate to the national enforcement body in the relevant EU country. Doing it yourself is free; a claim agency will handle it for a success fee." },
+  { q: "Is there a deadline to claim EU261 compensation?", a: "Right now the deadline follows national law, often two to six years depending on the country. Under the 2026 reform approved on 7 July 2026, that drops to 9 months from your flight's departure once the new rules take effect (expected from 2027). The compensation amounts do not change." },
 ];
 
 export default function EU261() {
@@ -28,16 +28,16 @@ export default function EU261() {
       <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">EU261 flight compensation, explained</h1>
       <Byline className="mt-3" />
       <p className="mt-4 text-lg text-slate-700">
-        If your flight departed the EU and was delayed 3+ hours on arrival or cancelled with under 14 days&rsquo; notice,
-        EU261 entitles you to {r.symbol}{r.bands.short}–{r.symbol}{r.bands.long}, set by distance, unless the cause was
+        If your flight left the EU and landed 3+ hours late, or was cancelled on under 14 days&rsquo; notice, EU261 puts
+        you in line for {r.symbol}{r.bands.short}–{r.symbol}{r.bands.long}, set by distance — unless the cause was
         outside the airline&rsquo;s control. (As of {VERIFIED}.)
       </p>
       <div className="mt-6 rounded-xl border border-sky-200 bg-sky-50 p-5">
         <h2 className="text-lg font-semibold text-sky-900">2026 reform: a shorter claim window is coming</h2>
         <p className="mt-2 text-slate-700">
-          On 7 July 2026 the European Parliament approved a reform of these rules. Once it takes effect, you will have
-          9 months from your flight&rsquo;s departure to file a claim. It is not in force yet (expected from 2027), so for
-          now the existing national time limits still apply, often two to six years depending on the country. The
+          On 7 July 2026 the European Parliament approved a reform of these rules. Once it&rsquo;s in force, you&rsquo;ll
+          have 9 months from your flight&rsquo;s departure to file a claim. It is not live yet (expected from 2027), so
+          for now the existing national time limits still apply, often two to six years depending on the country. The
           compensation amounts (up to {r.symbol}{r.bands.long}) do not change.
         </p>
       </div>

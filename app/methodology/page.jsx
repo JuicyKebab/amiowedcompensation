@@ -14,28 +14,28 @@ export default function Methodology() {
 
       <h2 className="mt-8 text-xl font-semibold text-slate-900">Eligibility</h2>
       <p className="mt-2 text-slate-700">
-        We apply the rule for the departure region: flights from the UK fall under UK261, flights from the EU under EU261,
-        and flights into the UK/EU on a UK/EU airline are covered too. A claim is likely when arrival delay is 3 hours or
-        more (or the flight was cancelled with under 14 days&rsquo; notice) and the cause was within the airline&rsquo;s
-        control.
+        The rule follows the departure region. A flight out of the UK is judged under UK261 and one out of the EU under
+        EU261; a flight into the UK or EU on a UK or EU airline counts too. A claim is likely once the arrival delay hits
+        3 hours or more — or the flight was cancelled with under 14 days&rsquo; notice — and the cause was something the
+        airline could control.
       </p>
 
       <h2 className="mt-8 text-xl font-semibold text-slate-900">Amounts</h2>
       <p className="mt-2 text-slate-700">
-        Fixed by great-circle flight distance: {RULES.UK261.symbol}{RULES.UK261.bands.short}/{RULES.UK261.symbol}{RULES.UK261.bands.medium}/{RULES.UK261.symbol}{RULES.UK261.bands.long} (UK261) and {RULES.EU261.symbol}{RULES.EU261.bands.short}/{RULES.EU261.symbol}{RULES.EU261.bands.medium}/{RULES.EU261.symbol}{RULES.EU261.bands.long} (EU261) for the up-to-1,500 km, 1,500–3,500 km and over-3,500 km bands. Delays of 3–4 hours on the longest band can be halved.
+        The payout is fixed by great-circle distance, not by ticket price: {RULES.UK261.symbol}{RULES.UK261.bands.short}/{RULES.UK261.symbol}{RULES.UK261.bands.medium}/{RULES.UK261.symbol}{RULES.UK261.bands.long} under UK261 and {RULES.EU261.symbol}{RULES.EU261.bands.short}/{RULES.EU261.symbol}{RULES.EU261.bands.medium}/{RULES.EU261.symbol}{RULES.EU261.bands.long} under EU261, for the up-to-1,500 km, 1,500–3,500 km and over-3,500 km bands. A 3–4 hour delay on the longest band can be halved.
       </p>
 
       <h2 className="mt-8 text-xl font-semibold text-slate-900">Data sources</h2>
       <p className="mt-2 text-slate-700">
-        Rules from the UK CAA and EU Regulation 261/2004. Live flight status from a third-party aviation data provider
-        (recent flights). Distances computed from published airport coordinates.
+        The rules come from the UK CAA and EU Regulation 261/2004. Live flight status comes from a third-party aviation
+        data provider and reaches recent flights. Distances are computed from published airport coordinates.
       </p>
 
       <h2 className="mt-8 text-xl font-semibold text-slate-900">Honest limits</h2>
       <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">
-        <li>Live lookup covers roughly the last 6 months; older flights use the manual calculator.</li>
-        <li>We cannot see the airline&rsquo;s reason, so &ldquo;extraordinary circumstances&rdquo; can void an otherwise-eligible claim. Our verdict is a likelihood, not a guarantee.</li>
-        <li>Amounts and rules can change (EU261 is under review); we date every figure and re-verify it.</li>
+        <li>The live lookup reaches back roughly six months; for anything older, use the manual calculator.</li>
+        <li>We can&rsquo;t see the airline&rsquo;s reason, so an &ldquo;extraordinary circumstances&rdquo; defence can sink an otherwise-eligible claim. Treat the verdict as a likelihood, not a guarantee.</li>
+        <li>Amounts and rules move (EU261 is under review), so we date every figure and re-verify it.</li>
       </ul>
     </div>
   );

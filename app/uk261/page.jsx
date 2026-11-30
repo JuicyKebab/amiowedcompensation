@@ -14,10 +14,10 @@ export const metadata = {
 };
 
 const faqs = [
-  { q: "What is UK261?", a: "UK261 is the UK's retained version of EU Regulation 261/2004 after Brexit. It gives passengers a fixed cash payment when a flight departing the UK (or arriving in the UK on a UK/EU airline) is delayed 3+ hours, cancelled with under 14 days' notice, or overbooked, and the cause was within the airline's control." },
-  { q: `How much is UK261 compensation?`, a: `${r.symbol}${r.bands.short} for flights up to 1,500 km, ${r.symbol}${r.bands.medium} for 1,500–3,500 km, and ${r.symbol}${r.bands.long} for over 3,500 km. For 3–4 hour delays on the longest band the amount can be halved. Verified ${VERIFIED}.` },
-  { q: "When do I not get UK261 compensation?", a: "When the delay or cancellation was caused by an extraordinary circumstance outside the airline's control (extreme weather, air traffic control strikes, security risks), or when a cancellation was notified 14+ days ahead." },
-  { q: "How do I claim UK261 compensation?", a: "Write to the airline citing UK261 with your flight details; if refused, escalate to the Civil Aviation Authority (CAA) or an alternative dispute resolution body. It's free to claim yourself; agencies will do it for a success fee." },
+  { q: "What is UK261?", a: "UK261 is Britain's retained version of EU Regulation 261/2004, kept on after Brexit. It pays passengers a fixed cash sum when a flight departing the UK — or arriving in the UK on a UK/EU airline — is delayed 3+ hours, cancelled with under 14 days' notice, or overbooked, and the cause was within the airline's control." },
+  { q: `How much is UK261 compensation?`, a: `It's ${r.symbol}${r.bands.short} up to 1,500 km, ${r.symbol}${r.bands.medium} from 1,500–3,500 km, and ${r.symbol}${r.bands.long} beyond 3,500 km. A 3–4 hour delay on the longest band can be halved. Verified ${VERIFIED}.` },
+  { q: "When do I not get UK261 compensation?", a: "When an extraordinary circumstance outside the airline's control caused it (extreme weather, air traffic control strikes, security risks), or when a cancellation was notified 14+ days ahead." },
+  { q: "How do I claim UK261 compensation?", a: "Write to the airline and cite UK261 with your flight details. If it refuses, escalate to the Civil Aviation Authority (CAA) or an alternative dispute resolution body. Claiming yourself is free; agencies will do it for a success fee." },
 ];
 
 export default function UK261() {
@@ -27,8 +27,8 @@ export default function UK261() {
       <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">UK261 flight compensation, explained</h1>
       <Byline className="mt-3" />
       <p className="mt-4 text-lg text-slate-700">
-        If your flight departed the UK and was delayed 3+ hours or cancelled with under 14 days&rsquo; notice, UK261
-        entitles you to {r.symbol}{r.bands.short}–{r.symbol}{r.bands.long}, set by distance, unless the cause was outside
+        If your flight left the UK and was delayed 3+ hours or cancelled on under 14 days&rsquo; notice, UK261 puts you
+        in line for {r.symbol}{r.bands.short}–{r.symbol}{r.bands.long}, set by distance — unless the cause was outside
         the airline&rsquo;s control. (As of {VERIFIED}.)
       </p>
       <Faq faqs={faqs} />

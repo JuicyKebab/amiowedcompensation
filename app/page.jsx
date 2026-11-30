@@ -15,7 +15,7 @@ export default function Home() {
           Was your flight delayed or cancelled? See what you&rsquo;re owed.
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-slate-600">
-          Check your exact flight against UK261 and EU261. If you qualify you could be owed {uk.symbol}{uk.bands.short}–{uk.symbol}{uk.bands.long} or {eu.symbol}{eu.bands.short}–{eu.symbol}{eu.bands.long}. We show the free do-it-yourself route next to the paid one. No account.
+          Put your flight through the UK261 and EU261 rules and see where it lands. Qualify, and you could be owed {uk.symbol}{uk.bands.short}–{uk.symbol}{uk.bands.long} or {eu.symbol}{eu.bands.short}–{eu.symbol}{eu.bands.long}. We put the free do-it-yourself route right next to the paid one, so you can weigh them yourself. No account.
         </p>
       </section>
 

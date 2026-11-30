@@ -17,10 +17,10 @@ export default function ClaimLetter() {
         Free flight-compensation claim letter
       </h1>
       <p className="mt-4 text-lg text-slate-700">
-        Claiming direct is free and keeps 100% of the payout. Copy the template below, fill in the{" "}
+        Claiming direct is free, and every penny of the payout stays yours. Copy the template below, fill in the{" "}
         <span className="rounded bg-amber-100 px-1">[highlighted]</span> parts, and send it to the airline&rsquo;s
-        customer-relations address. No agency, no fee. If you arrived here from the calculator, your route, dates and
-        amount are already filled in below.
+        customer-relations address — no agency, no fee. If you came here from the calculator, your route, dates and
+        amount are already dropped in below.
       </p>
 
       <div className="mt-6 flex flex-wrap gap-3 print:hidden">

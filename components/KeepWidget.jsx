@@ -18,17 +18,17 @@ export default function KeepWidget({ symbol, amount, label }) {
       <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
         <li>
           <strong>Claim it yourself:</strong>{" "}
-          <span className="tabular-nums">{symbol}{amount}</span> (free — you keep 100%).
+          <span className="tabular-nums">{symbol}{amount}</span>, free — the whole amount is yours.
         </li>
         <li>
-          <strong>Via a claim agency</strong> at a <em>typical</em> {FEE_LOW * 100}–{FEE_HIGH * 100}% success fee:
-          you&rsquo;d keep roughly{" "}
+          <strong>Through a claim agency</strong> on a <em>typical</em> {FEE_LOW * 100}–{FEE_HIGH * 100}% success fee,
+          you&rsquo;d walk away with roughly{" "}
           <span className="tabular-nums">{symbol}{keepLow}–{symbol}{keepHigh}</span>.
         </li>
       </ul>
       <p className="mt-2 text-xs text-slate-500">
-        The {FEE_LOW * 100}–{FEE_HIGH * 100}% figure is the typical range agencies charge, not a specific quote; an
-        agency can be worth it if you&rsquo;d rather not handle the paperwork or the airline disputes the claim.
+        That {FEE_LOW * 100}–{FEE_HIGH * 100}% is the usual range agencies charge, not a quote for your claim. The fee
+        buys you out of the paperwork, and it can earn its keep when an airline digs in on a disputed claim.
       </p>
     </div>
   );

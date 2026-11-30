@@ -13,7 +13,7 @@ export const AIRLINES = [
     slug: "ryanair", name: "Ryanair", iata: "FR", region: "EU",
     type: "Ireland's low-cost carrier and Europe's largest airline by passengers", hubs: ["Dublin", "London Stansted"],
     site: "https://www.ryanair.com",
-    note: "As an EU (Irish) airline, Ryanair's flights from the EU are covered by EU261 and from the UK by UK261. Ryanair is known for firmly contesting claims it considers extraordinary circumstances, so keep the airline's stated reason.",
+    note: "Ryanair is an Irish carrier, so EU261 governs the flights it runs out of the EU and UK261 covers the ones leaving the UK. One Ryanair-specific point: it has a reputation for pushing back hard on claims it reads as extraordinary circumstances, so hold on to the reason it gave you.",
   },
   {
     slug: "easyjet", name: "easyJet", iata: "U2", region: "UK",
@@ -37,7 +37,7 @@ export const AIRLINES = [
     slug: "wizz-air", name: "Wizz Air", iata: "W6", region: "EU",
     type: "a Hungarian low-cost carrier", hubs: ["London Luton", "Budapest"],
     site: "https://wizzair.com",
-    note: "As an EU (Hungarian) airline, Wizz Air's EU departures are covered by EU261 and its UK departures by UK261.",
+    note: "Wizz Air is Hungarian, which makes it an EU carrier: EU261 applies to its departures from the EU, and UK261 to anything it flies out of the UK.",
   },
   {
     slug: "virgin-atlantic", name: "Virgin Atlantic", iata: "VS", region: "UK",
@@ -49,19 +49,19 @@ export const AIRLINES = [
     slug: "lufthansa", name: "Lufthansa", iata: "LH", region: "EU",
     type: "Germany's full-service flag carrier", hubs: ["Frankfurt", "Munich"],
     site: "https://www.lufthansa.com",
-    note: "As an EU (German) airline, Lufthansa's EU departures are covered by EU261 and its UK departures by UK261.",
+    note: "Being a German airline puts Lufthansa inside the EU regime — EU261 for flights leaving the EU, UK261 for flights leaving the UK.",
   },
   {
     slug: "emirates", name: "Emirates", iata: "EK", region: "OTHER",
     type: "a UAE (non-EU/UK) long-haul carrier", hubs: ["Dubai"],
     site: "https://www.emirates.com",
-    note: "This is the key nuance for Emirates: UK261/EU261 apply only when your Emirates flight departs an EU or UK airport. An Emirates flight into the UK or EU from Dubai is not covered, because the rules do not extend to non-EU/UK airlines arriving from outside.",
+    note: "Emirates is where it gets specific. UK261/EU261 apply only when your Emirates flight departs an EU or UK airport. An Emirates flight into the UK or EU from Dubai is not covered, because the rules do not extend to non-EU/UK airlines arriving from outside.",
   },
   {
     slug: "aer-lingus", name: "Aer Lingus", iata: "EI", region: "EU",
     type: "Ireland's flag carrier", hubs: ["Dublin"],
     site: "https://www.aerlingus.com",
-    note: "As an EU (Irish) airline, Aer Lingus's EU departures are covered by EU261 and its UK departures by UK261.",
+    note: "Aer Lingus is Irish, and therefore an EU carrier, so its EU departures sit under EU261 and its UK departures under UK261.",
   },
   {
     slug: "klm", name: "KLM", iata: "KL", region: "EU",

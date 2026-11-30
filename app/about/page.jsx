@@ -11,28 +11,29 @@ export default function About() {
     <div className="mx-auto max-w-3xl px-4 py-10">
       <h1 className="text-3xl font-bold tracking-tight text-slate-900">About {SITE.name}</h1>
       <p className="mt-4 text-lg text-slate-700">
-        {SITE.name} is an independent flight-compensation checker. We are not a claim agency and we don&rsquo;t process
-        claims. We tell you whether your delayed or cancelled flight likely qualifies under UK261 or EU261, how much, and
-        the two ways to claim.
+        {SITE.name} is an independent flight-compensation checker. We&rsquo;re not a claim agency and we don&rsquo;t
+        process claims. What we do is tell you whether a delayed or cancelled flight likely qualifies under UK261 or
+        EU261, what it&rsquo;s worth, and the two ways to go after it.
       </p>
       <h2 className="mt-8 text-xl font-semibold text-slate-900">What {SITE.name} is</h2>
       <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">
-        <li>{SITE.name} is an independent flight-compensation checker for UK261 and EU261.</li>
-        <li>{SITE.name} calculates compensation from the regulation&rsquo;s distance bands and delay thresholds.</li>
-        <li>{SITE.name} shows the free claim route before any paid claim agency.</li>
-        <li>{SITE.name} publishes its sources and the date each amount was last verified on the methodology page.</li>
+        <li>An independent checker built around the UK261 and EU261 rules — not an agency.</li>
+        <li>It works out the amount straight from the regulation&rsquo;s distance bands and delay thresholds.</li>
+        <li>It puts the free claim route ahead of any paid agency.</li>
+        <li>Every figure carries its source and the date it was last verified, listed on the methodology page.</li>
       </ul>
       <h2 className="mt-8 text-xl font-semibold text-slate-900">How we make money</h2>
       <p className="mt-2 text-slate-700">{AFFILIATE.disclosure} {AFFILIATE.feeNote}</p>
       <p className="mt-2 text-slate-700">
-        That&rsquo;s why every verdict shows the <strong>free do-it-yourself route first</strong>: contact the airline,
-        cite the regulation, and escalate to the regulator if refused. Using an agency is optional and only worth it if
-        you&rsquo;d rather not do the paperwork.
+        That&rsquo;s the reason every verdict leads with the <strong>free do-it-yourself route</strong>: write to the
+        airline, cite the regulation, and escalate to the regulator if you&rsquo;re refused. An agency is an optional
+        convenience, worth paying for mainly when you&rsquo;d rather hand off the paperwork.
       </p>
       <h2 className="mt-8 text-xl font-semibold text-slate-900">Not legal advice</h2>
       <p className="mt-2 text-slate-700">
-        We give general information on air passenger rights. Compensation is never guaranteed, the airline&rsquo;s stated
-        cause matters, and rules can change. For a disputed claim, consider the regulator or legal advice.
+        We give general information on air passenger rights, not legal advice. Compensation is never guaranteed, the
+        airline&rsquo;s stated cause matters, and the rules can change. If a claim gets disputed, the regulator or a
+        solicitor is your next stop.
       </p>
     </div>
   );
