@@ -54,7 +54,11 @@ export default function Pillar() {
             <span className="font-medium text-slate-900">{a.name}</span>
             <span className="mt-1.5 flex gap-4 text-sm">
               <Link href={`/${pageSlug(a, "delay")}/`} className="text-sky-700 hover:underline">delay →</Link>
-              <Link href={`/${pageSlug(a, "cancellation")}/`} className="text-sky-700 hover:underline">cancellation →</Link>
+              {/* jet2-flight-cancellation-compensation redirect naar de delay-variant
+                  (worker.js, GSC-cannibalisatie 27 okt) -- geen eigen link meer. */}
+              {a.slug !== "jet2" && (
+                <Link href={`/${pageSlug(a, "cancellation")}/`} className="text-sky-700 hover:underline">cancellation →</Link>
+              )}
             </span>
           </li>
         ))}

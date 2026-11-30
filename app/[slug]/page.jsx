@@ -32,6 +32,7 @@ export default async function AirlinePage({ params }) {
   const url = absoluteUrl(`/${slug}/`);
   const trail = [
     { name: "Home", path: "/" },
+    { name: "Flight delay compensation", path: "/flight-delay-compensation/" },
     { name: c.h1, path: `/${slug}/` },
   ];
   const counterpart = scenario === "delay" ? "cancellation" : "delay";
@@ -44,7 +45,7 @@ export default async function AirlinePage({ params }) {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <nav className="text-sm text-slate-500">
-        <Link href="/" className="hover:text-sky-700">Home</Link> <span>/</span> <span className="text-slate-700">{c.h1}</span>
+        <Link href="/" className="hover:text-sky-700">Home</Link> <span>/</span> <Link href="/flight-delay-compensation" className="hover:text-sky-700">Flight delay compensation</Link> <span>/</span> <span className="text-slate-700">{c.h1}</span>
       </nav>
 
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">{c.h1}</h1>
@@ -109,16 +110,30 @@ export default async function AirlinePage({ params }) {
             </>
           )}
           {counterpartRetired && "See the rules: "}
-          <Link href="/uk261" className="text-sky-700 underline">UK261</Link> and{" "}
-          <Link href="/eu261" className="text-sky-700 underline">EU261</Link>.
+          <Link href="/uk261" className="text-sky-700 underline">UK261</Link>,{" "}
+          <Link href="/eu261" className="text-sky-700 underline">EU261</Link> and{" "}
+          <Link href="/uk261-vs-eu261" className="text-sky-700 underline">UK261 vs EU261</Link>.
+        </p>
+        <p className="mt-3 text-slate-700">
+          Ready to claim? Use our{" "}
+          <Link href="/claim-letter" className="font-medium text-sky-700 underline">free claim letter template</Link>
+          {" "}to do it yourself, or see{" "}
+          <Link href="/flight-delay-compensation" className="font-medium text-sky-700 underline">all airline compensation pages →</Link>.
         </p>
         <h3 className="mt-5 text-sm font-semibold uppercase tracking-wide text-slate-500">Other airlines</h3>
         <ul className="mt-3 flex flex-wrap gap-2">
           {siblings.map((s) => (
-            <li key={s.slug}>
+            <li key={s.slug} className="flex gap-2">
               <Link href={`/${pageSlug(s, "delay")}/`} className="inline-block rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm hover:border-sky-600">
                 {s.name} delay compensation
               </Link>
+              {/* jet2-flight-cancellation-compensation redirect naar de delay-variant
+                  (worker.js, GSC-cannibalisatie 27 okt) -- geen eigen link meer. */}
+              {s.slug !== "jet2" && (
+                <Link href={`/${pageSlug(s, "cancellation")}/`} className="inline-block rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm hover:border-sky-600">
+                  {s.name} cancellation compensation
+                </Link>
+              )}
             </li>
           ))}
         </ul>

@@ -38,6 +38,7 @@ export default function RootLayout({ children }) {
         <footer className="mt-16 border-t border-slate-200 bg-white">
           <div className="mx-auto max-w-5xl px-4 py-8 text-sm text-slate-500">
             <div className="flex flex-wrap gap-x-5 gap-y-2">
+              <Link href="/flight-delay-compensation" className="hover:text-sky-700">Compensation by airline</Link>
               <Link href="/claim-letter" className="hover:text-sky-700">Free claim letter</Link>
               <Link href="/about" className="hover:text-sky-700">About & affiliate disclosure</Link>
               <Link href="/methodology" className="hover:text-sky-700">Methodology</Link>

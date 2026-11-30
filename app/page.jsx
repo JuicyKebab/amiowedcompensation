@@ -32,7 +32,10 @@ export default function Home() {
       </section>
 
       <section className="mt-14">
-        <h2 className="text-xl font-semibold text-slate-900">Compensation by airline</h2>
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 className="text-xl font-semibold text-slate-900">Compensation by airline</h2>
+          <Link href="/flight-delay-compensation" className="text-sm font-medium text-sky-700 hover:underline">See all airlines &amp; scenarios →</Link>
+        </div>
         <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {AIRLINES.map((a) => (
             <li key={a.slug} className="rounded-lg border border-slate-200 bg-white p-4">
