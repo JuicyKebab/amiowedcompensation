@@ -63,6 +63,12 @@ export const AIRLINES = [
     site: "https://www.aerlingus.com",
     note: "As an EU (Irish) airline, Aer Lingus's EU departures are covered by EU261 and its UK departures by UK261.",
   },
+  {
+    slug: "klm", name: "KLM", iata: "KL", region: "EU",
+    type: "the Netherlands' full-service flag carrier (part of the Air France-KLM group)", hubs: ["Amsterdam Schiphol"],
+    site: "https://www.klm.com",
+    note: "As an EU (Dutch) airline, KLM's departures from the EU/EEA are covered by EU261 and its departures from the UK by UK261. Most long-haul KLM flights route via its Amsterdam Schiphol hub, so a delayed connection is assessed on your final-destination arrival time.",
+  },
 ];
 
 export const SCENARIOS = ["delay", "cancellation"];
