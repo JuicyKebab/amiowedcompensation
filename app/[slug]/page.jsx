@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Faq from "@/components/Faq";
+import Byline from "@/components/Byline";
+import KeepWidget from "@/components/KeepWidget";
 import JsonLd from "@/components/JsonLd";
 import { allAirlinePages, findAirlinePage, siblingAirlines, pageSlug } from "@/data/airlines";
 import { buildAirlinePage } from "@/lib/content";
@@ -41,6 +43,9 @@ export default async function AirlinePage({ params }) {
   // 27 okt) -- de "Also see counterpart" link zou anders naar zichzelf terugwijzen.
   const counterpartRetired = counterpartSlug === "jet2-flight-cancellation-compensation";
   const siblings = siblingAirlines(airline.slug, 5);
+  // Worked keep-100% example on the highest (long-haul) band of the regime that
+  // primarily applies to this carrier. Real band amount, not an invented figure.
+  const exRule = airline.region === "EU" ? eu : uk;
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
@@ -49,6 +54,7 @@ export default async function AirlinePage({ params }) {
       </nav>
 
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">{c.h1}</h1>
+      <Byline className="mt-3" />
       <p className="mt-4 text-lg text-slate-700">{c.lead}</p>
 
       <div className="mt-6 flex flex-wrap gap-3 text-sm">
@@ -77,6 +83,12 @@ export default async function AirlinePage({ params }) {
         Fixed amounts by distance. For 3–4 hour delays on the longest band the amount can be halved. Amounts verified {VERIFIED} · sources:{" "}
         <a className="underline" href={uk.source} rel="nofollow">CAA</a>, <a className="underline" href={eu.source} rel="nofollow">EU Reg 261/2004</a>.
       </p>
+
+      <KeepWidget
+        symbol={exRule.symbol}
+        amount={exRule.bands.long}
+        label={`example on the highest band (a long-haul flight over 3,500 km under ${exRule.label})`}
+      />
 
       <h2 className="mt-10 text-2xl font-semibold text-slate-900">Does UK261 or EU261 apply to {airline.name}?</h2>
       <p className="mt-3 text-pretty text-slate-700">{c.regimeNote}</p>

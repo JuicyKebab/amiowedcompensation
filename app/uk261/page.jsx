@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Faq from "@/components/Faq";
+import Byline from "@/components/Byline";
 import JsonLd from "@/components/JsonLd";
 import { RULES, VERIFIED } from "@/lib/rules";
 import { absoluteUrl } from "@/lib/site";
@@ -24,6 +25,7 @@ export default function UK261() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">UK261 flight compensation, explained</h1>
+      <Byline className="mt-3" />
       <p className="mt-4 text-lg text-slate-700">
         If your flight departed the UK and was delayed 3+ hours or cancelled with under 14 days&rsquo; notice, UK261
         entitles you to {r.symbol}{r.bands.short}–{r.symbol}{r.bands.long}, set by distance, unless the cause was outside

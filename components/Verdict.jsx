@@ -1,5 +1,26 @@
 import { AFFILIATE } from "@/lib/site";
 import { VERIFIED } from "@/lib/rules";
+import KeepWidget from "@/components/KeepWidget";
+
+// Build a /claim-letter link pre-filled from the real computed verdict + the route
+// context the calculator collected. Static-export-safe: just URL query params that the
+// claim-letter page reads client-side. Falls back to the blank template if context missing.
+function claimLetterHref(result, context) {
+  const p = new URLSearchParams();
+  const ctx = context || {};
+  if (ctx.from) p.set("from", ctx.from);
+  if (ctx.to) p.set("to", ctx.to);
+  if (ctx.date) p.set("date", ctx.date);
+  if (result.trigger === "cancellation") {
+    if (ctx.notice != null && ctx.notice !== "") p.set("notice", String(ctx.notice));
+  } else if (ctx.delay != null && ctx.delay !== "") {
+    p.set("delay", String(ctx.delay));
+  }
+  if (result.amount != null) p.set("amount", String(result.amount));
+  if (result.regime) p.set("regime", result.regime);
+  const qs = p.toString();
+  return qs ? `/claim-letter/?${qs}` : "/claim-letter/";
+}
 
 const REASONS = {
   route_not_covered: "This route isn't covered by UK261 or EU261 (it didn't depart the UK/EU, and wasn't a UK/EU airline arriving into the UK/EU).",
@@ -9,7 +30,7 @@ const REASONS = {
 };
 
 // Presentational; rendered inside client components. Always shows the free DIY route first.
-export default function Verdict({ result }) {
+export default function Verdict({ result, context }) {
   if (!result) return null;
   const { eligible } = result;
 
@@ -29,7 +50,8 @@ export default function Verdict({ result }) {
           control. No compensation is due for <strong>extraordinary circumstances</strong> (extreme weather, ATC
           strikes, security). You may be owed this whether or not you also get a refund.
         </p>
-        <Routes />
+        <KeepWidget symbol={result.symbol} amount={result.amount} />
+        <Routes claimHref={claimLetterHref(result, context)} />
       </div>
     );
   }
@@ -50,7 +72,7 @@ export default function Verdict({ result }) {
   );
 }
 
-function Routes() {
+function Routes({ claimHref = "/claim-letter/" }) {
   return (
     <div className="mt-5 grid gap-3 sm:grid-cols-2">
       <div className="rounded-lg border border-slate-200 bg-white p-4">
@@ -59,8 +81,8 @@ function Routes() {
           Write to the airline citing UK261/EU261 with your flight details. If refused, escalate to the CAA (UK) or the
           national enforcement body (EU). Keeps 100% of the payout.
         </p>
-        <a href="/claim-letter/" className="mt-2 inline-block text-sm font-medium text-sky-700 hover:underline">
-          Use our free claim letter →
+        <a href={claimHref} className="mt-2 inline-block text-sm font-medium text-sky-700 hover:underline">
+          Use our free claim letter, pre-filled →
         </a>
       </div>
       <div className="rounded-lg border border-slate-200 bg-white p-4">

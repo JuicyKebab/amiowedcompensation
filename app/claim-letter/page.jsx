@@ -1,7 +1,7 @@
 import Link from "next/link";
 import PrintButton from "@/components/PrintButton";
+import ClaimLetterTemplate from "@/components/ClaimLetterTemplate";
 import { SITE } from "@/lib/site";
-import { RULES } from "@/lib/rules";
 
 export const metadata = {
   title: "Free flight compensation claim letter template (UK261 / EU261)",
@@ -9,8 +9,6 @@ export const metadata = {
     "A free, ready-to-use claim letter for a delayed or cancelled flight under UK261 or EU261. Fill in the blanks, print or save as PDF, and send it to the airline yourself — keep 100% of the payout.",
   alternates: { canonical: "/claim-letter/" },
 };
-
-const uk = RULES.UK261, eu = RULES.EU261;
 
 export default function ClaimLetter() {
   return (
@@ -21,7 +19,8 @@ export default function ClaimLetter() {
       <p className="mt-4 text-lg text-slate-700">
         Claiming direct is free and keeps 100% of the payout. Copy the template below, fill in the{" "}
         <span className="rounded bg-amber-100 px-1">[highlighted]</span> parts, and send it to the airline&rsquo;s
-        customer-relations address. No agency, no fee.
+        customer-relations address. No agency, no fee. If you arrived here from the calculator, your route, dates and
+        amount are already filled in below.
       </p>
 
       <div className="mt-6 flex flex-wrap gap-3 print:hidden">
@@ -31,51 +30,7 @@ export default function ClaimLetter() {
         </Link>
       </div>
 
-      <section className="mt-8 rounded-xl border border-slate-200 bg-white p-6 text-sm leading-relaxed text-slate-800 print:border-0 print:p-0">
-        <p>[Your name]<br />[Your address]<br />[Email] · [Phone]</p>
-        <p className="mt-4">[Date]</p>
-        <p className="mt-4">[Airline name] — Customer Relations<br />[Airline address or claims email]</p>
-
-        <p className="mt-6"><strong>Re: Compensation claim under {uk.label}/{eu.label}, flight [flight number], [date]</strong></p>
-
-        <p className="mt-4">Dear Sir or Madam,</p>
-
-        <p className="mt-4">
-          I was a confirmed passenger on flight <span className="rounded bg-amber-100 px-1">[flight number]</span> from{" "}
-          <span className="rounded bg-amber-100 px-1">[departure airport]</span> to{" "}
-          <span className="rounded bg-amber-100 px-1">[arrival airport]</span> on{" "}
-          <span className="rounded bg-amber-100 px-1">[date]</span>, booking reference{" "}
-          <span className="rounded bg-amber-100 px-1">[booking ref]</span>.
-        </p>
-
-        <p className="mt-4">
-          The flight was <span className="rounded bg-amber-100 px-1">[delayed by X hours on arrival / cancelled with
-          less than 14 days&rsquo; notice]</span>. Under{" "}
-          Regulation (EC) 261/2004 (as retained in UK law for UK departures), I am entitled to fixed compensation of{" "}
-          <span className="rounded bg-amber-100 px-1">[{uk.symbol}{uk.bands.short} / {uk.symbol}{uk.bands.medium} / {uk.symbol}{uk.bands.long} or {eu.symbol}{eu.bands.short} / {eu.symbol}{eu.bands.medium} / {eu.symbol}{eu.bands.long}]</span>{" "}
-          for this flight distance and delay.
-        </p>
-
-        <p className="mt-4">
-          This compensation is separate from any refund or rerouting. To my knowledge the disruption was within your
-          control and not caused by extraordinary circumstances. If you consider it was, please provide the specific
-          reason and supporting evidence.
-        </p>
-
-        <p className="mt-4">
-          Please pay <span className="rounded bg-amber-100 px-1">[amount]</span> to{" "}
-          <span className="rounded bg-amber-100 px-1">[bank details / preferred method]</span> within 14 days. If I do
-          not receive a satisfactory response, I will escalate to{" "}
-          <span className="rounded bg-amber-100 px-1">[the UK Civil Aviation Authority / the relevant national
-          enforcement body]</span> and, if necessary, pursue the claim further.
-        </p>
-
-        <p className="mt-4">Yours faithfully,</p>
-        <p className="mt-4">[Your name]</p>
-        <p className="mt-6 text-xs text-slate-500">
-          Attach: boarding passes / booking confirmation. Keep a copy of this letter and any reply.
-        </p>
-      </section>
+      <ClaimLetterTemplate />
 
       <div className="mt-8 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm text-slate-600 print:hidden">
         <p className="font-semibold text-slate-900">How to use it</p>

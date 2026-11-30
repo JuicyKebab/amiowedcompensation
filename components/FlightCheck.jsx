@@ -19,10 +19,11 @@ export default function FlightCheck() {
   const [loading, setLoading] = useState(false);
   const [msg, setMsg] = useState(null);
   const [result, setResult] = useState(null);
+  const [ctx, setCtx] = useState(null);
 
   async function check(e) {
     e.preventDefault();
-    setLoading(true); setMsg(null); setResult(null);
+    setLoading(true); setMsg(null); setResult(null); setCtx(null);
     try {
       const res = await fetch(`/api/flight-status?flight=${encodeURIComponent(flight)}&date=${encodeURIComponent(date)}`);
       const data = await res.json();
@@ -36,14 +37,21 @@ export default function FlightCheck() {
         setMsg(`Found ${data.flight}: status ${data.status || "?"}, delay ${d}. We don't have both airports on file for an automatic verdict — use the calculator below.`);
         return;
       }
+      const delayHours = data.delayMinutes != null ? data.delayMinutes / 60 : null;
       setResult(assess({
         departureRegion: dep.region,
         arrivalRegion: arr.region,
         carrierRegion: carrierRegionFromFlight(data.flight),
         distanceKm: haversineKm(dep, arr),
         cancelled: data.cancelled,
-        delayHours: data.delayMinutes != null ? data.delayMinutes / 60 : null,
+        delayHours,
       }));
+      setCtx({
+        from: data.departureIata,
+        to: data.arrivalIata,
+        date,
+        delay: delayHours != null ? Math.round(delayHours * 10) / 10 : "",
+      });
     } catch {
       setMsg("Live lookup is unavailable right now. Use the calculator below.");
     } finally {
@@ -72,7 +80,7 @@ export default function FlightCheck() {
           {msg} <Link href="/#calculator" className="font-medium underline">Go to calculator</Link>
         </p>
       )}
-      <Verdict result={result} />
+      <Verdict result={result} context={ctx} />
     </form>
   );
 }

@@ -72,7 +72,7 @@ export default function Calculator() {
       <button className="mt-4 w-full rounded-md bg-sky-700 px-4 py-2.5 font-medium text-white hover:bg-sky-800">
         Check compensation
       </button>
-      <Verdict result={result} />
+      <Verdict result={result} context={{ from: dep, to: arr, delay, notice }} />
     </form>
   );
 }
