@@ -15,7 +15,7 @@ export function GET() {
     `- [Airline rejected your claim? How to escalate (ADR body per airline, CAA PACT, small claims)](${absoluteUrl("/flight-compensation-airline-rejected/")})`,
     "");
   L.push("## Rules", `- [UK261 explained](${absoluteUrl("/uk261/")})`, `- [EU261 explained](${absoluteUrl("/eu261/")})`, `- [UK261 vs EU261](${absoluteUrl("/uk261-vs-eu261/")})`, "");
-  L.push("## Tools", `- [Live flight-status checker](${absoluteUrl("/flight-status/")})`, `- [Compensation calculator](${absoluteUrl("/#calculator")})`, `- [Free claim letter template (UK261/EU261)](${absoluteUrl("/claim-letter/")})`, "");
+  L.push("## Tools", `- [Live flight-status checker](${absoluteUrl("/flight-status/")})`, `- [Compensation calculator](${absoluteUrl("/#calculator")})`, `- [Free claim letter template (UK261/EU261)](${absoluteUrl("/claim-letter/")})`, `- [UK flight delay and cancellation statistics 2025 by airline and airport (UK CAA data)](${absoluteUrl("/uk-flight-delay-statistics-2025/")})`, "");
   L.push("## Airlines (delay & cancellation)");
   for (const a of AIRLINES) {
     L.push(`- [${a.name} delay compensation](${absoluteUrl(`/${pageSlug(a, "delay")}/`)})`);
