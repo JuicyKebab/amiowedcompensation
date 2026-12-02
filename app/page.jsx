@@ -40,12 +40,12 @@ export default function Home() {
           {AIRLINES.map((a) => (
             <li key={a.slug} className="rounded-lg border border-slate-200 bg-white p-4">
               <span className="font-medium text-slate-900">{a.name} compensation</span>
-              <span className="mt-1.5 flex gap-4 text-sm">
-                <Link href={`/${pageSlug(a, "delay")}/`} className="text-sky-700 hover:underline">delay compensation →</Link>
+              <span className="mt-1.5 flex flex-wrap gap-x-2 text-sm">
+                <Link href={`/${pageSlug(a, "delay")}/`} className="inline-flex min-h-11 items-center px-2 text-sky-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">delay compensation →</Link>
                 {/* jet2-flight-cancellation-compensation redirect naar de delay-variant
                     (worker.js, GSC-cannibalisatie 27 okt) -- geen eigen link meer. */}
                 {a.slug !== "jet2" && (
-                  <Link href={`/${pageSlug(a, "cancellation")}/`} className="text-sky-700 hover:underline">cancellation compensation →</Link>
+                  <Link href={`/${pageSlug(a, "cancellation")}/`} className="inline-flex min-h-11 items-center px-2 text-sky-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">cancellation compensation →</Link>
                 )}
               </span>
             </li>

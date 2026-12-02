@@ -26,12 +26,20 @@ const REASONS = {
   route_not_covered: "This route isn't covered by UK261 or EU261 (it didn't depart the UK/EU, and wasn't a UK/EU airline arriving into the UK/EU).",
   delay_under_3h: "Arrival delays under 3 hours don't qualify for compensation (you may still be owed care, like meals or a hotel).",
   notice_14d_or_more: "Cancellations with 14+ days' notice don't qualify for compensation.",
+  airline_unknown: "We cannot confirm eligibility for this airline, so we are not showing an amount. Whether UK261 or EU261 applies depends on where the airline is based. Check the guidance by airline, or use the calculator and choose where the airline is based.",
   insufficient_input: "Enter the delay length (or mark it cancelled) to get a verdict.",
 };
 
 // Presentational; rendered inside client components. Always shows the free DIY route first.
 export default function Verdict({ result, context }) {
-  if (!result) return null;
+  return (
+    <div role="status" aria-live="polite">
+      {result ? <VerdictBody result={result} context={context} /> : null}
+    </div>
+  );
+}
+
+function VerdictBody({ result, context }) {
   const { eligible } = result;
 
   if (eligible === true) {
@@ -65,6 +73,21 @@ export default function Verdict({ result, context }) {
     );
   }
 
+  if (eligible === "unknown" && result.reasonCode === "airline_unknown") {
+    return (
+      <div className="mt-6 rounded-xl border border-amber-200 bg-amber-50 p-5">
+        <p className="text-sm font-semibold uppercase tracking-wide text-amber-900">Eligibility cannot be confirmed</p>
+        <p className="mt-2 text-slate-800">{REASONS.airline_unknown}</p>
+        <a href="/flight-delay-compensation/" className="mt-2 inline-flex min-h-11 items-center px-2 text-sm font-medium text-brand hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
+          Compensation rules by airline
+        </a>
+        <a href="/claim-letter/" className="mt-2 inline-flex min-h-11 items-center px-2 text-sm font-medium text-brand hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
+          Free claim letter
+        </a>
+      </div>
+    );
+  }
+
   return (
     <div className="mt-6 rounded-xl border border-slate-200 bg-white p-5">
       <p className="text-slate-700">{REASONS[result.reasonCode] || "Enter a bit more detail for a verdict."}</p>
@@ -81,7 +104,7 @@ function Routes({ claimHref = "/claim-letter/" }) {
           Write to the airline, cite UK261/EU261 and give your flight details. If it refuses, take it to the CAA (UK) or
           the national enforcement body (EU). You keep every penny of the payout.
         </p>
-        <a href={claimHref} className="mt-2 inline-block text-sm font-medium text-sky-700 hover:underline">
+        <a href={claimHref} className="mt-2 inline-flex min-h-11 items-center px-2 text-sm font-medium text-brand hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
           Use our free claim letter, pre-filled →
         </a>
       </div>
@@ -92,12 +115,12 @@ function Routes({ claimHref = "/claim-letter/" }) {
           href={AFFILIATE.airhelp || AFFILIATE.compensair}
           rel="sponsored nofollow"
           target="_blank"
-          className="mt-2 inline-block rounded-md bg-sky-700 px-3 py-1.5 text-sm font-medium text-white hover:bg-sky-800"
+          className="mt-2 inline-flex min-h-11 items-center rounded-md bg-brand px-3 text-sm font-medium text-white hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700"
         >
           Start a claim with an agency
         </a>
       </div>
-      <p className="sm:col-span-2 text-xs text-slate-400">{AFFILIATE.disclosure}</p>
+      <p className="sm:col-span-2 text-sm text-slate-600">{AFFILIATE.disclosure}</p>
     </div>
   );
 }

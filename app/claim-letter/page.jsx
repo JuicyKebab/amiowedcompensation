@@ -46,7 +46,7 @@ export default function ClaimLetter() {
         </p>
       </div>
 
-      <p className="mt-6 text-xs text-slate-400">
+      <p className="mt-6 text-xs text-slate-600">
         {SITE.name} provides general information on air passenger rights, not legal advice. Compensation is never
         guaranteed.
       </p>
