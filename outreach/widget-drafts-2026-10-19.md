@@ -1,11 +1,11 @@
-# AmIOwed widget-outreach — paste-klare drafts (19 okt 2026)
+# AmIOwed widget-outreach: paste-klare drafts (19 okt 2026)
 
 Verstuur vanuit **snoeckanthony5@gmail.com** (NIET snck.anthony). Verifieer elk adres op de site vóór verzending.
 Personaliseer regel 1 gerust verder als je het artikel opent. Geen em-dashes. Embed-asset: https://amiowedcompensation.com/embed/
 
 ---
 
-## 8. One Mile at a Time  —  tips@onemileatatime.com  (verifiëren; evt. Ben Schlappig)
+## 8. One Mile at a Time :  tips@onemileatatime.com  (verifiëren; evt. Ben Schlappig)
 **Subject:** A free EU261 calculator for your flight-compensation guides
 
 Hi Ben,
@@ -22,7 +22,7 @@ Anthony, AmIOwed
 
 ---
 
-## 9. Upgraded Points  —  press@upgradedpoints.com  (of /contact; verifiëren)
+## 9. Upgraded Points :  press@upgradedpoints.com  (of /contact; verifiëren)
 **Subject:** Keeping your EC261 update current, free calculator
 
 Hi there,
@@ -39,7 +39,7 @@ Anthony, AmIOwed
 
 ---
 
-## 10. MightyTravels  —  Torsten Jacobi (/contact; verifiëren)
+## 10. MightyTravels :  Torsten Jacobi (/contact; verifiëren)
 **Subject:** The "claim or wait" question, answered in one click
 
 Hi Torsten,
@@ -56,7 +56,7 @@ Anthony, AmIOwed
 
 ---
 
-## 11. Lilach Bullock  —  lilachbullock.com/contact  (verifiëren)
+## 11. Lilach Bullock :  lilachbullock.com/contact  (verifiëren)
 **Subject:** A free calculator for your claim-it-yourself guide
 
 Hi Lilach,
@@ -73,7 +73,7 @@ Anthony, AmIOwed
 
 ---
 
-## 12. The Miles Market  —  /contact-formulier  (verifiëren)
+## 12. The Miles Market :  /contact-formulier  (verifiëren)
 **Subject:** One more for your flight compensation comparison, the free option
 
 Hi team,
@@ -88,7 +88,7 @@ Anthony
 
 ---
 
-## 13. Nomad Lawyer  —  contact@nomadlawyer.org  (verifiëren)
+## 13. Nomad Lawyer :  contact@nomadlawyer.org  (verifiëren)
 **Subject:** A free UK261 checker for your passenger-rights guide
 
 Hi team,
@@ -105,7 +105,7 @@ Anthony, AmIOwed
 
 ---
 
-## 14. I Love Voyage  —  /contact-formulier  (verifiëren)
+## 14. I Love Voyage :  /contact-formulier  (verifiëren)
 **Subject:** A free EU261 calculator for your 2026 rules post
 
 Hi team,
@@ -122,7 +122,7 @@ Anthony, AmIOwed
 
 ---
 
-## 15. AeroTime  —  editorial@aerotime.aero  (verifiëren)
+## 15. AeroTime :  editorial@aerotime.aero  (verifiëren)
 **Subject:** One more for your flight-compensation apps piece, a free tool
 
 Hi there,

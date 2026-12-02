@@ -6,12 +6,12 @@ Jij verstuurt de mails zelf (geen verzending via Claude). Alle adressen hieronde
 
 ## Twee soorten targets, twee soorten vraag
 
-1. **Embed-targets** — onafhankelijke sites met een bestaande EU261/vluchtvertraging-gids. Vraag: zet de gratis widget in je artikel zodat lezers direct hun bedrag zien. Dit levert de sterkste, structurele link (per plaatsing een link via de attributie).
-2. **Roundup/link-targets** — "beste tools/apps"-lijstjes en resource-pagina's. Vraag: neem de calculator op in je lijst. Levert een gewone redactionele link.
+1. **Embed-targets**, onafhankelijke sites met een bestaande EU261/vluchtvertraging-gids. Vraag: zet de gratis widget in je artikel zodat lezers direct hun bedrag zien. Dit levert de sterkste, structurele link (per plaatsing een link via de attributie).
+2. **Roundup/link-targets**, "beste tools/apps"-lijstjes en resource-pagina's. Vraag: neem de calculator op in je lijst. Levert een gewone redactionele link.
 
 **Geen targets (concurrenten/claim-firma's):** AirHelp, AirAdvisor, Flightright, Click2Refund, Autopilot, HeyGyro, tripbuffer, travelshifu, flightcompensationchecker, uncompromised.travel. Die verkopen zelf claims en linken niet naar een rivaal. Enkel nuttig als positioneringsreferentie.
 
-## Targetlijst (contact geverifieerd okt 2026 — rel-check nog zelf doen)
+## Targetlijst (contact geverifieerd okt 2026: rel-check nog zelf doen)
 
 Prioriteit: begin bij de twee HOOG-zekerheid directe adressen (TPG + Chasing Whereabouts). Laatste twee (editorialge, legalshield) = laag, overweeg te skippen.
 
@@ -22,12 +22,12 @@ Prioriteit: begin bij de twee HOOG-zekerheid directe adressen (TPG + Chasing Whe
 | 3 | travelinsurenow.com/flight-delay-compensation-guide.html | Gids | hello@travelinsurenow.com | geen byline ("Now Travel"-netwerk) | Artikel noemt claimtermijnen per land (UK 3j, FR 5j, NL 6j) | Hoog |
 | 4 | govtschemes.org/flight-delay-compensation-2026/ | Info | editor@govtschemes.org (alt: news@) | "Sam" (geen achternaam) | Vergelijkt regimes EU261/UK261/APPR/VS; vraag EU261-detail aan te vullen met gratis checker | Midden |
 | 5 | thriftytraveler.com/guides/flights/eu261-compensation/ | Gids | geen email; contactformulier via footer (/contact gaf 404, pad zelf zoeken) | Peter Thornton, senior analyst | Artikel: collega wachtte 20+ weken op Air France-payout; + voorstel drempel 3u→5u | Midden |
-| 6 | editorialge.com/best-flight-delay-compensation-apps/ | Roundup | geen email bevestigd; /contact (JS-gated, handmatig verifiëren). Mogelijk PBN — voorzichtig | Sayed Haq (auteur) | Alle 8 tools in de lijst nemen 25-44% fee; die van jou is gratis | Laag |
+| 6 | editorialge.com/best-flight-delay-compensation-apps/ | Roundup | geen email bevestigd; /contact (JS-gated, handmatig verifiëren). Mogelijk PBN, voorzichtig | Sayed Haq (auteur) | Alle 8 tools in de lijst nemen 25-44% fee; die van jou is gratis | Laag |
 | 7 | legalshield.com/blog/know-your-rights-airline-passenger | Consumentenrecht | alleen generiek /contact (403 bij fetch); groot corporate, lage kans | onbevestigd | geen hard detail (403) | Laag |
 
 Uitbreiden: zoek verder op "flight delay compensation" + ("resources" OR "tools we recommend" OR "useful links"), en op reis/expat-blogs met een EU-vluchtgids. Mik op ~10 nieuwe/maand (cadans uit de directory-playbook).
 
-## Nieuwe targets (19 okt 2026 — adressen ZELF verifiëren vóór verzending)
+## Nieuwe targets (19 okt 2026: adressen ZELF verifiëren vóór verzending)
 
 Gevonden via research; allemaal independent editorial, GEEN claim-firma's. Contacten zijn patronen/contactpagina's, nog niet hard geverifieerd.
 
@@ -106,7 +106,7 @@ Personaliseer regel 1 altijd met iets concreets uit hun artikel (titel, een zin,
 - Rel-check elke verkregen link (nofollow/sponsored/ugc) via gerenderde DOM, niet enkel HTTP-header.
 
 ## Newsjack-haak (apart van embed-outreach)
-EU261-hervorming goedgekeurd 7 jul 2026: bedragen (€250/€400/€600) en 3u-drempel ongewijzigd, maar claimtermijn wordt 9 maanden. Bruikbaar als pitch-opener naar journalisten die over de hervorming schreven ("we updated our free calculator/guide for the new 9-month window"). Vereist wel eerst dat de site/widget die 9-maanden-info toont (nu nog niet — losse to-do).
+EU261-hervorming goedgekeurd 7 jul 2026: bedragen (€250/€400/€600) en 3u-drempel ongewijzigd, maar claimtermijn wordt 9 maanden. Bruikbaar als pitch-opener naar journalisten die over de hervorming schreven ("we updated our free calculator/guide for the new 9-month window"). Vereist wel eerst dat de site/widget die 9-maanden-info toont (nu nog niet, losse to-do).
 
 ## Tracker
 | # | Site | Contact | Angle | Verzonden | Follow-up | Status |
@@ -119,7 +119,7 @@ EU261-hervorming goedgekeurd 7 jul 2026: bedragen (€250/€400/€600) en 3u-d
 | 6 | editorialge.com | /contact (verifiëren) | Inclusion (tmpl 2) | | | laag/optioneel |
 | 7 | legalshield.com | /contact generiek | Resource-link (tmpl 3) | | | laag/optioneel |
 
-## Mailbare targets — e-mail GEVERIFIEERD (19 okt 2026, 2 research-agents)
+## Mailbare targets: e-mail GEVERIFIEERD (19 okt 2026, 2 research-agents)
 
 Elk adres is bevestigd op de eigen contact/about/footer-pagina (CF-obfuscatie gedecodeerd). Dit zijn échte mailbare adressen, geen patronen. Draft = aangemaakt in snck.anthony (kopieerbron) voor de 12 met ★.
 
