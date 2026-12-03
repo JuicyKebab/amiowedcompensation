@@ -4,7 +4,7 @@ import { absoluteUrl } from "@/lib/site";
 import stats from "@/data/delay-stats-2025.json";
 
 export const metadata = {
-  title: "UK flight delay and cancellation statistics 2025, by airline and airport",
+  title: "UK flight delay statistics 2025 by airline",
   description:
     "Which airlines and UK airports had the most 3-hour delays and cancellations in 2025? Rankings built from the UK CAA's punctuality data for 929,898 scheduled arrivals.",
   alternates: { canonical: "/uk-flight-delay-statistics-2025/" },
@@ -85,7 +85,7 @@ export default function Stats() {
         compensation: how often a flight arrives 3 hours or more late, or does not fly at all. Across{" "}
         {fmt(total.flights)} scheduled arrivals, about 1 in {oneIn(totalCombined)} hit that line.
       </p>
-      <p className="mt-2 text-sm text-slate-600">Published 2 December 2026. Data: UK CAA, calendar year 2025.</p>
+      <p className="mt-2 text-sm text-slate-600">Published 3 December 2026. Data: UK CAA, calendar year 2025.</p>
 
       <h2 className="mt-8 text-xl font-semibold text-slate-900">Key findings</h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 text-slate-700">
@@ -128,6 +128,11 @@ export default function Stats() {
           pays out. Weather, air traffic control strikes and similar &ldquo;extraordinary circumstances&rdquo; can remove the
           right, and a cancellation announced more than 14 days ahead usually does too. Read{" "}
           <Link href="/flight-delay-compensation" className="text-sky-700 underline">our guide to extraordinary circumstances</Link>.
+        </li>
+        <li>
+          Loganair flies almost only domestic UK routes, and and Aberdeen and Glasgow, two of its main bases, sit high in the
+          cancellation table. Short domestic flights sit in the lowest compensation band, so a high rate here does not
+          mean high payouts.
         </li>
         <li>These are flights arriving at 25 UK airports. Departures, and flights between two non-UK airports, are not in this data.</li>
         <li>Rates are small percentages of large numbers, so a gap of a few tenths of a point between two airlines is not a ranking you should book on.</li>
