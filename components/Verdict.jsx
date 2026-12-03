@@ -78,10 +78,10 @@ function VerdictBody({ result, context }) {
       <div className="mt-6 rounded-xl border border-amber-200 bg-amber-50 p-5">
         <p className="text-sm font-semibold uppercase tracking-wide text-amber-900">Eligibility cannot be confirmed</p>
         <p className="mt-2 text-slate-800">{REASONS.airline_unknown}</p>
-        <a href="/flight-delay-compensation/" className="mt-2 inline-flex min-h-11 items-center px-2 text-sm font-medium text-brand hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
+        <a href="/flight-delay-compensation/" className="mt-2 inline-flex min-h-11 items-center rounded-md bg-brand px-3 text-sm font-medium text-white hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
           Compensation rules by airline
         </a>
-        <a href="/claim-letter/" className="mt-2 inline-flex min-h-11 items-center px-2 text-sm font-medium text-brand hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
+        <a href="/claim-letter/" className="mt-2 inline-flex min-h-11 items-center rounded-md bg-brand px-3 text-sm font-medium text-white hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
           Free claim letter
         </a>
       </div>
@@ -104,8 +104,8 @@ function Routes({ claimHref = "/claim-letter/" }) {
           Write to the airline, cite UK261/EU261 and give your flight details. If it refuses, take it to the CAA (UK) or
           the national enforcement body (EU). You keep every penny of the payout.
         </p>
-        <a href={claimHref} className="mt-2 inline-flex min-h-11 items-center px-2 text-sm font-medium text-brand hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
-          Use our free claim letter, pre-filled →
+        <a href={claimHref} className="mt-2 inline-flex min-h-11 items-center rounded-md bg-brand px-3 text-sm font-medium text-white hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
+          Use our free claim letter, pre-filled
         </a>
       </div>
       <div className="rounded-lg border border-slate-200 bg-white p-4">
@@ -115,7 +115,7 @@ function Routes({ claimHref = "/claim-letter/" }) {
           href={AFFILIATE.airhelp || AFFILIATE.compensair}
           rel="sponsored nofollow"
           target="_blank"
-          className="mt-2 inline-flex min-h-11 items-center rounded-md bg-brand px-3 text-sm font-medium text-white hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700"
+          className="mt-2 inline-flex min-h-11 items-center rounded-md border border-slate-300 bg-white px-3 text-sm font-medium text-slate-700 hover:border-sky-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700"
         >
           Start a claim with an agency
         </a>

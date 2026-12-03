@@ -1,6 +1,7 @@
 import Link from "next/link";
 import FlightCheck from "@/components/FlightCheck";
 import Calculator from "@/components/Calculator";
+import CalcDisclosure from "@/components/CalcDisclosure";
 import { AIRLINES, pageSlug } from "@/data/airlines";
 import { RULES } from "@/lib/rules";
 
@@ -10,25 +11,24 @@ export default function Home() {
   const uk = RULES.UK261, eu = RULES.EU261;
   return (
     <div className="mx-auto max-w-5xl px-4">
-      <section className="py-12 sm:py-16">
-        <h1 className="max-w-3xl text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
+      <section id="check" className="scroll-mt-4 py-8 sm:py-12">
+        <h1 className="max-w-3xl text-3xl font-bold tracking-tight text-slate-900 sm:text-5xl">
           Was your flight delayed or cancelled? See what you&rsquo;re owed.
         </h1>
-        <p className="mt-4 max-w-2xl text-lg text-slate-600">
-          Put your flight through the UK261 and EU261 rules and see where it lands. Qualify, and you could be owed {uk.symbol}{uk.bands.short}–{uk.symbol}{uk.bands.long} or {eu.symbol}{eu.bands.short}–{eu.symbol}{eu.bands.long}. We put the free do-it-yourself route right next to the paid one, so you can weigh them yourself. No account.
+        <p className="mt-3 max-w-2xl text-base text-slate-600 sm:text-lg">
+          Enter your flight number and date. If it qualifies you could be owed {uk.symbol}{uk.bands.short}&ndash;{uk.symbol}{uk.bands.long} (UK261) or {eu.symbol}{eu.bands.short}&ndash;{eu.symbol}{eu.bands.long} (EU261). No account.
+        </p>
+        <div className="mt-5 max-w-2xl"><FlightCheck /></div>
+        <p className="mt-3 max-w-2xl text-sm text-slate-600">
+          The free claim letter is always there, next to the paid agency route, so you can weigh them yourself.
         </p>
       </section>
 
-      <section id="check" className="scroll-mt-4">
-        <h2 className="text-xl font-semibold text-slate-900">Check a flight (last ~6 months)</h2>
-        <p className="mt-1 text-sm text-slate-500">Enter the flight number and date — we pull the live status.</p>
-        <div className="mt-4"><FlightCheck /></div>
-      </section>
-
-      <section id="calculator" className="mt-12 scroll-mt-4">
-        <h2 className="text-xl font-semibold text-slate-900">Or work it out by route</h2>
-        <p className="mt-1 text-sm text-slate-500">For older flights, enter your route and how long you were delayed.</p>
-        <div className="mt-4"><Calculator /></div>
+      <section id="calculator" className="scroll-mt-4">
+        <CalcDisclosure>
+          <p className="mt-2 text-sm text-slate-600">Enter your route and how long you were delayed. Nothing is assumed until you fill it in.</p>
+          <div className="mt-4"><Calculator /></div>
+        </CalcDisclosure>
       </section>
 
       <section className="mt-14">
