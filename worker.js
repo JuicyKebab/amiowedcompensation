@@ -16,9 +16,14 @@ const SECURITY_HEADERS = {
   "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
 };
 
-function withSecurityHeaders(res) {
+// De calculator-widget onder /embed/eu261 is bedoeld om op andere sites te iframen:
+// daar geen X-Frame-Options (DENY blokkeerde elke embed). Rest van de site blijft DENY.
+const FRAMEABLE = /^\/embed\/eu261(\/|\.html)?$/;
+
+function withSecurityHeaders(res, pathname = "") {
   const headers = new Headers(res.headers);
   for (const [k, v] of Object.entries(SECURITY_HEADERS)) headers.set(k, v);
+  if (FRAMEABLE.test(pathname)) headers.delete("X-Frame-Options");
   return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
 }
 
@@ -46,7 +51,7 @@ export default {
     const res = url.pathname === "/api/flight-status"
       ? await flightStatus(url, env)
       : await env.ASSETS.fetch(request);
-    return withSecurityHeaders(res);
+    return withSecurityHeaders(res, url.pathname);
   },
 };
 
