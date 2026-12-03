@@ -342,3 +342,24 @@ decoded cfemail; June 2024 list of 2023 punctuality), Touring Tony (tony@touring
 CHECK BEFORE SENDING: the Touring Tony draft says a provisional EU261 reform deal was reached on 15 Jun 2026 (keeps 3h threshold and 250/400/600, applies late 2027). That came from one third-party page (unex-group.com), not verified. Verify or delete that paragraph.
 Form only / no usable email: Good Travel (sales@ only), WTX News (form), Aviation A2Z (obfuscated), Meath Chronicle (phone), Your Mileage May Vary (form), Anglesey Trading Standards (form; Jan 2023 page cites EC 261/2004 only, HTTP links untested).
 Unverified (403): hfw.com (Jan 2021), executivetraveller.com ("[2023]").
+
+---
+
+## UPDATE 2026-12-03 (4): competitor-citation targets (pages citing AirAdvisor); NO email found, forms only
+
+- Euro Weekly News, Adam Woodward, 8 Jul 2026: cites AirAdvisor 2025 UK cancellation rates; its own text conflicts with its table. Contact: https://euroweeklynews.com/contact-us/ (phones only).
+- Brit Brief, 26 Nov 2026: AirAdvisor TUI 8.88% >60 min late, period typo "31 Oct 2025 to 1 Nov 2026". Form with article-URL field: https://britbrief.co.uk/contacts.html
+- Travel and Tour World, Swagata Dey, 30 Apr 2026: AirAdvisor Manchester 6.16%, no source link. https://www.travelandtourworld.com/contact/ (email obfuscated, not decoded).
+- PlanetSki (weak, AirHelp winter 2024/25, 20 Mar 2025): no contact.
+Frame as complement: their measure is >60 min / rolling year, ours is CAA 2025 full-year 3h+ and cancellations. Do not claim they are wrong.
+
+## Wikipedia (research only, nothing edited)
+Verdict: do NOT add our URLs (WP:COI, WP:SELFCITE, WP:SPS; derived ranking is near original research). Only defensible: Talk edit request on Talk:Flight_Compensation_Regulation to fix stale Brexit wording ("Since 1 January 2021 the retained UK version applies to flights departing the UK and to UK carriers arriving in the UK or the EU", verify wording on legislation.gov.uk first), sourced to legislation.gov.uk and the CAA, with COI disclosure, no link to our site. Flight_delay article has only 2015 US data; a CAA-sourced UK sentence is possible, medium revert risk.
+Template:
+{{Edit COI|answered=no}}
+== Request: update UK261 status and cite primary sources ==
+Disclosure: I operate amiowedcompensation.com, a UK261 information site, so I have a conflict of interest and am not editing the article directly.
+Request: in "Brexit and British consumers", replace the future-tense wording with: "Since 1 January 2021 the retained UK version applies to flights departing the UK and to UK carriers arriving in the UK or the EU."
+Sources: [legislation.gov.uk link]; [CAA passenger-rights page link].
+I am not asking for any link to my own site to be added.
+Better indirect route: when press covers the datastory, that coverage can be cited.
