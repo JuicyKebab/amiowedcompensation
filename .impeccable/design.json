@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "title": "Design System: AmIOwed",
+  "extensions": {
+    "colorMeta": {
+      "brand": { "role": "primary", "displayName": "Brand Sky", "canonical": "#0369a1", "tonalRamp": ["#082f49", "#0c4a6e", "#075985", "#0369a1", "#0284c7", "#38bdf8", "#bae6fd", "#f0f9ff"] },
+      "page": { "role": "neutral", "displayName": "Page Slate", "canonical": "#f8fafc", "tonalRamp": ["#020617", "#0f172a", "#334155", "#64748b", "#cbd5e1", "#e2e8f0", "#f1f5f9", "#f8fafc"] },
+      "success-bg": { "role": "semantic", "displayName": "Owed Emerald", "canonical": "#ecfdf5", "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#047857", "#10b981", "#6ee7b7", "#a7f3d0", "#ecfdf5"] },
+      "caution-bg": { "role": "semantic", "displayName": "Caution Amber", "canonical": "#fffbeb", "tonalRamp": ["#451a03", "#78350f", "#92400e", "#b45309", "#f59e0b", "#fcd34d", "#fde68a", "#fffbeb"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Page H1 and the verdict figure." },
+      "headline": { "displayName": "Headline", "purpose": "Section H2s." },
+      "body": { "displayName": "Body", "purpose": "Prose in slate-700/800." },
+      "label": { "displayName": "Label", "purpose": "Uppercase verdict eyebrows." }
+    },
+    "shadows": [
+      { "name": "none", "value": "none", "purpose": "System is flat; only the focused skip link uses a bare shadow." }
+    ],
+    "motion": [
+      { "name": "smooth-scroll", "value": "scroll-behavior: smooth (only under prefers-reduced-motion: no-preference)", "purpose": "In-page anchor jumps such as /#check." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action, such as Check compensation.",
+      "html": "<button class=\"ds-btn-primary\">Check compensation</button>",
+      "css": ".ds-btn-primary { background: #0369a1; color: #fff; padding: 8px 16px; border: 0; border-radius: 6px; font-weight: 500; font-family: ui-sans-serif, system-ui, sans-serif; cursor: pointer; } .ds-btn-primary:hover { background: #075985; } .ds-btn-primary:focus-visible { outline: 2px solid #0369a1; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined alternative action.",
+      "html": "<button class=\"ds-btn-secondary\">Print letter</button>",
+      "css": ".ds-btn-secondary { background: #fff; color: #334155; padding: 8px 16px; border: 1px solid #cbd5e1; border-radius: 6px; font-weight: 500; font-family: ui-sans-serif, system-ui, sans-serif; cursor: pointer; } .ds-btn-secondary:hover { border-color: #0284c7; } .ds-btn-secondary:focus-visible { outline: 2px solid #0369a1; outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Shared control for inputs and selects.",
+      "html": "<label class=\"ds-field-label\"><span>Delay (hours)</span><input class=\"ds-input\" type=\"number\" placeholder=\"3.5\"></label>",
+      "css": ".ds-field-label { display: block; font-size: 14px; font-family: ui-sans-serif, system-ui, sans-serif; } .ds-field-label span { display: block; font-weight: 500; color: #334155; } .ds-input { width: 100%; box-sizing: border-box; border: 1px solid #cbd5e1; border-radius: 6px; padding: 8px 12px; font-size: 16px; background: #fff; color: #0f172a; } .ds-input::placeholder { color: #64748b; } .ds-input:focus-visible { outline: 2px solid #0369a1; outline-offset: 2px; }"
+    },
+    {
+      "name": "Nav Link",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Header and footer text link with 44px target.",
+      "html": "<a class=\"ds-nav-link\" href=\"#\">UK261</a>",
+      "css": ".ds-nav-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; font-size: 14px; font-weight: 500; color: #475569; text-decoration: none; font-family: ui-sans-serif, system-ui, sans-serif; } .ds-nav-link:hover { color: #0369a1; } .ds-nav-link:focus-visible { outline: 2px solid #0369a1; outline-offset: 2px; }"
+    },
+    {
+      "name": "Link Chip",
+      "kind": "chip",
+      "refersTo": "button-secondary",
+      "description": "Bordered link tile for related-guide lists.",
+      "html": "<a class=\"ds-chip\" href=\"#\">UK261 explained</a>",
+      "css": ".ds-chip { display: inline-block; background: #fff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 16px; font-size: 14px; color: #0f172a; text-decoration: none; font-family: ui-sans-serif, system-ui, sans-serif; } .ds-chip:hover { border-color: #0284c7; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White bordered surface on the slate page.",
+      "html": "<div class=\"ds-card\"><p class=\"ds-card-title\">Claim it yourself, free</p><p class=\"ds-card-body\">Write to the airline and cite UK261 or EU261.</p></div>",
+      "css": ".ds-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; font-family: ui-sans-serif, system-ui, sans-serif; } .ds-card-title { margin: 0; font-weight: 600; color: #0f172a; } .ds-card-body { margin: 4px 0 0; font-size: 14px; color: #475569; }"
+    },
+    {
+      "name": "Verdict Owed",
+      "kind": "custom",
+      "refersTo": "verdict-owed",
+      "description": "Positive outcome panel with the amount.",
+      "html": "<div class=\"ds-verdict\"><p class=\"ds-verdict-eyebrow\">You may be owed</p><p class=\"ds-verdict-amount\">&pound;520</p><p class=\"ds-verdict-note\">under UK261.</p></div>",
+      "css": ".ds-verdict { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 20px; font-family: ui-sans-serif, system-ui, sans-serif; } .ds-verdict-eyebrow { margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.025em; text-transform: uppercase; color: #047857; } .ds-verdict-amount { margin: 4px 0 0; font-size: 36px; font-weight: 700; color: #065f46; font-variant-numeric: tabular-nums; } .ds-verdict-note { margin: 4px 0 0; font-size: 14px; color: #064e3b; }"
+    },
+    {
+      "name": "Verdict Unconfirmed",
+      "kind": "custom",
+      "refersTo": "verdict-unknown",
+      "description": "Amber panel when eligibility cannot be confirmed.",
+      "html": "<div class=\"ds-caution\"><p class=\"ds-caution-eyebrow\">Eligibility cannot be confirmed</p><p class=\"ds-caution-body\">Check the guidance by airline.</p></div>",
+      "css": ".ds-caution { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 20px; font-family: ui-sans-serif, system-ui, sans-serif; } .ds-caution-eyebrow { margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.025em; text-transform: uppercase; color: #78350f; } .ds-caution-body { margin: 8px 0 0; color: #1e293b; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Counter Clerk's Form",
+    "overview": "AmIOwed behaves like a clear, honest form at an information desk: you state what happened, it gives a verdict, and it tells you plainly what to do next. The interface is utilitarian and light-only. It uses a pale slate page, white working surfaces, one sky-blue action color, and traffic-light-style semantic tints for the three verdict outcomes.",
+    "keyCharacteristics": [
+      "One accent (brand blue) for actions, links and the wordmark; everything else is slate neutral.",
+      "Outcome color is semantic: emerald means owed, amber means cannot confirm, plain white/slate means not eligible.",
+      "Flat, border-defined surfaces; depth comes from borders and tint, not shadow.",
+      "44px minimum touch height on links and nav; visible sky-700 focus outlines everywhere.",
+      "The free DIY route is always presented before the paid agency route."
+    ],
+    "rules": [
+      { "name": "The One Action Color Rule", "body": "Brand Sky is the only color that signals \"click\". Emerald and amber describe outcomes and never appear on buttons.", "section": "colors" },
+      { "name": "The Verdict Palette Rule", "body": "A verdict is exactly one of three looks: emerald panel (owed), amber panel (cannot confirm), white bordered card (not eligible or incomplete). Do not invent a fourth, and never use red for ineligibility.", "section": "colors" },
+      { "name": "The Weight Ladder Rule", "body": "Use 700 for the page title, wordmark and verdict figure; 600 for headings and emphasis; 500 for labels, nav and buttons; 400 for prose. Do not add other weights.", "section": "typography" },
+      { "name": "The Border-Not-Shadow Rule", "body": "Separate surfaces with a 1px hairline and a tint change. Do not add box-shadows to cards, buttons, or the verdict panel.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use Brand Sky (#0369a1) for every clickable primary affordance and its deep hover (#075985).",
+      "Do keep the 2px sky-700 focus outline with 2px offset on every interactive element, via the shared focusRing and field classes.",
+      "Do give links and nav at least 44px height (min-h-11).",
+      "Do keep text in the slate ramp and use the verdict palette (emerald, amber, white) only for outcomes.",
+      "Do separate surfaces with 1px slate-200 borders on white over the slate-50 page.",
+      "Do show tabular numerals for money figures.",
+      "Do place the free claim route before the paid agency route, and mark affiliate links rel=\"sponsored nofollow\"."
+    ],
+    "donts": [
+      "Don't add shadows, gradients, blur, or hover lifts; the system is flat.",
+      "Don't use red or alarm styling for \"not eligible\"; it is a neutral white card.",
+      "Don't introduce a second action color or a webfont.",
+      "Don't add dark mode without a decision; the root is locked to color-scheme: light.",
+      "Don't hardcode hex values in components; use the Tailwind palette names or brand.",
+      "Don't fall back to unqualified promises of payout; amounts are conditional on airline control and carry a verified date."
+    ]
+  }
+}
