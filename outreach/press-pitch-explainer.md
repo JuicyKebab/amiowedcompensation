@@ -305,3 +305,30 @@ behind, confirm the live author on a recent flight-comp piece before pitching:
   News etc.) are Pitch-B tabloid/regional targets once a real current byline is confirmed.
 Note: inews.co.uk, bbc.co.uk and bbc.com block our crawler, so their exact article URLs/bylines
 must be confirmed in a normal browser, flagging rather than fabricating.
+
+---
+
+## UPDATE 2026-12-03: data story now exists
+
+The delay-stats page is live: https://amiowedcompensation.com/uk-flight-delay-statistics-2025/
+(UK CAA 2025 data, 929,898 scheduled arrivals; 1 in 58 arrived 3h+ late or was cancelled).
+The explainer pitch above is now secondary. Lead with the local stat for each outlet.
+
+Local angles (all arrivals only, scheduled flights): Loganair highest airline combined rate 3.77%;
+Aberdeen highest airport cancellation rate 3.58% (other sources quote 1.6-3.4% depending on
+method, so always state arrivals-only); Belfast City 2.40% cancelled (3.04% combined); Manchester
+highest 3h+ rate 0.80% (about 730 flights); Glasgow 2.30% combined; Heathrow 1.94% on 237,654 arrivals.
+
+Gmail drafts created 2026-12-03 (not sent; set From to the AmIOwed alias before sending):
+Shetland News (ryan@shetnews.co.uk), Inverness Courier (newsdesk@hnmedia.co.uk), Shetland Times
+(editorial@shetlandtimes.co.uk), The Orcadian (newsroom@orcadian.co.uk), Daily Record
+(reporters@dailyrecord.co.uk), The Herald (news@theherald.co.uk), Belfast Live (news@belfastlive.co.uk),
+Manchester Evening News (newsdesk@men-news.co.uk), TravelRadar/Megan Wood (editors@travelradar.aero).
+All addresses read from the outlets' own contact pages.
+
+Not drafted, no verified address: Business Traveller (Lauren Smith, George Gomez; page lists
+editor addresses but the label matching was uncertain, check https://www.businesstraveller.com/contact-us/),
+NationalWorld/Joseph Thompson (wrote the Dec 2025 CAA airline article, contact page blocked),
+Time Out UK/Amy Houghton (wrote the May 2026 worst-airport article, no email), Travel Weekly UK/Andrew McQuarrie,
+Sunday Post (news@sundaypost.com, no writer), Press and Journal, Evening Express, Belfast Telegraph, Scotsman (contact pages blocked).
+Best two to chase by hand: NationalWorld and Time Out UK, both already ran this exact CAA story.
