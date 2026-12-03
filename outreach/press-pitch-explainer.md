@@ -363,3 +363,9 @@ Request: in "Brexit and British consumers", replace the future-tense wording wit
 Sources: [legislation.gov.uk link]; [CAA passenger-rights page link].
 I am not asking for any link to my own site to be added.
 Better indirect route: when press covers the datastory, that coverage can be cited.
+
+---
+
+## CORRECTION 2026-12-03 (verified in Gmail Sent folder)
+ALREADY SENT from hello@amiowedcompensation.com: TravelRadar (editors@travelradar.aero), The Guardian (money@). Earlier "nothing sent" notes are outdated.
+Still unsent drafts: Shetland News, Inverness Courier, Shetland Times, The Orcadian, Daily Record, The Herald, Belfast Live, Manchester Evening News, Business Travel Magazine, Travel Gossip, Touring Tony, Book Taxi Service.
