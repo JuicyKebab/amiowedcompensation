@@ -34,9 +34,24 @@ export default function FlightCheck() {
 
   async function check(e) {
     e.preventDefault();
+    if (loading) return;
     setLoading(true); setMsg(null); setResult(null); setCtx(null);
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 8000);
     try {
-      const res = await fetch(`/api/flight-status?flight=${encodeURIComponent(flight)}&date=${encodeURIComponent(date)}`);
+      const res = await fetch(`/api/flight-status?flight=${encodeURIComponent(flight)}&date=${encodeURIComponent(date)}`, { signal: ctrl.signal });
+      if (res.status === 400) {
+        setMsg("That flight number or date does not look right. Check the airline code, number and date, then try again.");
+        return;
+      }
+      if (res.status === 503) {
+        setMsg("The live flight lookup is busy or unavailable right now. Try again in a minute, or use the calculator below.");
+        return;
+      }
+      if (!res.ok && res.status !== 404) {
+        setMsg("Something went wrong with the live lookup. Try again, or use the calculator below.");
+        return;
+      }
       const data = await res.json();
       if (!data.found) {
         setMsg("We couldn't fetch that flight (older than ~6 months, or not found). Use the calculator below with your route and delay.");
@@ -69,9 +84,12 @@ export default function FlightCheck() {
         date,
         delay: delayHours != null ? Math.round(delayHours * 10) / 10 : "",
       });
-    } catch {
-      setMsg("Live lookup is unavailable right now. Use the calculator below.");
+    } catch (err) {
+      setMsg(err && err.name === "AbortError"
+        ? "The lookup took too long. Try again, or use the calculator below."
+        : "We could not reach the lookup. Check your connection and try again, or use the calculator below.");
     } finally {
+      clearTimeout(timer);
       setLoading(false);
     }
   }
@@ -97,7 +115,7 @@ export default function FlightCheck() {
           <span className="font-medium text-slate-700">Date</span>
           <input type="date" value={date} onChange={(e) => setDate(e.target.value)} min={dateRange.min} max={dateRange.max} required className={field} />
         </label>
-        <button disabled={loading} aria-busy={loading} className="rounded-md bg-brand px-4 py-2.5 font-medium text-white hover:bg-sky-800 disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
+        <button aria-disabled={loading} aria-busy={loading} className="rounded-md bg-brand px-4 py-2.5 font-medium text-white hover:bg-sky-800 aria-disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
           {loading ? "Checking…" : "Check flight"}
         </button>
       </div>

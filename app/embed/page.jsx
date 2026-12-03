@@ -14,7 +14,7 @@ export const metadata = {
 const widgetUrl = absoluteUrl("/embed/eu261");
 
 const SNIPPET = `<iframe src="${widgetUrl}" title="EU261 compensation calculator" width="100%" height="560" style="border:1px solid #e2e8f0;border-radius:12px;max-width:440px" loading="lazy"></iframe>
-<script>addEventListener("message",function(e){if(e.data&&e.data.amiowedWidget==="eu261"){var f=document.querySelector('iframe[src*="${SITE.url.replace(/^https?:\/\//, "")}/embed/eu261"]');if(f)f.style.height=e.data.height+"px"}});</script>`;
+<script>addEventListener("message",function(e){var f=document.querySelector('iframe[src*="${SITE.url.replace(/^https?:\/\//, "")}/embed/eu261"]');if(f&&e.source===f.contentWindow&&e.data&&e.data.amiowedWidget==="eu261"){var h=Number(e.data.height);if(h>0)f.style.height=Math.min(1200,Math.max(300,h))+"px"}});</script>`;
 
 export default function EmbedPage() {
   const trail = [{ name: "Home", path: "/" }, { name: "Embed the calculator", path: "/embed/" }];
