@@ -130,7 +130,7 @@ export default function Stats() {
           <Link href="/flight-delay-compensation" className="text-sky-700 underline">our guide to extraordinary circumstances</Link>.
         </li>
         <li>
-          Loganair flies almost only domestic UK routes, and and Aberdeen and Glasgow, two of its main bases, sit high in the
+          Loganair flies almost only domestic UK routes, and Aberdeen and Glasgow, two of its main bases, sit high in the
           cancellation table. Short domestic flights sit in the lowest compensation band, so a high rate here does not
           mean high payouts.
         </li>
