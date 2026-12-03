@@ -332,3 +332,13 @@ NationalWorld/Joseph Thompson (wrote the Dec 2025 CAA airline article, contact p
 Time Out UK/Amy Houghton (wrote the May 2026 worst-airport article, no email), Travel Weekly UK/Andrew McQuarrie,
 Sunday Post (news@sundaypost.com, no writer), Press and Journal, Evening Express, Belfast Telegraph, Scotsman (contact pages blocked).
 Best two to chase by hand: NationalWorld and Time Out UK, both already ran this exact CAA story.
+
+---
+
+## UPDATE 2026-12-03 (3): stale-content replacement (Gmail drafts, not sent; From = hello@amiowedcompensation.com)
+
+Drafts: The Business Travel Magazine, Bev Fearis (bev.fearis@bmipublishing.co.uk; May 2023 piece on 2022 airport data), Travel Gossip, Lisa James (editor@travelgossip.co.uk,
+decoded cfemail; June 2024 list of 2023 punctuality), Touring Tony (tony@touringtony.com; June 2026 EU261 reform article), Book Taxi Service (info@booktaxiservice.com; wrong UK261 amounts 215/430/645).
+CHECK BEFORE SENDING: the Touring Tony draft says a provisional EU261 reform deal was reached on 15 Jun 2026 (keeps 3h threshold and 250/400/600, applies late 2027). That came from one third-party page (unex-group.com), not verified. Verify or delete that paragraph.
+Form only / no usable email: Good Travel (sales@ only), WTX News (form), Aviation A2Z (obfuscated), Meath Chronicle (phone), Your Mileage May Vary (form), Anglesey Trading Standards (form; Jan 2023 page cites EC 261/2004 only, HTTP links untested).
+Unverified (403): hfw.com (Jan 2021), executivetraveller.com ("[2023]").
