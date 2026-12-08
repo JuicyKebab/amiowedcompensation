@@ -13,12 +13,12 @@ export default function KeepWidget({ symbol, amount, label }) {
   return (
     <div className="mt-5 rounded-lg border border-slate-200 bg-slate-50 p-4">
       <p className="text-sm font-semibold text-slate-900">
-        What you keep{label ? <> — {label}</> : null}
+        What you keep{label ? <>: {label}</> : null}
       </p>
       <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
         <li>
           <strong>Claim it yourself:</strong>{" "}
-          <span className="tabular-nums">{symbol}{amount}</span>, free — the whole amount is yours.
+          <span className="tabular-nums">{symbol}{amount}</span>, free. The whole amount is yours.
         </li>
         <li>
           <strong>Through a claim agency</strong> on a <em>typical</em> {FEE_LOW * 100}–{FEE_HIGH * 100}% success fee,

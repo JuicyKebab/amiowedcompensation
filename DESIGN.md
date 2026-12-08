@@ -1,238 +1,139 @@
 ---
 name: AmIOwed
-description: Independent UK261 and EU261 flight compensation checker, a calm utilitarian tool that gives a verdict and the free route first.
+description: Independent UK261 and EU261 flight compensation checker in the Wayfind theme, public signage set as a page, a verdict and the free route first.
 colors:
-  brand: "#0369a1"
-  brand-hover: "#075985"
-  brand-hover-border: "#0284c7"
-  brand-tint: "#f0f9ff"
-  brand-tint-border: "#bae6fd"
-  brand-ink: "#0c4a6e"
-  page: "#f8fafc"
-  surface: "#ffffff"
-  surface-muted: "#f1f5f9"
-  border: "#e2e8f0"
-  border-strong: "#cbd5e1"
-  text: "#0f172a"
-  text-strong: "#1e293b"
-  text-body: "#334155"
-  text-muted: "#475569"
-  text-faint: "#64748b"
-  success-bg: "#ecfdf5"
-  success-border: "#a7f3d0"
-  success-label: "#047857"
-  success-amount: "#065f46"
-  success-ink: "#064e3b"
-  caution-bg: "#fffbeb"
-  caution-border: "#fde68a"
-  caution-mark: "#fef3c7"
-  caution-ink: "#78350f"
+  paper: "oklch(95.5% 0.006 250)"
+  paper-2: "oklch(91% 0.009 250)"
+  paper-3: "oklch(99.5% 0.005 250)"
+  ink: "oklch(16% 0.014 262)"
+  ink-2: "oklch(29% 0.014 262)"
+  muted: "oklch(47% 0.016 260)"
+  rule: "oklch(80% 0.011 250)"
+  ink-rule: "oklch(34% 0.014 262)"
+  on-ink: "oklch(95.5% 0.006 250)"
+  on-ink-muted: "oklch(78% 0.012 250)"
+  accent: "oklch(51% 0.22 264)"
+  accent-hover: "oklch(43% 0.2 264)"
+  accent-2: "oklch(81% 0.16 82)"
+  accent-ink: "oklch(99.5% 0.003 250)"
+  focus: "oklch(51% 0.22 264)"
 typography:
+  family: "Chivo Mono (next/font/google, self-hosted), fallback ui-monospace, monospace"
+  weights: [400, 500, 800]
   display:
-    fontFamily: "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
-    fontSize: "2.25rem"
-    fontWeight: 700
-    lineHeight: 1.1
-    letterSpacing: "normal"
-  headline:
-    fontFamily: "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
-    fontSize: "1.25rem"
-    fontWeight: 600
-    lineHeight: 1.4
-  title:
-    fontFamily: "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
-    fontSize: "1rem"
-    fontWeight: 600
-    lineHeight: 1.5
+    fontWeight: 800
+    letterSpacing: "-0.03em"
+    lineHeight: 0.98
+  homepage-h1: "min(clamp(2rem, 2.6vw + 0.75rem, 3.25rem), 4.75rem), line-height 1.02"
+  figure: "clamp(2.75rem, 5vw + 1rem, 4.75rem), 800, amber on ink"
   body:
-    fontFamily: "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
-    fontSize: "1rem"
     fontWeight: 400
-    lineHeight: 1.5
+    lineHeight: 1.55
+    fontVariantNumeric: tabular-nums
   label:
-    fontFamily: "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
-    fontSize: "0.875rem"
-    fontWeight: 600
-    letterSpacing: "0.025em"
+    fontWeight: 500
+    textTransform: none
+    letterSpacing: 0
 rounded:
-  md: "6px"
-  lg: "8px"
-  xl: "12px"
-  full: "9999px"
+  all: "0"
+  pill: "999px (badges only)"
+rules:
+  hair: "1px"
+  bar: "2px"
 spacing:
-  xs: "4px"
-  sm: "8px"
-  md: "16px"
-  lg: "20px"
-  xl: "32px"
+  scale: "2, 4, 8, 12, 16, 24, 40, 64, 96px (--space-3xs to --space-3xl)"
+  container: "1240px, gutter 48px / 24px under 60rem / 16px under 40rem"
   tap: "44px"
-components:
-  button-primary:
-    backgroundColor: "{colors.brand}"
-    textColor: "{colors.surface}"
-    rounded: "{rounded.md}"
-    padding: "8px 16px"
-  button-primary-hover:
-    backgroundColor: "{colors.brand-hover}"
-  button-secondary:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text-body}"
-    rounded: "{rounded.md}"
-    padding: "8px 16px"
-  input-field:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text}"
-    rounded: "{rounded.md}"
-    padding: "8px 12px"
-  card:
-    backgroundColor: "{colors.surface}"
-    rounded: "{rounded.xl}"
-    padding: "20px"
-  verdict-owed:
-    backgroundColor: "{colors.success-bg}"
-    textColor: "{colors.success-ink}"
-    rounded: "{rounded.xl}"
-    padding: "20px"
-  verdict-unknown:
-    backgroundColor: "{colors.caution-bg}"
-    textColor: "{colors.caution-ink}"
-    rounded: "{rounded.xl}"
-    padding: "20px"
-  nav-link:
-    textColor: "{colors.text-muted}"
-    height: "44px"
-    padding: "0 8px"
 ---
 
-# Design System: AmIOwed
+# Design System: AmIOwed (Wayfind)
 
 ## Overview
 
-**Creative North Star: "The Counter Clerk's Form"**
+**North star: the departure board.** AmIOwed reads like airport signage: cool grey paper, blue-black ink, one monospace face cut to the fixed cell of a departure board, square 2px ink borders, ink plates that hold a sign, cobalt for what is live and amber for figures. A visitor states their flight; the page answers like a board row (the flight, the delay, what you are owed) and then says plainly what to do next. Light only (`color-scheme: light`). No imagery, no gradients, no texture.
 
-AmIOwed behaves like a clear, honest form at an information desk: you state what happened, it gives a verdict, and it tells you plainly what to do next. The interface is utilitarian and light-only (`color-scheme: light`). It uses a pale slate page, white working surfaces, one sky-blue action color, and traffic-light-style semantic tints for the three verdict outcomes. There is no imagery, no gradient, no shadow system, and no custom typeface; trust comes from legibility and restraint.
+The system lives in code, and this file is derived from it:
 
-Density is moderate. Content sits in narrow reading columns (mostly `max-w-3xl`), with a wider `max-w-5xl` frame for header and footer. Pages are long-form guides and calculators, so rhythm is generous vertical stacking with consistent small gaps rather than dense dashboards.
+- `app/_wayfind/tokens.css`: every colour, the face, rules, spacing and container on `:root`; the homepage type scale on `.wf`.
+- `app/_wayfind/site.css`: loaded in `app/layout.jsx` after `globals.css`. It remaps the Tailwind palette the pages and shared components use onto Wayfind, so inner pages restyle without per-page edits, and styles the nav, footer, buttons and verdicts.
+- `app/_wayfind/home.css`: homepage sections only; Hallmark's base resets are scoped to `.wf` so inner pages keep their spacing.
+- `app/_wayfind/Nav.jsx`: the nav (client component for the active state and the mobile menu).
+- `public/embed/eu261.html`: the partner widget, self-contained, same tokens as hex values and its own copy of the font.
 
-The system is built on stock Tailwind palette and radius values with a single custom token (`--color-brand`, `#0369a1`). Anything in this file is derived from that shipped usage.
+## Colours
 
-**Key Characteristics:**
-- One accent (brand blue) for actions, links and the wordmark; everything else is slate neutral.
-- Outcome color is semantic: emerald means owed, amber means cannot confirm, plain white/slate means not eligible.
-- Flat, border-defined surfaces; depth comes from borders and tint, not shadow.
-- 44px minimum touch height on links and nav; visible sky-700 focus outlines everywhere.
-- The free DIY route is always presented before the paid agency route.
+Paper and ink carry everything; two signals, each with one job.
 
-## Colors
+| Token | Value | Use |
+| --- | --- | --- |
+| `--color-paper` | oklch(95.5% 0.006 250) | page background |
+| `--color-paper-2` | oklch(91% 0.009 250) | footer band, quiet fills (`bg-slate-100`, `bg-sky-50`) |
+| `--color-paper-3` | oklch(99.5% 0.005 250) | cards, inputs (`bg-white`) |
+| `--color-ink` | oklch(16% 0.014 262) | text, 2px borders, ink plates and the homepage band |
+| `--color-ink-2` | oklch(29% 0.014 262) | secondary text (`text-slate-700`), fields on ink |
+| `--color-muted` | oklch(47% 0.016 260) | helper text, captions, footer heads |
+| `--color-rule` | oklch(80% 0.011 250) | hairlines between table rows and list rows |
+| `--color-ink-rule` | oklch(34% 0.014 262) | hairlines on ink |
+| `--color-on-ink` / `--color-on-ink-muted` | 95.5% / 78% | text on ink plates |
+| `--color-accent` (cobalt) | oklch(51% 0.22 264) | the primary action (`bg-brand`), links, focus ring, current nav item |
+| `--color-accent-2` (amber) | oklch(81% 0.16 82) | figures on ink; as a fill under ink text for highlights, warnings and "cannot confirm" |
 
-A cool slate neutral field with one saturated sky-blue accent and two semantic tint families (emerald, amber).
+**Tailwind remap (site.css).** `slate-50/100` to paper, `white` to paper-3, `slate-200/300` to ink (borders), `slate-500/600` to muted, `slate-700` to ink-2, `slate-800/900` to ink, `sky-600/700` and `brand` to cobalt, `sky-800` to cobalt hover, `amber-50/100` to amber, `amber-200/900` to ink. Row dividers (`divide-slate-200`, `tr.border-slate-200`, `border-b`/`border-t` slate-200) stay `--color-rule`.
 
-### Primary
-- **Brand Sky** (`#0369a1`, token `--color-brand`, equal to Tailwind sky-700): wordmark, text links, filled primary buttons, and the focus outline. The only custom-defined color.
-- **Brand Sky Deep** (`#075985`, sky-800): hover fill on every primary button.
-- **Brand Sky Edge** (`#0284c7`, sky-600): border color on hover for outlined buttons and link chips.
-- **Brand Mist** (`#f0f9ff` with border `#bae6fd`, ink `#0c4a6e`): informational callouts (sky-50, sky-200, sky-900).
-
-### Neutral
-- **Page Slate** (`#f8fafc`): body background (slate-50).
-- **Surface White** (`#ffffff`): header, footer, cards, inputs.
-- **Wash Slate** (`#f1f5f9`): quiet secondary fills (slate-100).
-- **Hairline** (`#e2e8f0`): card and header/footer borders, FAQ dividers (slate-200).
-- **Input Edge** (`#cbd5e1`): form control and secondary button borders (slate-300).
-- **Ink** (`#0f172a`) for headings and body root; **Ink Strong** (`#1e293b`) and **Ink Body** (`#334155`) for paragraph tiers; **Ink Muted** (`#475569`) for nav, helper text and footer; **Ink Faint** (`#64748b`) for small uppercase labels and placeholders.
-
-### Semantic
-- **Owed Emerald**: panel `#ecfdf5`, border `#a7f3d0`, eyebrow `#047857`, amount `#065f46`, supporting text `#064e3b` (emerald-50/200/700/800/900). Used only on the positive verdict.
-- **Caution Amber**: panel `#fffbeb`, border `#fde68a`, text `#78350f` (amber-50/200/900); highlight mark `#fef3c7` (amber-100) on inline emphasized terms. Used for unconfirmed eligibility, form errors, and key-term highlights.
-
-### Named Rules
-**The One Action Color Rule.** Brand Sky is the only color that signals "click". Emerald and amber describe outcomes and never appear on buttons.
-
-**The Verdict Palette Rule.** A verdict is exactly one of three looks: emerald panel (owed), amber panel (cannot confirm), white bordered card (not eligible or incomplete). Do not invent a fourth, and never use red for ineligibility.
+**Named rules**
+- **One action colour.** Cobalt is the only colour that means "click". Amber never fills a button.
+- **Amber is for figures.** Amber text only on ink; on paper amber is a fill with ink text on it.
+- **Three verdict looks, no fourth.** Owed: an ink plate (`.bg-emerald-50` remapped) with the amount in amber 800. Cannot confirm: an amber fill with ink text. Not eligible: a paper-3 card with a 2px ink border. Never red.
 
 ## Typography
 
-**Display, Body and Label Font:** the system UI stack `ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif` (set on `body` in `app/globals.css`). No webfont is loaded.
+One family, Chivo Mono (SIL Open Font License 1.1), self-hosted through `next/font/google` on `<html>` as `--font-chivo`; `--font-sans` and `--font-mono` both point at it, so every Tailwind utility uses it. Three weights only: 400 body, 500 labels/nav/table heads, 800 headings, buttons and figures (`--font-weight-semibold` and `--font-weight-bold` both map to 800). `font-synthesis: none`, `tabular-nums` on the body.
 
-**Character:** neutral, platform-native, quick to render. Hierarchy is made entirely with size and weight (700, 600, 500) rather than family changes.
-
-### Hierarchy
-- **Display** (700, 2.25rem at base, 3rem on the largest hero; `sm:text-4xl`/`sm:text-5xl`): page H1. Tight leading is assumed, exact line-height is Tailwind default for the size.
-- **Verdict Figure** (700, 2.25rem, tabular numerals): the compensation amount in the emerald panel.
-- **Headline** (600, 1.25rem to 1.5rem): section H2s such as "Know the rules".
-- **Title** (600, 1rem to 1.125rem): card headings, FAQ questions, route titles.
-- **Body** (400, 1rem, default line-height): paragraphs in `text-slate-700` or `text-slate-800`.
-- **Small** (400 to 500, 0.875rem): helper text, nav links, form labels, button text in compact contexts. This is the most used size.
-- **Label** (600, 0.875rem, `tracking-wide`, uppercase): verdict eyebrows like "You may be owed", "Likely not eligible".
-- Wordmark: 700, 1.125rem, `tracking-tight`, Brand Sky.
-
-### Named Rules
-**The Weight Ladder Rule.** Use 700 for the page title, wordmark and verdict figure; 600 for headings and emphasis; 500 for labels, nav and buttons; 400 for prose. Do not add other weights.
+- Headings: 800, tracking -0.03em, `text-wrap: balance`. Inner pages keep their Tailwind sizes (`text-3xl`/`sm:text-4xl` h1, `text-xl` h2); the homepage uses the `.wf` scale (h1 capped at 3.25rem, section heads `clamp(1.75rem, 2vw + 1rem, 2.75rem)`).
+- Figures: the money amount in a verdict is 800 at up to 3.25rem; the homepage sign ("1 in 58") is display size in amber on ink.
+- Labels, table heads, nav and footer heads: a step smaller, weight 500, sentence case, untracked. `.uppercase` is neutralised site-wide (no tracked capitals).
 
 ## Layout
 
-Single-column reading flow centered in a container. Page content uses `max-w-3xl` (about 768px); the header and footer frame uses `max-w-5xl` (about 1024px) with 16px side padding. The body is a flex column with `min-h-dvh`, the main region takes the remaining height and the footer is separated by a 64px top margin.
+- Container 1240px with 48px gutters (24px under 60rem, 16px under 40rem); inner pages keep their reading columns (`max-w-3xl`).
+- Nav: one 64px bar, wordmark left, the five destinations right (Check, By airline, UK261, EU261, Flight status), a 2px ink rule beneath. Under 48rem: wordmark, a cobalt "Check" button and a "Menu" disclosure; the menu closes on route change; the current page carries `aria-current` and a cobalt underline.
+- Footer: index columns on paper-2 under a 2px ink rule: wordmark, then Claim, About, Elsewhere, then the legal line.
+- Homepage: a two-column hero (head left, board right), the route calculator disclosure, one ink band (the CAA figure as a sign, then the airline board), the three rule signs, the footer.
 
-Spacing follows the Tailwind 4px scale; recurring values are 8px, 12px, 16px, 20px (card padding), and 24px to 32px between sections. Grids are simple: two columns from the `sm` breakpoint (`sm:grid-cols-2`) for form fields and the claim-route pair, three from `lg` for index-style lists. Mobile is the base; the hero heading steps up at `sm`. Form fields wrap to a single column below `sm`.
+## Surfaces and shapes
 
-Touch targets: links and nav items use `min-h-11` (44px) with `px-2` hit padding. Smooth scrolling is enabled only under `prefers-reduced-motion: no-preference`. A visually hidden "Skip to main content" link becomes visible on focus.
-
-## Elevation & Depth
-
-Flat by design. Depth is expressed with borders and tonal layering: white surfaces with a 1px slate-200 border sit on the slate-50 page. The only shadow in the codebase is a bare `shadow` on the focused skip link. There are no hover lifts, no blur, no backdrop effects.
-
-### Named Rules
-**The Border-Not-Shadow Rule.** Separate surfaces with a 1px hairline and a tint change. Do not add box-shadows to cards, buttons, or the verdict panel.
-
-## Shapes
-
-Softly rounded rectangles, never pills for actions. Controls and buttons use 6px (`rounded-md`); small cards and route tiles use 8px (`rounded-lg`); primary cards, FAQ container and verdict panels use 12px (`rounded-xl`). `rounded-full` appears only on tiny decorative or badge elements. Inline highlights use the default 4px `rounded` on a `bg-amber-100` mark. Borders are always 1px; hover on outlined elements shifts the border to sky-600 rather than adding fill.
+- Radius 0 everywhere (`--radius-sm` to `--radius-2xl` are 0); `rounded-full` stays only on small badges.
+- Borders are the depth: `.border` is 2px; no shadows on cards, buttons or verdicts; no gradients, glass or blur.
+- The plate: a square field of ink holding one instruction and its figures. Used for the homepage board, the owed verdict, the airline board band and the MCP install command.
 
 ## Components
 
-### Buttons
-- **Shape:** gently rounded (6px).
-- **Primary:** Brand Sky fill, white text, weight 500, padding 8px 16px (`px-4 py-2`; the calculator submit is `py-2.5` and full width). Hover fills to Brand Sky Deep. Class usage is split between `bg-brand` and `bg-sky-700`; both resolve to the same `#0369a1`.
-- **Secondary:** white or transparent fill, 1px Input Edge border, `text-slate-700`, weight 500; hover changes the border to Brand Sky Edge.
-- **Link-chip:** white fill, 1px Hairline border, 8px to 16px padding, hover border sky-600, used for navigation lists such as "UK261 explained".
-- **Focus:** 2px sky-700 outline with 2px offset (`focus-visible`), shared via `focusRing` in `components/ui.js`. Disabled primary uses 60% opacity.
+- **Buttons:** square, Chivo Mono 800. Primary is cobalt with near-white text (`bg-brand`, `bg-sky-700`), hover a darker cobalt, active ink. Secondary is transparent with a 2px ink border. Minimum 44px tall (52px in the homepage board).
+- **Links:** cobalt (`text-sky-700`), underline on hover; on ink they are on-ink text underlined, amber on hover. Link labels never end in an arrow glyph.
+- **Inputs:** square, 2px ink border on paper-3; inside the board, ink-2 fields with a muted 2px border and the typed value in amber 800.
+- **The board (signature):** the homepage checker sits on an ink plate with the real UK261/EU261 distance bands under it as a fare table (`lib/rules.js`). A check result appears in the same plate.
+- **Verdict:** `role="status"`, `aria-live="polite"`; the three looks above. Under an owed verdict, the free self-claim route comes first and the agency route second.
+- **Airline board:** each airline a row with its CAA 2025 "3h+ late" and "cancelled" percentages in amber (from `data/delay-stats-2025.json`, as on the statistics page) and its delay/cancellation guides; "not in the CAA 2025 table" where there is no row.
+- **FAQ disclosure:** bordered container, rule-coloured dividers, 800 summaries.
+- **Embed widget:** paper card, square ink-bordered selects, owed result as an ink plate with the amount in amber, "no fixed compensation" as an amber fill, cobalt call to action; works on a white host page.
 
-### Cards / Containers
-- **Corner Style:** 12px for main cards and the FAQ block, 8px for nested route tiles.
-- **Background:** white on the slate-50 page.
-- **Border:** 1px Hairline. FAQ rows are separated by `divide-y` slate-200.
-- **Internal Padding:** 20px (`p-5`) for panels and FAQ rows; 16px (`p-4`) for nested tiles.
+## Motion
 
-### Inputs / Fields
-- **Style:** 1px Input Edge border, 6px radius, `px-3 py-2`, base 16px text, placeholder slate-500, full width. One shared class (`field` in `components/ui.js`) serves both inputs and selects.
-- **Labels:** small (14px) block labels with a 500-weight slate-700 caption above the control; helper text below in slate-600.
-- **Focus:** the shared 2px sky-700 outline.
-- **Error:** inline amber alert (`role="alert"`) in a 6px-radius `bg-amber-50` box with amber-900 text; invalid fields set `aria-invalid`.
+Departure-board stiff: colour changes only, in `steps(1)` over 120ms; no reveals, no hover lifts. A `prefers-reduced-motion: reduce` block cancels transitions and animations.
 
-### Navigation
-- **Style:** white header with a bottom hairline; wordmark left in Brand Sky bold, text links right in 14px weight 500 slate-600. Hover turns links sky-700. Links wrap on narrow screens (`flex-wrap`) rather than collapsing into a menu. The footer reuses the same link style in a wrapping row on white with a top hairline.
+## Product and copy rules (non-visual, binding)
 
-### Verdict Panel (signature)
-Result region announced with `role="status"` and `aria-live="polite"`. Three states, all 12px radius, 20px padding, 24px top margin: emerald panel with an uppercase eyebrow, a large tabular amount and supporting copy; amber panel for unconfirmable eligibility; white bordered card for not eligible. Below an emerald verdict, a two-up grid presents the free self-claim route first and the agency route second, each as a white 8px-radius tile.
+- The free do-it-yourself route (claim letter, ADR, CAA) is always shown before the paid agency route; affiliate links carry `rel="sponsored nofollow"`.
+- Never disparage claim agencies. Describe the fee neutrally ("typically 15–35% of the payout") and what it buys.
+- Amounts are conditional on the cause being within the airline's control and carry the verified date (`VERIFIED` in `lib/rules.js`); never an unqualified promise of payout.
+- Only real figures with a source on the site (the regulation, the CAA data). No invented metrics, testimonials or logos, no AI or stock imagery.
+- No em dashes in user-visible copy (use a comma, colon, full stop or parentheses); en dashes stay in numeric ranges. No arrow glyphs in link labels, no middle-dot-joined meta strings.
 
-### Disclosure (FAQ)
-Native `<details>` rows inside one bordered white container; semibold question with hidden marker, slate-700 answer, first row open by default.
+## Do's and don'ts
 
-## Do's and Don'ts
-
-### Do:
-- **Do** use Brand Sky (`#0369a1`) for every clickable primary affordance and its deep hover (`#075985`).
-- **Do** keep the 2px sky-700 focus outline with 2px offset on every interactive element, via the shared `focusRing` and `field` classes.
-- **Do** give links and nav at least 44px height (`min-h-11`).
-- **Do** keep text in the slate ramp and use the verdict palette (emerald, amber, white) only for outcomes.
-- **Do** separate surfaces with 1px slate-200 borders on white over the slate-50 page.
-- **Do** show tabular numerals for money figures.
-- **Do** place the free claim route before the paid agency route, and mark affiliate links `rel="sponsored nofollow"`.
-
-### Don't:
-- **Don't** add shadows, gradients, blur, or hover lifts; the system is flat.
-- **Don't** use red or alarm styling for "not eligible"; it is a neutral white card.
-- **Don't** introduce a second action color or a webfont.
-- **Don't** add dark mode without a decision; the root is locked to `color-scheme: light`.
-- **Don't** hardcode hex values in components; use the Tailwind palette names or `brand`.
-- **Don't** fall back to unqualified promises of payout; amounts are conditional on airline control and carry a verified date.
+- **Do** use the tokens (`var(--color-*)`) or the remapped Tailwind names; never a hex value in a component (the widget is the one self-contained exception).
+- **Do** keep a visible 2px cobalt focus outline (on-ink on ink plates) and 44px touch targets.
+- **Do** keep text in ink, ink-2 and muted; colour describes action (cobalt) and figures (amber), nothing else.
+- **Don't** add a second family, a fourth weight, rounded corners, shadows, gradients or a third bright colour.
+- **Don't** use red for "not eligible", or amber text on paper.
+- **Don't** add dark mode without a decision; the root is `color-scheme: light`.

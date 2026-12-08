@@ -60,7 +60,7 @@ export default function FlightCheck() {
       const dep = AIRPORTS[data.departureIata], arr = AIRPORTS[data.arrivalIata];
       if (!dep || !arr) {
         const d = data.delayMinutes != null ? `${Math.round(data.delayMinutes / 60 * 10) / 10}h` : "unknown";
-        setMsg(`Found ${data.flight}: status ${data.status || "?"}, delay ${d}. We don't have both airports on file for an automatic verdict — use the calculator below.`);
+        setMsg(`Found ${data.flight}: status ${data.status || "?"}, delay ${d}. We don't have both airports on file for an automatic verdict: use the calculator below.`);
         return;
       }
       const delayHours = data.delayMinutes != null ? data.delayMinutes / 60 : null;

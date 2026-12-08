@@ -43,13 +43,13 @@ export const AIRLINES = [
     slug: "virgin-atlantic", name: "Virgin Atlantic", iata: "VS", region: "UK",
     type: "a UK long-haul carrier", hubs: ["London Heathrow", "Manchester"],
     site: "https://www.virginatlantic.com",
-    note: "Virgin Atlantic flies mostly long-haul, so its routes usually sit in the over-3,500 km band — the highest compensation tier. UK departures fall under UK261.",
+    note: "Virgin Atlantic flies mostly long-haul, so its routes usually sit in the over-3,500 km band: the highest compensation tier. UK departures fall under UK261.",
   },
   {
     slug: "lufthansa", name: "Lufthansa", iata: "LH", region: "EU",
     type: "Germany's full-service flag carrier", hubs: ["Frankfurt", "Munich"],
     site: "https://www.lufthansa.com",
-    note: "Being a German airline puts Lufthansa inside the EU regime — EU261 for flights leaving the EU, UK261 for flights leaving the UK.",
+    note: "Being a German airline puts Lufthansa inside the EU regime: EU261 for flights leaving the EU, UK261 for flights leaving the UK.",
   },
   {
     slug: "emirates", name: "Emirates", iata: "EK", region: "OTHER",

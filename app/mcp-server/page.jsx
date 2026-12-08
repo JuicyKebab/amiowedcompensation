@@ -13,7 +13,7 @@ const TOOLS = [
 
 export async function generateMetadata() {
   return {
-    title: "AmIOwed MCP server — AI access to flight compensation checks",
+    title: "AmIOwed MCP server: AI access to flight compensation checks",
     description: "Free MCP server (Streamable HTTP) to check UK261/EU261 flight delay and cancellation compensation. Tools: check_compensation, list_airports.",
     alternates: { canonical: `${SITE}/mcp-server` },
   };

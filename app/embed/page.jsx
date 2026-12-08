@@ -13,7 +13,7 @@ export const metadata = {
 
 const widgetUrl = absoluteUrl("/embed/eu261");
 
-const SNIPPET = `<iframe src="${widgetUrl}" title="EU261 compensation calculator" width="100%" height="560" style="border:1px solid #e2e8f0;border-radius:12px;max-width:440px" loading="lazy"></iframe>
+const SNIPPET = `<iframe src="${widgetUrl}" title="EU261 compensation calculator" width="100%" height="560" style="border:2px solid #0a0d13;max-width:440px" loading="lazy"></iframe>
 <script>addEventListener("message",function(e){var f=document.querySelector('iframe[src*="${SITE.url.replace(/^https?:\/\//, "")}/embed/eu261"]');if(f&&e.source===f.contentWindow&&e.data&&e.data.amiowedWidget==="eu261"){var h=Number(e.data.height);if(h>0)f.style.height=Math.min(1200,Math.max(300,h))+"px"}});</script>`;
 
 export default function EmbedPage() {
@@ -52,12 +52,14 @@ export default function EmbedPage() {
           <p className="mt-1 text-sm text-slate-500">Exactly what your readers will see.</p>
           <div className="mt-4">
             <iframe
-              src="/embed/eu261"
+              // Preview loads the file itself: production 307s it to /embed/eu261 (the URL partners use,
+              // unchanged); the Next dev server only serves the .html path.
+              src="/embed/eu261.html"
               title="EU261 compensation calculator"
               width="100%"
               height="560"
               loading="lazy"
-              style={{ border: "1px solid #e2e8f0", borderRadius: 12, maxWidth: 440 }}
+              style={{ border: "2px solid var(--color-ink)", maxWidth: 440 }}
             />
           </div>
         </div>

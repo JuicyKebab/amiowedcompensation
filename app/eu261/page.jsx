@@ -14,7 +14,7 @@ export const metadata = {
 };
 
 const faqs = [
-  { q: "What is EU261?", a: "EU Regulation 261/2004 is the law that hands air passengers a fixed cash payment when a flight departing the EU — or arriving in the EU on an EU airline — is delayed 3+ hours at arrival, cancelled with under 14 days' notice, or overbooked, and the cause was within the airline's control." },
+  { q: "What is EU261?", a: "EU Regulation 261/2004 is the law that hands air passengers a fixed cash payment when a flight departing the EU (or arriving in the EU on an EU airline) is delayed 3+ hours at arrival, cancelled with under 14 days' notice, or overbooked, and the cause was within the airline's control." },
   { q: "How much is EU261 compensation?", a: `It's ${r.symbol}${r.bands.short} up to 1,500 km, ${r.symbol}${r.bands.medium} from 1,500–3,500 km, and ${r.symbol}${r.bands.long} beyond 3,500 km. A 3–4 hour delay on the longest band can be halved. Verified ${VERIFIED}.` },
   { q: "When is EU261 compensation not due?", a: "When an extraordinary circumstance outside the airline's control is to blame (extreme weather, ATC strikes, security), or when a cancellation was notified 14+ days ahead." },
   { q: "How do I claim EU261 compensation?", a: "Write to the airline and cite Regulation 261/2004. If it refuses, escalate to the national enforcement body in the relevant EU country. Doing it yourself is free; a claim agency will handle it for a success fee." },
@@ -29,7 +29,7 @@ export default function EU261() {
       <Byline className="mt-3" />
       <p className="mt-4 text-lg text-slate-700">
         If your flight left the EU and landed 3+ hours late, or was cancelled on under 14 days&rsquo; notice, EU261 puts
-        you in line for {r.symbol}{r.bands.short}–{r.symbol}{r.bands.long}, set by distance — unless the cause was
+        you in line for {r.symbol}{r.bands.short}–{r.symbol}{r.bands.long}, set by distance, unless the cause was
         outside the airline&rsquo;s control. (As of {VERIFIED}.)
       </p>
       <div className="mt-6 rounded-xl border border-sky-200 bg-sky-50 p-5">

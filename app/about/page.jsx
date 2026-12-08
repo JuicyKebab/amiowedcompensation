@@ -17,7 +17,7 @@ export default function About() {
       </p>
       <h2 className="mt-8 text-xl font-semibold text-slate-900">What {SITE.name} is</h2>
       <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">
-        <li>An independent checker built around the UK261 and EU261 rules — not an agency.</li>
+        <li>An independent checker built around the UK261 and EU261 rules, not an agency.</li>
         <li>It works out the amount straight from the regulation&rsquo;s distance bands and delay thresholds.</li>
         <li>It puts the free claim route ahead of any paid agency.</li>
         <li>Every figure carries its source and the date it was last verified, listed on the methodology page.</li>

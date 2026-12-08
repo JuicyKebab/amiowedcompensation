@@ -114,11 +114,11 @@ export default async function AirlinePage({ params }) {
         <p className="mt-2 text-sm text-slate-700">
           You can escalate for free.{" "}
           {adr.scheme.approved
-            ? <>{airline.name} is in the <strong>{adr.scheme.name}</strong> ADR scheme — free to you, funded by the airline, and binding on it if you accept the decision{adr.changing ? " (though this is changing — see the guide)" : ""}.</>
+            ? <>{airline.name} is in the <strong>{adr.scheme.name}</strong> ADR scheme, free to you, funded by the airline, and binding on it if you accept the decision{adr.changing ? " (though this is changing: see the guide)" : ""}.</>
             : <>{airline.name} is not in an approved ADR scheme, so the <strong>CAA&rsquo;s PACT team</strong> reviews complaints (it can&rsquo;t make a binding decision) and small claims is the backstop.</>}
         </p>
         <Link href="/flight-compensation-airline-rejected" className="mt-3 inline-block rounded-md bg-sky-700 px-4 py-2 text-sm font-medium text-white hover:bg-sky-800">
-          What to do if the airline rejects your claim →
+          What to do if the airline rejects your claim
         </Link>
       </section>
 
@@ -156,7 +156,7 @@ export default async function AirlinePage({ params }) {
           Ready to claim? Use our{" "}
           <Link href="/claim-letter" className="font-medium text-sky-700 underline">free claim letter template</Link>
           {" "}to do it yourself, or see{" "}
-          <Link href="/flight-delay-compensation" className="font-medium text-sky-700 underline">all airline compensation pages →</Link>.
+          <Link href="/flight-delay-compensation" className="font-medium text-sky-700 underline">all airline compensation pages</Link>.
         </p>
         <h3 className="mt-5 text-sm font-semibold uppercase tracking-wide text-slate-500">Other airlines</h3>
         <ul className="mt-3 flex flex-wrap gap-2">

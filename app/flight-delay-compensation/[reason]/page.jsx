@@ -96,7 +96,7 @@ export default async function ReasonPage({ params }) {
             </table>
           </div>
           <p className="mt-2 text-sm text-slate-500">
-            Fixed amounts by distance — the same calculation the checker uses. For 3–4 hour delays on the longest band the amount can be halved. Amounts verified {VERIFIED} · sources:{" "}
+            Fixed amounts by distance: the same calculation the checker uses. For 3–4 hour delays on the longest band the amount can be halved. Amounts verified {VERIFIED} · sources:{" "}
             <a className="underline" href={uk.source} rel="nofollow">CAA</a>, <a className="underline" href={eu.source} rel="nofollow">EU Reg 261/2004</a>.
           </p>
           <KeepWidget
@@ -111,7 +111,7 @@ export default async function ReasonPage({ params }) {
       <ul className="mt-3 space-y-2 text-sm text-slate-600">
         {r.citations.map((c, i) => (
           <li key={i} className="rounded-lg border border-slate-200 bg-white p-3">
-            <span className="font-medium text-slate-900">{c.ref}</span> — {c.note}
+            <span className="font-medium text-slate-900">{c.ref}</span>: {c.note}
           </li>
         ))}
       </ul>
@@ -125,10 +125,10 @@ export default async function ReasonPage({ params }) {
       <Faq faqs={r.faqs} />
 
       <p className="mt-8 text-sm text-slate-500">
-        {SITE.name} gives general information on air passenger rights, not legal advice, and is independent — not a claim
+        {SITE.name} gives general information on air passenger rights, not legal advice, and is independent, not a claim
         agency. Compensation is never guaranteed, so check the reason the airline gave you before claiming. You can claim
         free yourself with our <Link href="/claim-letter" className="underline">claim letter template</Link>, or use a
-        claim agency for a success fee — your choice.
+        claim agency for a success fee: your choice.
       </p>
 
       <section className="mt-10 rounded-xl border border-sky-200 bg-sky-50 p-5">
@@ -155,7 +155,7 @@ export default async function ReasonPage({ params }) {
           See the rules in full: <Link href="/eu261" className="text-sky-700 underline">EU261</Link>,{" "}
           <Link href="/uk261" className="text-sky-700 underline">UK261</Link> and{" "}
           <Link href="/uk261-vs-eu261" className="text-sky-700 underline">UK261 vs EU261</Link>, or browse{" "}
-          <Link href="/flight-delay-compensation" className="text-sky-700 underline">compensation by airline →</Link>.
+          <Link href="/flight-delay-compensation" className="text-sky-700 underline">compensation by airline</Link>.
         </p>
       </section>
 

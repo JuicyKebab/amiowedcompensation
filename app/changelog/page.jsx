@@ -2,7 +2,7 @@ import { SITE } from "@/lib/site";
 import { RULES, VERIFIED } from "@/lib/rules";
 
 export const metadata = {
-  title: "Changelog — rule & amount updates",
+  title: "Changelog: rule & amount updates",
   description: "Every change we make to UK261/EU261 amounts, thresholds and sources, with the date verified. We date and re-check every figure.",
   alternates: { canonical: "/changelog/" },
 };
@@ -40,7 +40,7 @@ export default function Changelog() {
         {ENTRIES.map((e) => (
           <section key={e.date + e.title}>
             <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-500">
-              <time dateTime={e.date}>{e.date}</time> — {e.title}
+              <time dateTime={e.date}>{e.date}</time>: {e.title}
             </h2>
             <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">
               {e.items.map((it, i) => <li key={i}>{it}</li>)}

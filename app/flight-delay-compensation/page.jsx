@@ -23,7 +23,7 @@ export default function Pillar() {
       </h1>
       <p className="mt-4 text-lg text-slate-700">
         If your flight departed the UK or EU and was delayed 3 hours or more on arrival, or cancelled with less than 14
-        days&rsquo; notice, you&rsquo;re likely owed a fixed cash payment — {uk.symbol}{uk.bands.short}–{uk.symbol}{uk.bands.long} under UK261 or {eu.symbol}{eu.bands.short}–{eu.symbol}{eu.bands.long} under EU261, by distance — unless the cause was outside the airline&rsquo;s control. (As of {VERIFIED}.)
+        days&rsquo; notice, you&rsquo;re likely owed a fixed cash payment: {uk.symbol}{uk.bands.short}–{uk.symbol}{uk.bands.long} under UK261 or {eu.symbol}{eu.bands.short}–{eu.symbol}{eu.bands.long} under EU261, by distance, unless the cause was outside the airline&rsquo;s control. (As of {VERIFIED}.)
       </p>
 
       <div className="mt-6 flex flex-wrap gap-3 text-sm">
@@ -57,7 +57,7 @@ export default function Pillar() {
         {REASONS.map((r) => (
           <li key={r.slug} className="rounded-lg border border-slate-200 bg-white p-4">
             <Link href={`/flight-delay-compensation/${r.slug}/`} className="font-medium text-sky-700 hover:underline">
-              {r.nav} →
+              {r.nav}
             </Link>
             <span className="mt-1.5 block text-sm text-slate-600">{r.short}</span>
           </li>
@@ -67,11 +67,11 @@ export default function Pillar() {
       <section className="mt-8 rounded-xl border border-sky-200 bg-sky-50 p-5">
         <h2 className="text-xl font-semibold text-slate-900">Airline already said no?</h2>
         <p className="mt-1 text-sm text-slate-600">
-          A rejection isn&rsquo;t the end. There&rsquo;s a free escalation ladder — independent ADR, CAA PACT, then
+          A rejection isn&rsquo;t the end. There&rsquo;s a free escalation ladder: independent ADR, CAA PACT, then
           small claims.
         </p>
         <Link href="/flight-compensation-airline-rejected" className="mt-3 inline-block rounded-md bg-sky-700 px-4 py-2 text-sm font-medium text-white hover:bg-sky-800">
-          Flight compensation after a rejected claim →
+          Flight compensation after a rejected claim
         </Link>
       </section>
 
@@ -81,11 +81,11 @@ export default function Pillar() {
           <li key={a.slug} className="rounded-lg border border-slate-200 bg-white p-4">
             <span className="font-medium text-slate-900">{a.name}</span>
             <span className="mt-1.5 flex gap-4 text-sm">
-              <Link href={`/${pageSlug(a, "delay")}/`} className="text-sky-700 hover:underline">flight delay compensation →</Link>
+              <Link href={`/${pageSlug(a, "delay")}/`} className="text-sky-700 hover:underline">flight delay compensation</Link>
               {/* jet2-flight-cancellation-compensation redirect naar de delay-variant
                   (worker.js, GSC-cannibalisatie 27 okt) -- geen eigen link meer. */}
               {a.slug !== "jet2" && (
-                <Link href={`/${pageSlug(a, "cancellation")}/`} className="text-sky-700 hover:underline">flight cancellation compensation →</Link>
+                <Link href={`/${pageSlug(a, "cancellation")}/`} className="text-sky-700 hover:underline">flight cancellation compensation</Link>
               )}
             </span>
           </li>

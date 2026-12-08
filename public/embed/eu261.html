@@ -6,48 +6,59 @@
 <meta name="robots" content="noindex">
 <title>EU261 flight compensation calculator</title>
 <style>
+  /* Wayfind (AmIOwed). Chivo Mono, SIL OFL 1.1 (chivo-mono-OFL.txt), served from this folder: no third-party requests. */
+  @font-face{font-family:"Chivo Mono";font-style:normal;font-weight:400 800;font-display:swap;src:url("chivo-mono-latin.woff2") format("woff2")}
   :root{
-    --bg:#ffffff; --fg:#0f172a; --muted:#64748b; --line:#e2e8f0;
-    --accent:#1d4ed8; --accent-fg:#ffffff; --good:#047857; --good-bg:#ecfdf5;
-    --bad:#b45309; --bad-bg:#fffbeb; --radius:12px;
+    --paper:#edf0f4; --paper-3:#fbfcfe; --ink:#0a0d13; --ink-2:#1f232b; --muted:#4f5663; --rule:#c3c8cf;
+    --on-ink:#edf0f4; --on-ink-muted:#b2b8bf; --accent:#2055e1; --accent-hover:#1844bd; --accent-fg:#fbfcfe; --amber:#f4b522;
+    --font:"Chivo Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   }
   *{box-sizing:border-box}
   html,body{margin:0}
   body{
-    background:var(--bg); color:var(--fg);
-    font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--paper); color:var(--ink);
+    font:14px/1.5 var(--font); font-variant-numeric:tabular-nums; font-synthesis:none;
     -webkit-font-smoothing:antialiased;
   }
   .card{max-width:440px;margin:0 auto;padding:20px}
-  h1{font-size:18px;margin:0 0 2px;font-weight:700}
-  .sub{color:var(--muted);font-size:13px;margin:0 0 16px}
-  label{display:block;font-weight:600;font-size:13px;margin:14px 0 6px}
+  h1{font-size:18px;margin:0 0 4px;font-weight:800;letter-spacing:-0.02em;line-height:1.15}
+  .sub{color:var(--muted);font-size:13px;margin:0 0 14px}
+  label{display:block;font-weight:500;font-size:13px;margin:14px 0 6px}
   select{
-    width:100%;padding:10px 12px;font-size:16px;color:var(--fg);background:#fff;
-    border:1px solid var(--line);border-radius:10px;appearance:none;
-    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='%2364748b' d='M1 1l5 5 5-5'/></svg>");
+    width:100%;min-height:46px;padding:10px 36px 10px 12px;font:500 15px/1.3 var(--font);color:var(--ink);background-color:var(--paper-3);
+    border:2px solid var(--ink);border-radius:0;appearance:none;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='%230a0d13' d='M1 1l5 5 5-5'/></svg>");
     background-repeat:no-repeat;background-position:right 12px center;
   }
-  select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
   .hint{color:var(--muted);font-size:12px;margin:4px 0 0}
-  .result{margin-top:18px;border-radius:var(--radius);padding:16px;border:1px solid var(--line)}
-  .result.good{background:var(--good-bg);border-color:#a7f3d0}
-  .result.bad{background:var(--bad-bg);border-color:#fde68a}
-  .amount{font-size:30px;font-weight:800;line-height:1.1;margin:0 0 4px}
-  .amount.good{color:var(--good)} .verdict{font-weight:700;margin:0 0 6px}
+  .result{margin-top:18px;padding:16px;border:2px solid var(--ink);background:var(--paper-3)}
+  .result.good{background:var(--ink);border-color:var(--ink);color:var(--on-ink)}
+  .result.bad{background:var(--amber);border-color:var(--ink);color:var(--ink)}
+  .result .amount{font-size:40px;font-weight:800;line-height:1;letter-spacing:-0.03em;margin:0 0 8px}
+  .result .amount.good{color:var(--amber)} .verdict{font-weight:800;margin:0 0 6px}
   .result p{margin:6px 0 0;font-size:13px}
   .caveat{color:var(--muted);font-size:12px;margin-top:10px}
+  .result.good .caveat{color:var(--on-ink-muted)}
+  .result.bad .caveat{color:var(--ink)}
   .cta{
-    display:block;text-align:center;margin-top:14px;padding:12px 16px;
-    background:var(--accent);color:var(--accent-fg);font-weight:700;font-size:15px;
-    text-decoration:none;border-radius:10px;
+    display:block;text-align:center;margin-top:14px;padding:13px 16px;
+    background:var(--accent);color:var(--accent-fg);font-weight:800;font-size:14px;
+    text-decoration:none;border:2px solid var(--accent);border-radius:0;
   }
-  .cta:hover{filter:brightness(.95)}
-  .foot{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
-  .foot a{color:var(--accent);text-decoration:none;font-weight:600}
-  details{margin-top:10px;font-size:12px;color:var(--muted)}
-  summary{cursor:pointer;font-weight:600}
-  textarea{width:100%;margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;border:1px solid var(--line);border-radius:8px;padding:8px;color:var(--fg)}
+  .cta:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+  .cta:active{background:var(--ink-2);border-color:var(--ink-2)}
+  .cta:focus-visible{outline:2px solid var(--on-ink);outline-offset:2px}
+  .result.bad .cta:focus-visible{outline-color:var(--ink)}
+  .foot{margin-top:0;padding-top:12px;border-top:2px solid var(--ink);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .foot a{color:var(--ink);text-decoration:underline;text-underline-offset:0.2em;font-weight:800}
+  .foot a:hover{color:var(--accent)}
+  .foot a:focus-visible, summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  details{margin-top:0;font-size:12px;color:var(--muted)}
+  summary{cursor:pointer;font-weight:500;color:var(--ink)}
+  textarea{width:100%;margin-top:8px;font:11px/1.4 var(--font);border:2px solid var(--ink);border-radius:0;padding:8px;color:var(--ink);background:var(--paper-3)}
+  @media (max-width:400px){select{font-size:14px}}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
@@ -120,14 +131,14 @@ function render(){
       "<p class='verdict'>You may be entitled to compensation under EU261.</p>" +
       (r.note ? "<p>" + r.note + "</p>" : "") +
       caveat +
-      "<a class='cta' href='" + CTA + "' target='_blank' rel='noopener'>Check if your specific flight qualifies →</a>";
+      "<a class='cta' href='" + CTA + "' target='_blank' rel='noopener'>Check if your specific flight qualifies</a>";
   } else {
     el.className = "result bad";
     el.innerHTML =
       "<p class='verdict'>Likely no fixed compensation.</p>" +
       "<p>" + r.note + "</p>" +
       caveat +
-      "<a class='cta' href='" + CTA + "' target='_blank' rel='noopener'>Check your flight anyway →</a>";
+      "<a class='cta' href='" + CTA + "' target='_blank' rel='noopener'>Check your flight anyway</a>";
   }
   postHeight();
 }
@@ -150,7 +161,7 @@ else window.addEventListener("resize", postHeight);
   <span>Powered by <a href="https://amiowedcompensation.com" target="_blank" rel="noopener">AmIOwed</a></span>
   <details>
     <summary>Embed this calculator</summary>
-    <textarea readonly rows="6" aria-label="Embed code for this calculator" onclick="this.select()">&lt;iframe src="https://amiowedcompensation.com/embed/eu261" title="EU261 compensation calculator" width="100%" height="560" style="border:1px solid #e2e8f0;border-radius:12px;max-width:440px" loading="lazy"&gt;&lt;/iframe&gt;
+    <textarea readonly rows="6" aria-label="Embed code for this calculator" onclick="this.select()">&lt;iframe src="https://amiowedcompensation.com/embed/eu261" title="EU261 compensation calculator" width="100%" height="560" style="border:2px solid #0a0d13;max-width:440px" loading="lazy"&gt;&lt;/iframe&gt;
 &lt;script&gt;addEventListener("message",function(e){var f=document.querySelector('iframe[src*="amiowedcompensation.com/embed/eu261"]');if(f&&e.source===f.contentWindow&&e.data&&e.data.amiowedWidget==="eu261"){var h=Number(e.data.height);if(h>0)f.style.height=Math.min(1200,Math.max(300,h))+"px"}});&lt;/script&gt;</textarea>
   </details>
 </footer>

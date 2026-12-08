@@ -1,7 +1,7 @@
 import { RULES, VERIFIED } from "@/lib/rules";
 
 export const metadata = {
-  title: "Methodology — how we calculate compensation",
+  title: "Methodology: how we calculate compensation",
   description: "How our checker decides eligibility and amounts under UK261/EU261, our data sources, and the honest limits.",
   alternates: { canonical: "/methodology/" },
 };
@@ -16,7 +16,7 @@ export default function Methodology() {
       <p className="mt-2 text-slate-700">
         The rule follows the departure region. A flight out of the UK is judged under UK261 and one out of the EU under
         EU261; a flight into the UK or EU on a UK or EU airline counts too. A claim is likely once the arrival delay hits
-        3 hours or more — or the flight was cancelled with under 14 days&rsquo; notice — and the cause was something the
+        3 hours or more (or the flight was cancelled with under 14 days&rsquo; notice) and the cause was something the
         airline could control.
       </p>
 

@@ -60,7 +60,7 @@ export default function ClaimLetterTemplate() {
     <section className="mt-8 rounded-xl border border-slate-200 bg-white p-6 text-sm leading-relaxed text-slate-800 print:border-0 print:p-0">
       <p>[Your name]<br />[Your address]<br />[Email] · [Phone]</p>
       <p className="mt-4"><Field value={params.date} placeholder="[Date]" /></p>
-      <p className="mt-4">[Airline name] — Customer Relations<br />[Airline address or claims email]</p>
+      <p className="mt-4">[Airline name], Customer Relations<br />[Airline address or claims email]</p>
 
       <p className="mt-6"><strong>Re: Compensation claim under {regimeLabel}, flight [flight number], <Field value={params.date} placeholder="[date]" /></strong></p>
 
