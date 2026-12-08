@@ -1,0 +1,32 @@
+/* Wayfind tokens. Colours, faces, rules and spacing on :root for the whole site; the homepage's type
+   scale sits on .wf so Tailwind's own --text-* sizes keep working on the inner pages. */
+:root {
+  color-scheme: light;
+  --color-paper: oklch(95.5% 0.006 250); --color-paper-2: oklch(91% 0.009 250); --color-paper-3: oklch(99.5% 0.005 250);
+  --color-ink: oklch(16% 0.014 262); --color-ink-2: oklch(29% 0.014 262); --color-muted: oklch(47% 0.016 260);
+  --color-rule: oklch(80% 0.011 250); --color-ink-rule: oklch(34% 0.014 262);
+  --color-on-ink: oklch(95.5% 0.006 250); --color-on-ink-muted: oklch(78% 0.012 250);
+  --color-accent: oklch(51% 0.22 264); --color-accent-hover: oklch(43% 0.2 264);
+  --color-accent-2: oklch(81% 0.16 82); --color-accent-ink: oklch(99.5% 0.003 250); --color-focus: oklch(51% 0.22 264);
+
+  --font-display: var(--font-chivo), ui-monospace, monospace;
+  --font-body: var(--font-display);
+  --radius-card: 0; --radius-pill: 999px;
+  --tracking-display: -0.03em; --display-weight: 800;
+
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --container: 1240px; --gutter: 48px; --gap-columns: 32px; --section-gap-s: 96px; --section-gap: 120px;
+  --rule-hair: 1px; --rule-bar: 2px;
+  --dur-micro: 120ms;
+}
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 72px; --section-gap: 88px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 64px; --gap-columns: 16px; } }
+
+.wf {
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2rem, 2.6vw + 0.75rem, 3.25rem);
+  --text-display: clamp(2.75rem, 5vw + 1rem, 4.75rem);
+  --text-section: clamp(1.75rem, 2vw + 1rem, 2.75rem);
+  --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem);
+  --text-lead: clamp(1.0625rem, 0.3vw + 1rem, 1.25rem);
+}

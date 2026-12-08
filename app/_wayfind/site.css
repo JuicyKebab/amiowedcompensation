@@ -1,0 +1,110 @@
+/* Hallmark · shape: Stat-Led (draw 228399, homepage) · genre: modern-minimal · theme: Wayfind (by request) · redesign: full · draw: 228399
+ * hero: Counter (/) · nav: edge-aligned, a wordmark and the five destinations, a menu under 40rem · footer: index columns · imagery: none, the product built (the working checker) · signature: the checker as a departure board, the flight you type and what you are owed in amber on an ink plate · wayfind: paper page, ink plates, cobalt for links and the live check
+ * axes: light/mono/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: the inner pages keep their own layout; they take the system through the remapped Tailwind palette, not a new composition */
+/* Wayfind, site-wide. Loads after globals.css: remaps the Tailwind palette the pages and shared components
+   use onto Wayfind, and styles the chrome, buttons and the checker. Homepage sections live in home.css. */
+@import "./tokens.css";
+
+:root {
+  --font-sans: var(--font-body); --font-mono: var(--font-body);
+  --font-weight-medium: 500; --font-weight-semibold: 800; --font-weight-bold: 800;
+  --tracking-wide: 0; --tracking-tight: var(--tracking-display);
+  --radius-sm: 0; --radius-md: 0; --radius-lg: 0; --radius-xl: 0; --radius-2xl: 0;
+  --color-white: var(--color-paper-3);
+  --color-brand: var(--color-accent);
+  --color-slate-50: var(--color-paper); --color-slate-100: var(--color-paper-2);
+  --color-slate-200: var(--color-ink); --color-slate-300: var(--color-ink);
+  --color-slate-400: var(--color-muted); --color-slate-500: var(--color-muted); --color-slate-600: var(--color-muted);
+  --color-slate-700: var(--color-ink-2); --color-slate-800: var(--color-ink); --color-slate-900: var(--color-ink);
+  --color-sky-50: var(--color-paper-2); --color-sky-100: var(--color-paper-2); --color-sky-200: var(--color-ink);
+  --color-sky-600: var(--color-accent); --color-sky-700: var(--color-accent); --color-sky-800: var(--color-accent-hover); --color-sky-900: var(--color-ink);
+  --color-amber-50: var(--color-accent-2); --color-amber-100: var(--color-accent-2); --color-amber-200: var(--color-ink); --color-amber-900: var(--color-ink);
+}
+
+/* On an ink plate (the homepage board, the owed verdict) the same names turn to the board's colours. */
+.wf-board, .bg-emerald-50 {
+  --color-white: var(--color-ink);
+  --color-slate-50: var(--color-ink-2);
+  --color-slate-200: var(--color-ink-rule); --color-slate-300: var(--color-on-ink-muted);
+  --color-slate-500: var(--color-on-ink-muted); --color-slate-600: var(--color-on-ink-muted);
+  --color-slate-700: var(--color-on-ink); --color-slate-800: var(--color-on-ink); --color-slate-900: var(--color-on-ink);
+  --color-sky-600: var(--color-on-ink); --color-sky-700: var(--color-on-ink);
+  --color-emerald-50: var(--color-ink); --color-emerald-200: var(--color-accent-2);
+  --color-emerald-700: var(--color-on-ink-muted); --color-emerald-800: var(--color-accent-2); --color-emerald-900: var(--color-on-ink);
+  color: var(--color-on-ink);
+}
+/* An amber fill always carries ink text. */
+.bg-amber-50, .bg-amber-100 {
+  --color-slate-700: var(--color-ink); --color-slate-800: var(--color-ink); --color-amber-900: var(--color-ink);
+  --color-sky-700: var(--color-ink);
+  color: var(--color-ink);
+}
+
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); }
+body { font-family: var(--font-body); background: var(--color-paper); color: var(--color-ink); font-variant-numeric: tabular-nums; font-synthesis: none; caret-color: var(--color-accent); }
+::selection { background: var(--color-accent-2); color: var(--color-ink); }
+:focus-visible { outline-color: var(--color-focus); }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+h1 { letter-spacing: var(--tracking-display); }
+
+/* the palette's quiet parts: hairlines between rows stay grey, labels lose their capitals */
+.uppercase { text-transform: none; letter-spacing: 0; }
+.border { border-width: var(--rule-bar); }
+.divide-slate-200 > * { border-color: var(--color-rule); }
+tr.border-slate-200, .border-b.border-slate-200, .border-t.border-slate-200 { border-color: var(--color-rule); }
+tr.border-slate-300 { border-bottom-width: var(--rule-bar); border-color: var(--color-ink); }
+
+/* buttons: square, Chivo Mono 800, cobalt for the action */
+.bg-brand, .bg-sky-700 { color: var(--color-accent-ink); font-weight: 800; transition: background-color var(--dur-micro) steps(1); }
+.bg-brand:active, .bg-sky-700:active { background: var(--color-ink); }
+.wf-board .bg-brand:active, .bg-emerald-50 .bg-brand:active { background: var(--color-ink-2); }
+.bg-emerald-50 .text-brand, .wf-board .text-brand { color: var(--color-on-ink); }
+.text-4xl { font-weight: 800; letter-spacing: var(--tracking-display); }
+.bg-emerald-50 .text-4xl { font-size: clamp(2rem, 2.6vw + 0.75rem, 3.25rem); line-height: 1; }
+[role="alert"].bg-amber-50 { padding: var(--space-sm) var(--space-md); }
+a:active { color: var(--color-accent-hover); }
+input, select, textarea { background-color: var(--color-paper-3); }
+
+/* chrome: the nav */
+.wf-wrap { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.wf-nav { background: var(--color-paper); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.wf-nav-in { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 64px; }
+.wf-mark { display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; font-size: 1.5rem; letter-spacing: var(--tracking-display); text-decoration: none; color: var(--color-ink); }
+.wf-links { display: flex; align-items: center; gap: 0 var(--space-xs); margin: 0; padding: 0; list-style: none; }
+.wf-links a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--space-xs); font-weight: 500; font-size: 0.875rem; text-decoration: none; color: var(--color-ink); transition: color var(--dur-micro) steps(1); }
+.wf-links a:hover { color: var(--color-accent); text-decoration: underline; text-underline-offset: 0.2em; }
+.wf-links a[aria-current="page"] { color: var(--color-accent); text-decoration: underline; text-decoration-thickness: var(--rule-bar); text-underline-offset: 0.35em; }
+.wf-menu { display: none; position: relative; }
+.wf-menu > summary { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--space-md); border: var(--rule-bar) solid var(--color-ink); font-weight: 800; font-size: 0.875rem; cursor: pointer; list-style: none; }
+.wf-menu > summary::-webkit-details-marker { display: none; }
+.wf-menu[open] > summary { background: var(--color-ink); color: var(--color-on-ink); }
+.wf-menu ul { position: absolute; right: 0; top: calc(100% - var(--rule-bar)); z-index: 300; min-width: 14rem; margin: 0; padding: var(--space-xs) 0; list-style: none; background: var(--color-paper-3); border: var(--rule-bar) solid var(--color-ink); }
+.wf-menu ul a { display: flex; align-items: center; min-height: 44px; padding-inline: var(--space-md); font-weight: 500; text-decoration: none; color: var(--color-ink); }
+.wf-menu ul a:hover, .wf-menu ul a[aria-current="page"] { color: var(--color-accent); text-decoration: underline; }
+.wf-nav-check { display: none; }
+@media (max-width: 48rem) {
+  .wf-links { display: none; }
+  .wf-menu { display: block; }
+  .wf-nav-check { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--space-md); margin-left: auto; background: var(--color-accent); color: var(--color-accent-ink); font-weight: 800; font-size: 0.875rem; text-decoration: none; }
+  .wf-nav-check:active { background: var(--color-ink); color: var(--color-accent-ink); }
+  .wf-nav-in { gap: var(--space-xs); }
+}
+
+/* chrome: the footer, index columns under a bar */
+.wf-foot { margin-top: var(--section-gap-s); padding-block: var(--space-xl); border-top: var(--rule-bar) solid var(--color-ink); background: var(--color-paper-2); font-size: 0.875rem; }
+.wf-foot-cols { display: grid; grid-template-columns: minmax(0, 1.2fr) repeat(3, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); }
+.wf-foot-mark { margin: 0; font-weight: 800; font-size: 1.5rem; letter-spacing: var(--tracking-display); }
+.wf-foot-head { margin: 0; font-weight: 500; color: var(--color-muted); padding-bottom: var(--space-xs); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.wf-foot ul { list-style: none; margin: var(--space-xs) 0 0; padding: 0; }
+.wf-foot li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: var(--color-ink); }
+.wf-foot li a:hover { color: var(--color-accent); text-decoration: underline; }
+.wf-foot-legal { margin: var(--space-xl) 0 0; color: var(--color-muted); max-width: 65ch; }
+@media (max-width: 72rem) { .wf-foot-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); } .wf-foot-mark { grid-column: 1 / -1; } }
+@media (max-width: 40rem) { .wf-foot-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 30rem) { .wf-foot-cols { grid-template-columns: minmax(0, 1fr); } }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+
+@media print { .wf-nav, .wf-foot { display: none; } }

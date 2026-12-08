@@ -1,0 +1,1 @@
+Chivo Mono Medium and ExtraBold, static TTF, unchanged, from https://github.com/Omnibus-Type/Chivo at commit dc61c468d79781eb5183426e88e844af16cdc3e5 (fonts/Chivo Mono/ttf). SIL Open Font License 1.1, see OFL.txt. Used only by _genog.mjs to render app/opengraph-image.png; the site itself loads Chivo Mono through next/font.
