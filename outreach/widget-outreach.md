@@ -54,54 +54,48 @@ Personaliseer regel 1 altijd met iets concreets uit hun artikel (titel, een zin,
 
 ### 1. Embed-pitch (primair, naar gids-pagina's)
 
-> **Onderwerp:** A free EU261 calculator for your delay guide
+> **Onderwerp:** Your guide on [exact artikeltitel]
 >
 > Hi [naam],
 >
-> Your guide on [exact artikeltitel] is one of the clearer EU261 explainers I've read. One thing readers always want next is the actual number for their own flight.
->
-> I built a small free calculator that does exactly that: pick distance and delay, get €250, €400 or €600 with the extraordinary-circumstances caveat shown. It's one line of code, no signup, and it collects nothing from your visitors. It stays current with the regulation, so you don't have to update it.
->
-> Embed page with copy-paste code: https://amiowedcompensation.com/embed/
->
-> Happy to tailor the width to your layout. No obligation either way.
+> I read your guide on [exact artikeltitel]. Readers seem to want the actual amount for their own flight afterwards, so I built a small free calculator for that. Shall I send it?
 >
 > [jouw naam], AmIOwed
+>
+> Assets (send only after a reply): https://amiowedcompensation.com/embed/
 
 ### 2. Roundup/tool-list inclusion
 
-> **Onderwerp:** One more for your flight compensation tools list
+> **Onderwerp:** Your list of [artikeltitel]
 >
 > Hi [naam],
 >
-> Saw your list of [artikeltitel]. If you ever refresh it, AmIOwed might fit: a free EU261 calculator that checks distance, delay and airline fault against the regulation and shows the amount, with the free do-it-yourself route next to the paid one.
->
-> https://amiowedcompensation.com/embed/ (also embeddable if that's useful to readers)
->
-> No worries if it's not a fit.
+> I read your list of [artikeltitel]. I run a free EU261 calculator with a do-it-yourself route next to the paid one, and I wondered whether it could fit if you ever refresh the list. Shall I send it?
 >
 > [jouw naam]
+>
+> Assets (send only after a reply): https://amiowedcompensation.com/embed/
 
 ### 3. Resource-page link (licht)
 
-> **Onderwerp:** Useful link for your passenger-rights page
+> **Onderwerp:** Your page [paginatitel]
 >
 > Hi [naam],
 >
-> You link out to a few passenger-rights resources on [paginatitel]. A free EU261 calculator might be worth adding for your readers: https://amiowedcompensation.com/embed/
+> I saw the passenger-rights resources you list on [paginatitel]. I have a free EU261 calculator that your readers might find useful next to them. Shall I send it?
 >
-> Thanks either way,
 > [jouw naam]
+>
+> Assets (send only after a reply): https://amiowedcompensation.com/embed/
 
 ### Onderwerpregel-varianten
-- A free EU261 calculator for your delay guide
-- Embeddable flight compensation calculator (free)
-- One more tool for [artikeltitel]
-- Quick resource for your passenger-rights page
+- Your guide on [artikeltitel]
+- Your list of [artikeltitel]
+- Your page [paginatitel]
 
 ## Cadans + regels
 - Max 1 follow-up per contact, na ~5 werkdagen. Daarna stoppen.
-- Follow-up kort: "Quick nudge in case this slipped by. Link again: [url]. No worries if not."
+- Follow-up één regel, zonder link: "Quick nudge in case this slipped by. Happy to send it if useful."
 - ~10 mails/maand, gespreid. Personalisatie > volume.
 - Rel-check elke verkregen link (nofollow/sponsored/ugc) via gerenderde DOM, niet enkel HTTP-header.
 

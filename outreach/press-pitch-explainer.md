@@ -18,45 +18,29 @@ reporters covering flight-disruption season.
 
 ## Variant A: consumer/travel desk (source offer, timely)
 
-Subject: A plain-English source on when a delay actually pays out
+Subject: Question about your flight delay piece
 
 Hi {name},
 
-When disruption stories run, the question readers always ask is "am I actually owed anything?"
-I built AmIOwed, an independent, free checker for EU261/UK261, and wrote a page per cause
-that answers exactly that, with the regulation and the court ruling behind each one: a
-technical fault usually pays (van der Lans v KLM), weather and ATC strikes usually don't,
-overbooking always does.
+I read your piece on {article title} and it made me think of the question readers keep asking after a delay, whether they are actually owed anything. I wrote a page for each cause of delay that answers it, and a technical fault usually pays while weather and ATC strikes usually don't. I thought it might be useful for a future piece. Shall I send it?
 
-If you're covering a delay/cancellation story, you're welcome to cite or quote these:
-https://amiowedcompensation.com/flight-delay-compensation
+Anthony, AmIOwed
 
-One angle that's a bit different from the big claim sites: we show the free do-it-yourself
-route first, on a €600 claim, an agency's typical 15–35% fee is €90–€210 you'd keep by
-claiming direct. Happy to be quoted on that, or to fact-check a rights box for a piece.
-
-Anthony
-Independent builder, AmIOwed
-https://amiowedcompensation.com
+Assets (send only after a reply): https://amiowedcompensation.com/flight-delay-compensation
 
 ---
 
 ## Variant B: newsjacking a specific disruption (send same-day)
 
-Subject: Re: {airline/airport} delays, what passengers are owed
+Subject: Today's {airline/airport} delays
 
 Hi {name},
 
-On today's {airline} disruption: under UK261/EU261 a 3+ hour arrival delay within the airline's
-control pays £220–£520 / €250–€600 by distance, unless the cause is "extraordinary"
-(weather, ATC strike). The quick breakdown for this exact situation:
-https://amiowedcompensation.com/{reason}-… (e.g. /flight-delay-compensation/technical-fault/)
+I saw your coverage of today's {airline/airport} disruption. I have a short breakdown of what passengers are owed in exactly this situation, and I can work out the amount for a specific route and delay if that helps your piece. Shall I send it?
 
-Free to cite. I can give you the eligible amount for a specific route/delay within a few
-minutes if that's useful for the piece.
+Anthony, AmIOwed
 
-Anthony
-AmIOwed, https://amiowedcompensation.com
+Assets (send only after a reply): https://amiowedcompensation.com/{reason}-… (e.g. /flight-delay-compensation/technical-fault/)
 
 ---
 
