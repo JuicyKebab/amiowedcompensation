@@ -4,6 +4,7 @@ import Faq from "@/components/Faq";
 import Byline from "@/components/Byline";
 import KeepWidget from "@/components/KeepWidget";
 import JsonLd from "@/components/JsonLd";
+import delayStats from "@/data/delay-stats-2025.json";
 import { allAirlinePages, findAirlinePage, siblingAirlines, pageSlug } from "@/data/airlines";
 import { getAirlineAdr } from "@/lib/adr";
 import { buildAirlinePage } from "@/lib/content";
@@ -94,6 +95,17 @@ export default async function AirlinePage({ params }) {
 
       <h2 className="mt-10 text-2xl font-semibold text-slate-900">Does UK261 or EU261 apply to {airline.name}?</h2>
       <p className="mt-3 text-pretty text-slate-700">{c.regimeNote}</p>
+      {(() => {
+        const st = delayStats.airlines.find((x) => x.name.toLowerCase() === airline.name.toLowerCase());
+        if (!st) return null;
+        return (
+          <p className="mt-3 text-pretty text-slate-700">
+            In {delayStats.year}, {st.pctLate3h.toFixed(2)}% of {airline.name}&rsquo;s {st.flights.toLocaleString("en-GB")} scheduled
+            arrivals at UK airports landed 3 hours or more late and {st.pctCancelled.toFixed(2)}% were cancelled, according to UK CAA
+            data. <Link href="/uk-flight-delay-statistics-2025/" className="text-sky-700 underline">Compare all airlines</Link>.
+          </p>
+        );
+      })()}
 
       <h2 className="mt-10 text-2xl font-semibold text-slate-900">Common questions about {airline.name} compensation</h2>
       <Faq faqs={c.faqs} />
@@ -115,7 +127,9 @@ export default async function AirlinePage({ params }) {
           You can escalate for free.{" "}
           {adr.scheme.approved
             ? <>{airline.name} is in the <strong>{adr.scheme.name}</strong> ADR scheme, free to you, funded by the airline, and binding on it if you accept the decision{adr.changing ? " (though this is changing: see the guide)" : ""}.</>
-            : <>{airline.name} is not in an approved ADR scheme, so the <strong>CAA&rsquo;s PACT team</strong> reviews complaints (it can&rsquo;t make a binding decision) and small claims is the backstop.</>}
+            : adr.scheme.key === "unverified"
+              ? <>We could not confirm an approved ADR scheme for {airline.name}: it is not on the AviationADR or CEDR member lists. Ask {airline.name} which body handles its complaints; if there is none, the <strong>CAA&rsquo;s PACT team</strong> can review it (it can&rsquo;t make a binding decision) and small claims is the backstop.</>
+              : <>{airline.name} is not in an approved ADR scheme, so the <strong>CAA&rsquo;s PACT team</strong> reviews complaints (it can&rsquo;t make a binding decision) and small claims is the backstop.</>}
         </p>
         <Link href="/flight-compensation-airline-rejected" className="mt-3 inline-block rounded-md bg-sky-700 px-4 py-2 text-sm font-medium text-white hover:bg-sky-800">
           What to do if the airline rejects your claim

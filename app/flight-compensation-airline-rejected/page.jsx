@@ -237,10 +237,8 @@ export default function RejectedPage() {
         </table>
       </div>
       <p className="mt-3 text-sm text-slate-500">
-        <strong>British Airways is changing.</strong> BA is currently with CEDR, but in November 2026 it announced it is
-        leaving CEDR, with new complaints expected to move to AviationADR from 1 January 2027. Confirm which body is
-        handling complaints at the time you escalate (reported{" "}
-        <a className="underline" href={CITES.baNews}>4 November 2026</a>).
+        <strong>British Airways and SAS have moved.</strong> New complaints against either airline go to AviationADR;
+        CEDR only finishes cases registered before 1 December 2026 (<a className="underline" href={CITES.cedr}>CEDR notice</a>).
       </p>
       <p className="mt-2 text-sm text-slate-500">
         Scheme member lists: <a className="underline" href={CITES.aviationadr}>AviationADR</a>,{" "}
