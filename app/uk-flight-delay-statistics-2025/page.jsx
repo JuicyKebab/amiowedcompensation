@@ -1,5 +1,7 @@
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
+import DelayTable from "@/components/DelayTable";
+import { allAirports } from "@/lib/airportDelays";
 import { absoluteUrl } from "@/lib/site";
 import stats from "@/data/delay-stats-2025.json";
 
@@ -13,42 +15,6 @@ export const metadata = {
 const SOURCE = "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/flight-punctuality/uk-flight-punctuality-statistics/2025/";
 const fmt = (n) => n.toLocaleString("en-GB");
 const oneIn = (pct) => Math.round(100 / pct);
-
-function Table({ caption, rows, first }) {
-  const sorted = [...rows].sort((a, b) => b.pctLate3h + b.pctCancelled - (a.pctLate3h + a.pctCancelled));
-  return (
-    <div className="mt-4 overflow-x-auto" role="region" aria-label={caption} tabIndex={0}>
-      <table className="w-full min-w-[640px] border-collapse text-left text-sm">
-        <caption className="sr-only">{caption}</caption>
-        <thead>
-          <tr className="border-b border-slate-300 text-slate-700">
-            <th scope="col" className="py-2 pr-3">{first}</th>
-            <th scope="col" className="py-2 pr-3 text-right">Arrivals</th>
-            <th scope="col" className="py-2 pr-3 text-right">3h+ late</th>
-            <th scope="col" className="py-2 pr-3 text-right">Cancelled</th>
-            <th scope="col" className="py-2 pr-3 text-right">Combined</th>
-            <th scope="col" className="py-2 text-right">Avg delay</th>
-          </tr>
-        </thead>
-        <tbody>
-          {sorted.map((r) => {
-            const comb = +(r.pctLate3h + r.pctCancelled).toFixed(2);
-            return (
-              <tr key={r.name} className="border-b border-slate-200">
-                <th scope="row" className="py-2 pr-3 font-medium text-slate-900">{r.name}</th>
-                <td className="py-2 pr-3 text-right tabular-nums">{fmt(r.flights)}</td>
-                <td className="py-2 pr-3 text-right tabular-nums">{r.pctLate3h.toFixed(2)}%</td>
-                <td className="py-2 pr-3 text-right tabular-nums">{r.pctCancelled.toFixed(2)}%</td>
-                <td className="py-2 pr-3 text-right font-semibold tabular-nums">{comb.toFixed(2)}%</td>
-                <td className="py-2 text-right tabular-nums">{r.avgDelayMin} min</td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
-    </div>
-  );
-}
 
 export default function Stats() {
   const { total, airlines, airports } = stats;
@@ -112,14 +78,22 @@ export default function Stats() {
         Airlines with at least 10,000 scheduled UK arrivals in 2025, ranked by the combined rate. Sister operators are
         merged under one brand, for example easyJet UK and easyJet Europe.
       </p>
-      <Table caption="UK arrivals by airline, 2025: 3-hour delay and cancellation rates" rows={airlines} first="Airline" />
+      <DelayTable caption="UK arrivals by airline, 2025: 3-hour delay and cancellation rates" rows={airlines} first="Airline" />
 
       <h2 className="mt-10 text-xl font-semibold text-slate-900">By UK airport</h2>
       <p className="mt-2 text-slate-700">
         Airports with at least 10,000 scheduled arrivals, same measures. This is arrivals into the UK airport, so an
         airport&rsquo;s figure reflects the airlines and routes that use it.
       </p>
-      <Table caption="UK arrivals by airport, 2025: 3-hour delay and cancellation rates" rows={airports} first="Airport" />
+      <DelayTable
+        caption="UK arrivals by airport, 2025: 3-hour delay and cancellation rates"
+        rows={airports}
+        first="Airport"
+        cell={(r) => {
+          const p = allAirports().find((a) => a.name === r.name);
+          return p ? <Link href={`/uk-airport-delays/${p.slug}/`} className="text-sky-700 underline">{r.name}</Link> : r.name;
+        }}
+      />
 
       <h2 className="mt-10 text-xl font-semibold text-slate-900">What these numbers do and do not mean</h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 text-slate-700">
