@@ -69,6 +69,66 @@ export const AIRLINES = [
     site: "https://www.klm.com",
     note: "As an EU (Dutch) airline, KLM's departures from the EU/EEA are covered by EU261 and its departures from the UK by UK261. Most long-haul KLM flights route via its Amsterdam Schiphol hub, so a delayed connection is assessed on your final-destination arrival time.",
   },
+  {
+    slug: "american-airlines", name: "American Airlines", iata: "AA", region: "OTHER",
+    type: "a US full-service carrier", hubs: ["Dallas/Fort Worth", "Charlotte"],
+    site: "https://www.aa.com",
+    note: "American Airlines is not a UK or EU airline, so UK261 and EU261 cover its flights only when they depart a UK or EU airport. A American Airlines flight into the UK or EU from outside is not covered, because the rules do not reach non-UK/EU airlines arriving from abroad.",
+  },
+  {
+    slug: "united-airlines", name: "United Airlines", iata: "UA", region: "OTHER",
+    type: "a US full-service carrier", hubs: ["Newark", "Chicago O'Hare"],
+    site: "https://www.united.com",
+    note: "United Airlines is not a UK or EU airline, so UK261 and EU261 cover its flights only when they depart a UK or EU airport. A United Airlines flight into the UK or EU from outside is not covered, because the rules do not reach non-UK/EU airlines arriving from abroad.",
+  },
+  {
+    slug: "delta", name: "Delta Air Lines", iata: "DL", region: "OTHER",
+    type: "a US full-service carrier", hubs: ["Atlanta", "New York JFK"],
+    site: "https://www.delta.com",
+    note: "Delta is not a UK or EU airline, so UK261 and EU261 cover its flights only when they depart a UK or EU airport. A Delta flight into the UK or EU from outside is not covered, because the rules do not reach non-UK/EU airlines arriving from abroad.",
+  },
+  {
+    slug: "qatar-airways", name: "Qatar Airways", iata: "QR", region: "OTHER",
+    type: "Qatar's long-haul flag carrier", hubs: ["Doha"],
+    site: "https://www.qatarairways.com",
+    note: "Qatar Airways is not a UK or EU airline, so UK261 and EU261 cover its flights only when they depart a UK or EU airport. A Qatar Airways flight into the UK or EU from outside is not covered, because the rules do not reach non-UK/EU airlines arriving from abroad. On a trip from London via Doha, the whole journey is assessed on your arrival time at the final destination.",
+  },
+  {
+    slug: "turkish-airlines", name: "Turkish Airlines", iata: "TK", region: "OTHER",
+    type: "Turkey's flag carrier", hubs: ["Istanbul"],
+    site: "https://www.turkishairlines.com",
+    note: "Turkish Airlines is not a UK or EU airline, so UK261 and EU261 cover its flights only when they depart a UK or EU airport. A Turkish Airlines flight into the UK or EU from outside is not covered, because the rules do not reach non-UK/EU airlines arriving from abroad.",
+  },
+  {
+    slug: "loganair", name: "Loganair", iata: "LM", region: "UK",
+    type: "a Scottish regional airline flying domestic and island routes", hubs: ["Glasgow", "Aberdeen", "Edinburgh"],
+    site: "https://www.loganair.co.uk",
+    note: "Loganair is a UK airline, so UK261 covers its flights from UK airports. Most of its routes are short, which puts a qualifying delay in the lowest band. Weather is a frequent reason on island routes, and genuinely severe weather counts as an extraordinary circumstance, so ask Loganair for the exact cause in writing.",
+  },
+  {
+    slug: "air-france", name: "Air France", iata: "AF", region: "EU",
+    type: "France's full-service flag carrier (part of the Air France-KLM group)", hubs: ["Paris Charles de Gaulle", "Paris Orly"],
+    site: "https://www.airfrance.com",
+    note: "Air France is a French airline, so EU261 covers its departures from the EU and its flights into the EU from outside, and UK261 covers its departures from the UK. Long-haul trips often connect in Paris; a missed connection is assessed on your arrival time at the final destination.",
+  },
+  {
+    slug: "vueling", name: "Vueling", iata: "VY", region: "EU",
+    type: "a Spanish low-cost carrier (part of IAG)", hubs: ["Barcelona"],
+    site: "https://www.vueling.com",
+    note: "Vueling is a Spanish airline, so EU261 covers its departures from the EU and UK261 its departures from the UK. Its UK routes are mostly to Spain, which usually falls in the middle distance band.",
+  },
+  {
+    slug: "iberia", name: "Iberia", iata: "IB", region: "EU",
+    type: "Spain's flag carrier (part of IAG)", hubs: ["Madrid"],
+    site: "https://www.iberia.com",
+    note: "Iberia is a Spanish airline, so EU261 covers its departures from the EU and its flights into the EU from outside, and UK261 covers its departures from the UK. Long-haul Iberia trips usually connect in Madrid; a missed connection is assessed on your final arrival time.",
+  },
+  {
+    slug: "sas", name: "SAS", iata: "SK", region: "EU",
+    type: "the Scandinavian airline of Denmark, Norway and Sweden", hubs: ["Copenhagen", "Stockholm Arlanda", "Oslo"],
+    site: "https://www.flysas.com",
+    note: "SAS is a Scandinavian airline, and EU261 applies across the EU and the EEA, which includes Norway. Its departures from Scandinavia fall under EU261 and its departures from the UK under UK261.",
+  },
 ];
 
 export const SCENARIOS = ["delay", "cancellation"];
