@@ -33,6 +33,7 @@ const FOOT = [
     ["/about", "About & affiliate disclosure"],
     ["/methodology", "Methodology"],
     ["/alternatives", "Alternatives"],
+    ["/embed", "Free widgets for your site"],
     ["/changelog", "Changelog"],
     ["/privacy", "Privacy"],
     ["/terms", "Terms"],
