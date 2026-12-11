@@ -5,9 +5,9 @@ import { SITE, absoluteUrl } from "@/lib/site";
 import { breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata = {
-  title: "Free EU261 compensation calculator for your website",
+  title: "Free flight delay widgets for your website",
   description:
-    "Add a free flight delay compensation calculator to your site in one line. No signup, always up to date with EU261, and useful for your readers. Copy the embed code.",
+    "Two free widgets for your site: an EU261 flight delay compensation calculator and UK airport delay statistics from the CAA. No signup, one line of code each. Copy the embed code.",
   alternates: { canonical: "/embed/" },
 };
 
@@ -22,16 +22,23 @@ const SNIPPET_DELAYS = `<iframe src="${delaysUrl}" title="UK airport delay stati
 <script>addEventListener("message",function(e){var f=document.querySelector('iframe[src*="${SITE.url.replace(/^https?:\/\//, "")}/embed/uk-airport-delays"]');if(f&&e.source===f.contentWindow&&e.data&&e.data.amiowedWidget==="uk-airport-delays"){var h=Number(e.data.height);if(h>0)f.style.height=Math.min(1200,Math.max(300,h))+"px"}});</script>`;
 
 export default function EmbedPage() {
-  const trail = [{ name: "Home", path: "/" }, { name: "Embed the calculator", path: "/embed/" }];
-  const appJsonLd = {
-    "@context": "https://schema.org",
+  const trail = [{ name: "Home", path: "/" }, { name: "Embed our widgets", path: "/embed/" }];
+  const app = (name, id, description) => ({
     "@type": "WebApplication",
-    name: `${SITE.name} EU261 compensation calculator`,
-    url: absoluteUrl("/embed/"),
+    name: `${SITE.name} ${name}`,
+    url: absoluteUrl(`/embed/#${id}`),
     applicationCategory: "TravelApplication",
     operatingSystem: "Web",
+    isAccessibleForFree: true,
     offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
-    description: metadata.description,
+    description,
+  });
+  const appJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      app("EU261 compensation calculator", "eu261", "Calculates the EU261 flight delay compensation amount from the route and delay."),
+      app("UK airport delay statistics", "uk-airport-delays", "Average delay, cancellations and long delays for 17 UK airports, from the UK CAA 2025 punctuality data."),
+    ],
   };
 
   return (
@@ -44,14 +51,16 @@ export default function EmbedPage() {
       </nav>
 
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-        Free EU261 compensation calculator for your website
+        Free flight delay widgets for your website
       </h1>
       <p className="mt-4 text-lg text-slate-600">
-        If you write about delayed or cancelled flights, you can put this calculator on your page. Readers check what
-        EU261 owes them without leaving your site. It&rsquo;s free, there&rsquo;s no signup, and one line of code adds it.
+        If you write about delayed or cancelled flights, or about a UK airport, you can put these on your page. Readers
+        check what EU261 owes them, or how often an airport is late, without leaving your site. Both are free, there&rsquo;s
+        no signup, and one line of code adds each.
       </p>
 
-      <section className="mt-10 grid gap-8 sm:grid-cols-2">
+      <h2 id="eu261" className="mt-10 text-2xl font-semibold text-slate-900">EU261 compensation calculator</h2>
+      <section className="mt-4 grid gap-8 sm:grid-cols-2">
         <div>
           <h2 className="text-xl font-semibold text-slate-900">Live preview</h2>
           <p className="mt-1 text-sm text-slate-500">Exactly what your readers will see.</p>
@@ -84,7 +93,7 @@ export default function EmbedPage() {
 
       <section className="mt-14 grid gap-8 sm:grid-cols-2">
         <div>
-          <h2 className="text-xl font-semibold text-slate-900">UK airport delay statistics</h2>
+          <h2 id="uk-airport-delays" className="text-xl font-semibold text-slate-900">UK airport delay statistics</h2>
           <p className="mt-1 text-sm text-slate-500">
             For airport guides and travel posts: readers pick a UK airport and see its average delay, cancellations and
             long delays, from the UK CAA punctuality data.
