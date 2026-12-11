@@ -43,7 +43,7 @@ const html = `${head.replace("EU261 flight compensation calculator", "UK airport
     cta.href="https://amiowedcompensation.com/uk-airport-delays/"+r.s+"/";
     send();
   }
-  function send(){var h=document.documentElement.scrollHeight;try{window.parent.postMessage({amiowedWidget:"uk-airport-delays",height:h},"*");}catch(e){}}
+  function send(){if(window.parent===window)return;var h=document.body.scrollHeight;try{window.parent.postMessage({amiowedWidget:"uk-airport-delays",height:h},"*");}catch(e){}}
   ap.addEventListener("change",show);addEventListener("load",send);show();
 })();
 </script>
