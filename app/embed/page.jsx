@@ -16,6 +16,11 @@ const widgetUrl = absoluteUrl("/embed/eu261");
 const SNIPPET = `<iframe src="${widgetUrl}" title="EU261 compensation calculator" width="100%" height="560" style="border:2px solid #0a0d13;max-width:440px" loading="lazy"></iframe>
 <script>addEventListener("message",function(e){var f=document.querySelector('iframe[src*="${SITE.url.replace(/^https?:\/\//, "")}/embed/eu261"]');if(f&&e.source===f.contentWindow&&e.data&&e.data.amiowedWidget==="eu261"){var h=Number(e.data.height);if(h>0)f.style.height=Math.min(1200,Math.max(300,h))+"px"}});</script>`;
 
+const delaysUrl = absoluteUrl("/embed/uk-airport-delays");
+
+const SNIPPET_DELAYS = `<iframe src="${delaysUrl}" title="UK airport delay statistics" width="100%" height="420" style="border:2px solid #0a0d13;max-width:440px" loading="lazy"></iframe>
+<script>addEventListener("message",function(e){var f=document.querySelector('iframe[src*="${SITE.url.replace(/^https?:\/\//, "")}/embed/uk-airport-delays"]');if(f&&e.source===f.contentWindow&&e.data&&e.data.amiowedWidget==="uk-airport-delays"){var h=Number(e.data.height);if(h>0)f.style.height=Math.min(1200,Math.max(300,h))+"px"}});</script>`;
+
 export default function EmbedPage() {
   const trail = [{ name: "Home", path: "/" }, { name: "Embed the calculator", path: "/embed/" }];
   const appJsonLd = {
@@ -74,6 +79,33 @@ export default function EmbedPage() {
             The small script auto-resizes the frame so there is never a scrollbar. Change
             {" "}<code className="rounded bg-slate-100 px-1">max-width</code> to fit your layout.
           </p>
+        </div>
+      </section>
+
+      <section className="mt-14 grid gap-8 sm:grid-cols-2">
+        <div>
+          <h2 className="text-xl font-semibold text-slate-900">UK airport delay statistics</h2>
+          <p className="mt-1 text-sm text-slate-500">
+            For airport guides and travel posts: readers pick a UK airport and see its average delay, cancellations and
+            long delays, from the UK CAA punctuality data.
+          </p>
+          <div className="mt-4">
+            <iframe
+              src="/embed/uk-airport-delays.html"
+              title="UK airport delay statistics"
+              width="100%"
+              height="420"
+              loading="lazy"
+              style={{ border: "2px solid var(--color-ink)", maxWidth: 440 }}
+            />
+          </div>
+        </div>
+        <div>
+          <h2 className="text-xl font-semibold text-slate-900">Embed code</h2>
+          <p className="mt-1 text-sm text-slate-500">Same one-line paste. Figures are the 2025 CAA statistics.</p>
+          <div className="mt-4">
+            <CopyEmbed snippet={SNIPPET_DELAYS} />
+          </div>
         </div>
       </section>
 

@@ -18,7 +18,7 @@ const SECURITY_HEADERS = {
 
 // De calculator-widget onder /embed/eu261 is bedoeld om op andere sites te iframen:
 // daar geen X-Frame-Options (DENY blokkeerde elke embed). Rest van de site blijft DENY.
-const FRAMEABLE = /^\/embed\/eu261(\/|\.html)?$/;
+const FRAMEABLE = /^\/embed\/(eu261|uk-airport-delays)(\/|\.html)?$/;
 
 function withSecurityHeaders(res, pathname = "") {
   const headers = new Headers(res.headers);
