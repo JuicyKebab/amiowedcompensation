@@ -41,6 +41,12 @@ export default function Stats() {
           spatialCoverage: "United Kingdom",
           isBasedOn: SOURCE,
           creator: { "@type": "Organization", name: "AmIOwed" },
+          isAccessibleForFree: true,
+          keywords: ["UK airport delays", "flight delay statistics", "flight cancellation rate", "CAA punctuality data"],
+          variableMeasured: [
+            "share of scheduled arrivals delayed 3 hours or more (%)",
+            "share of scheduled arrivals cancelled (%)",
+          ],
         }}
       />
       <h1 className="text-3xl font-bold tracking-tight text-slate-900">

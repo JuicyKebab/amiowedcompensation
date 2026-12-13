@@ -2,6 +2,7 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import DelayTable from "@/components/DelayTable";
 import { breadcrumbJsonLd } from "@/lib/schema";
+import { absoluteUrl } from "@/lib/site";
 import { YEAR, allAirports } from "@/lib/airportDelays";
 
 export const metadata = {
@@ -15,6 +16,25 @@ export default function AirportDelaysHub() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "UK airport delays", path: "/uk-airport-delays/" }])} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Dataset",
+          name: `UK airport delays and cancellations by airport, ${YEAR}`,
+          description: `Share of scheduled arrivals delayed 3 hours or more, and share cancelled, at the ${airports.length} UK airports with at least 10,000 scheduled arrivals in ${YEAR}, derived from UK CAA punctuality statistics.`,
+          url: absoluteUrl("/uk-airport-delays/"),
+          temporalCoverage: `${YEAR}-01/${YEAR}-12`,
+          spatialCoverage: "United Kingdom",
+          isBasedOn: "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/flight-punctuality/uk-flight-punctuality-statistics/2025/",
+          creator: { "@type": "Organization", name: "AmIOwed" },
+          isAccessibleForFree: true,
+          keywords: ["UK airport delays", "flight delay statistics", "flight cancellation rate", "CAA punctuality data"],
+          variableMeasured: [
+            "share of scheduled arrivals delayed 3 hours or more (%)",
+            "share of scheduled arrivals cancelled (%)",
+          ],
+        }}
+      />
       <h1 className="text-3xl font-bold tracking-tight text-slate-900">UK airport delays in {YEAR}</h1>
       <p className="mt-4 text-lg text-slate-700">
         Every UK airport with at least 10,000 scheduled arrivals in {YEAR}, ranked by the share of flights that landed
