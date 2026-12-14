@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Faq from "@/components/Faq";
 import Byline from "@/components/Byline";
+import AgencyCard from "@/components/AgencyCard";
 import JsonLd from "@/components/JsonLd";
 import { AIRLINES } from "@/data/airlines";
 import { getAirlineAdr, SCHEMES } from "@/lib/adr";
@@ -187,6 +188,8 @@ export default function RejectedPage() {
           </p>
         </li>
       </ol>
+
+      <AgencyCard />
 
       {/* EU NOTE */}
       <section className="mt-8 rounded-xl border border-amber-200 bg-amber-50 p-5">

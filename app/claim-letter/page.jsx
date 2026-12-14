@@ -2,6 +2,7 @@ import Link from "next/link";
 import PrintButton from "@/components/PrintButton";
 import ClaimLetterTemplate from "@/components/ClaimLetterTemplate";
 import { SITE } from "@/lib/site";
+import AgencyCard from "@/components/AgencyCard";
 
 export const metadata = {
   title: "Free flight compensation claim letter template (UK261 / EU261)",
@@ -45,6 +46,8 @@ export default function ClaimLetter() {
           <Link href="/flight-delay-compensation" className="text-sky-700 hover:underline">flight delay compensation pages by airline</Link>.
         </p>
       </div>
+
+      <AgencyCard className="mt-6" />
 
       <p className="mt-6 text-xs text-slate-600">
         {SITE.name} provides general information on air passenger rights, not legal advice. Compensation is never
