@@ -1,6 +1,7 @@
 import { AFFILIATE } from "@/lib/site";
 import { VERIFIED } from "@/lib/rules";
 import KeepWidget from "@/components/KeepWidget";
+import AgencyButtons from "@/components/AgencyButtons";
 
 // Build a /claim-letter link pre-filled from the real computed verdict + the route
 // context the calculator collected. Static-export-safe: just URL query params that the
@@ -111,18 +112,7 @@ function Routes({ claimHref = "/claim-letter/" }) {
       <div className="rounded-lg border border-slate-200 bg-white p-4">
         <p className="font-semibold text-slate-900">Let an agency handle it</p>
         <p className="mt-1 text-sm text-slate-600">{AFFILIATE.feeNote}</p>
-        <div className="mt-2 flex flex-wrap gap-2">
-          {[
-            ["AirHelp", AFFILIATE.airhelp],
-            ["Compensair", AFFILIATE.compensair],
-          ].map(([name, href]) =>
-            href ? (
-              <a key={name} href={href} rel="sponsored nofollow" target="_blank" className="inline-flex min-h-11 items-center rounded-md border border-slate-300 bg-white px-3 text-sm font-medium text-slate-700 hover:border-sky-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">
-                Start a claim with {name}
-              </a>
-            ) : null
-          )}
-        </div>
+        <AgencyButtons />
       </div>
       <p className="sm:col-span-2 text-sm text-slate-600">{AFFILIATE.disclosure}</p>
     </div>
