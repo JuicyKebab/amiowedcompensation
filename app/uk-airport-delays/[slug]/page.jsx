@@ -7,6 +7,7 @@ import { RULES } from "@/lib/rules";
 import { absoluteUrl } from "@/lib/site";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
 import { YEAR, allAirports, findAirport, combined, oneIn, monthName, airlineDelayPath } from "@/lib/airportDelays";
+import { routeRentalLink, airportRentalLink } from "@/lib/sisterSites";
 
 export const dynamicParams = false;
 
@@ -74,6 +75,11 @@ export default async function AirportDelayPage({ params }) {
   const worstAirline = [...a.airlines].sort((x, y) => combined(y) - combined(x))[0];
   const faqs = buildFaqs(a, worstMonth, worstAirline);
   const others = allAirports().filter((o) => o.slug !== slug);
+  const routeCell = (r) => {
+    const href = routeRentalLink(r.name, a.slug);
+    return href ? <a href={href} className="text-sky-700 underline">{r.name}</a> : r.name;
+  };
+  const hasRentalLinks = [...a.worstRoutes, ...a.busiestRoutes].some((r) => routeRentalLink(r.name, a.slug));
   const trail = [
     { name: "Home", path: "/" },
     { name: "UK airport delays", path: "/uk-airport-delays/" },
@@ -124,6 +130,12 @@ export default async function AirportDelayPage({ params }) {
           These are last year&rsquo;s figures. For a flight today, <Link href="/flight-status/" className="text-sky-700 underline">look it up on our live flight status page</Link>,
           then <Link href="/#check" className="text-sky-700 underline">check what you are owed</Link> once it lands.
         </p>
+        {airportRentalLink(a.slug) && (
+          <p className="mt-2">
+            Picking up a rental car at {a.display}? Our sister site lists{" "}
+            <a href={airportRentalLink(a.slug)} className="text-sky-700 underline">what the rental desks at {a.display} charge on top of the rate</a>.
+          </p>
+        )}
       </div>
 
       <h2 className="mt-10 text-xl font-semibold text-slate-900">Key figures</h2>
@@ -171,10 +183,13 @@ export default async function AirportDelayPage({ params }) {
       <p className="mt-2 text-slate-700">
         Flights into {a.display} from routes with at least 300 arrivals in {YEAR} ({a.routeCount} routes), worst first.
       </p>
-      <DelayTable caption={`${a.display}: routes with the highest delay and cancellation rate, ${YEAR}`} rows={a.worstRoutes} first="Flying in from" />
+      <DelayTable caption={`${a.display}: routes with the highest delay and cancellation rate, ${YEAR}`} rows={a.worstRoutes} first="Flying in from" cell={routeCell} />
 
       <h2 className="mt-10 text-xl font-semibold text-slate-900">Busiest routes</h2>
-      <DelayTable caption={`${a.display}: busiest routes, ${YEAR}`} rows={a.busiestRoutes} first="Flying in from" sort="none" />
+      <DelayTable caption={`${a.display}: busiest routes, ${YEAR}`} rows={a.busiestRoutes} first="Flying in from" sort="none" cell={routeCell} />
+      {hasRentalLinks && (
+        <p className="mt-2 text-sm text-slate-600">Linked airports go to car rental fees there, on our sister site CarPriceRadar.</p>
+      )}
 
       <h2 className="mt-10 text-xl font-semibold text-slate-900">Questions</h2>
       <Faq faqs={faqs} />
