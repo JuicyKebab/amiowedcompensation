@@ -8,6 +8,8 @@ import delayStats from "@/data/delay-stats-2025.json";
 import { allAirlinePages, findAirlinePage, siblingAirlines, pageSlug } from "@/data/airlines";
 import { getAirlineAdr } from "@/lib/adr";
 import { buildAirlinePage } from "@/lib/content";
+import { airportsForAirline, YEAR as AIRPORT_YEAR } from "@/lib/airportDelays";
+import { HOLIDAY_BRANDS, HOLIDAY_PAGES } from "@/lib/holiday";
 import { RULES, VERIFIED } from "@/lib/rules";
 import { SITE, absoluteUrl } from "@/lib/site";
 import { articleJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
@@ -106,6 +108,43 @@ export default async function AirlinePage({ params }) {
           </p>
         );
       })()}
+
+      {(() => {
+        const ports = airportsForAirline(airline).slice(0, 6);
+        return (
+          <>
+            <h2 className="mt-10 text-2xl font-semibold text-slate-900">{airline.name} delays at UK airports</h2>
+            {ports.length > 0 ? (
+              <>
+                <p className="mt-3 text-slate-700">
+                  Scheduled {airline.name} arrivals in {AIRPORT_YEAR} at the UK airports where it is one of the larger carriers, from UK CAA data.
+                </p>
+                <ul className="mt-3 space-y-1.5 text-slate-700">
+                  {ports.map(({ airport, row }) => (
+                    <li key={airport.slug}>
+                      <Link href={`/uk-airport-delays/${airport.slug}/`} className="font-medium text-sky-700 underline">{airport.display} Airport delays</Link>
+                      : {row.flights.toLocaleString("en-GB")} arrivals, {row.pctLate3h.toFixed(2)}% landed 3+ hours late, {row.pctCancelled.toFixed(2)}% cancelled.
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <p className="mt-3 text-slate-700">
+                {airline.name} is not among the larger carriers at any single UK airport in the {AIRPORT_YEAR} CAA data.
+              </p>
+            )}
+            <p className="mt-3 text-slate-700">
+              See <Link href="/uk-airport-delays/" className="text-sky-700 underline">delays at every major UK airport</Link>.
+            </p>
+          </>
+        );
+      })()}
+      {HOLIDAY_PAGES[airline.slug] && (
+        <p className="mt-4 rounded-lg border border-slate-200 bg-white p-4 text-slate-700">
+          Was this flight part of a package holiday? Then the hotel and transfers are covered too:{" "}
+          <Link href={`/${HOLIDAY_PAGES[airline.slug]}/`} className="font-medium text-sky-700 underline">{HOLIDAY_BRANDS[airline.slug].brand} holiday compensation</Link>.
+        </p>
+      )}
 
       <h2 className="mt-10 text-2xl font-semibold text-slate-900">Common questions about {airline.name} compensation</h2>
       <Faq faqs={c.faqs} />

@@ -16,8 +16,8 @@ const chivo = Chivo_Mono({ subsets: ["latin"], weight: ["400", "500", "800"], di
 const NAV = [
   ["/#check", "Check"],
   ["/flight-delay-compensation", "By airline"],
+  ["/uk-airport-delays", "Airport delays"],
   ["/uk261", "UK261"],
-  ["/eu261", "EU261"],
   ["/flight-status", "Flight status"],
 ];
 
@@ -28,6 +28,10 @@ const FOOT = [
     ["/claim-letter", "Free claim letter"],
     ["/flight-compensation-airline-rejected", "Airline said no?"],
     ["/uk-flight-delay-statistics-2025", "Delay statistics 2025"],
+    ["/uk-airport-delays", "UK airport delays"],
+    ["/tui-holiday-compensation", "TUI holiday claims"],
+    ["/jet2-holiday-compensation", "Jet2 holiday claims"],
+    ["/eu261", "EU261"],
   ]],
   ["About", [
     ["/about", "About & affiliate disclosure"],
