@@ -42,8 +42,26 @@ const REDIRECTS = {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // One canonical origin: https + apex. GSC showed http:// served as a separate
+    // 200 page, and www did not resolve at all.
+    if (url.protocol === "http:" || url.hostname === "www.amiowedcompensation.com") {
+      url.protocol = "https:";
+      url.hostname = "amiowedcompensation.com";
+      return Response.redirect(url.toString(), 301);
+    }
     const target = REDIRECTS[url.pathname];
     if (target) return Response.redirect(new URL(target, url).toString(), 301);
+    // trailingSlash export: the assets layer answers /page with a temporary 307,
+    // so GSC kept /claim-letter and /claim-letter/ apart. Make it permanent.
+    // Skip files (last segment has a dot), the dynamic endpoints and /embed/*:
+    // the widgets are flat public/embed/*.html files whose live iframe snippets
+    // use the slashless URL, so a slash there could loop with the assets layer.
+    const last = url.pathname.split("/").pop();
+    const skip = url.pathname === "/mcp" || /^\/(api|embed)\//.test(url.pathname);
+    if (last && !last.includes(".") && !skip) {
+      url.pathname += "/";
+      return Response.redirect(url.toString(), 301);
+    }
     // MCP-server (JSON-RPC over POST). Dynamisch -> kan niet in de statische Next-export, dus hier.
     if (url.pathname === "/mcp" || url.pathname === "/mcp/") {
       return withSecurityHeaders(await handleMcpRequest(request, url.origin));
