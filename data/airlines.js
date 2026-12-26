@@ -143,7 +143,9 @@ export function pageSlug(airline, scenario) {
 
 export function allAirlinePages() {
   const out = [];
-  for (const a of AIRLINES) for (const s of SCENARIOS) out.push({ slug: pageSlug(a, s), airline: a, scenario: s });
+  // One page per airline (delay slug) that covers delays AND cancellations. The cancellation
+  // variants were ~95% identical and split GSC impressions (26 dec 2026); worker.js 301s them.
+  for (const a of AIRLINES) out.push({ slug: pageSlug(a, "delay"), airline: a, scenario: "delay" });
   return out;
 }
 
