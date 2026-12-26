@@ -61,7 +61,7 @@ export default function MarketPage({ m, kind }) {
       {p.sections.map((s) => (
         <section key={s.id}>
           <h2 id={s.id} className="mt-10 scroll-mt-20 text-2xl font-semibold text-slate-900">{s.h2}</h2>
-          {s.paras.map((t, i) => <p key={i} className="mt-3 text-pretty text-slate-700">{t}</p>)}
+          {(s.paras || []).map((t, i) => <p key={i} className="mt-3 text-pretty text-slate-700">{t}</p>)}
           {s.list && <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-700">{s.list.map((t, i) => <li key={i}>{t}</li>)}</ul>}
           {s.table && <Table t={s.table} label={s.h2} />}
         </section>
