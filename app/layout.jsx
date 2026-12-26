@@ -38,6 +38,7 @@ const FOOT = [
     ["/methodology", "Methodology"],
     ["/alternatives", "Alternatives"],
     ["/embed", "Free widgets for your site"],
+    ["/news", "News"],
     ["/changelog", "Changelog"],
     ["/privacy", "Privacy"],
     ["/terms", "Terms"],
