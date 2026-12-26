@@ -1,7 +1,7 @@
-// Genereert public/embed/uk-airport-delays.html uit data/airport-delays-2025.json.
+// Genereert public/embed/uk-airport-delays.html uit data/airport-delays-2026.json.
 // Gebruik: node scripts/build-embed-airport-delays.mjs
 import fs from "node:fs";
-const d = JSON.parse(fs.readFileSync("data/airport-delays-2025.json", "utf8"));
+const d = JSON.parse(fs.readFileSync("data/airport-delays-2026.json", "utf8"));
 const base = fs.readFileSync("public/embed/eu261.html", "utf8").replace(/\r\n/g, "\n");
 const head = base.slice(0, base.indexOf("</style>") + 8);
 const rows = d.airports.map((a) => {
@@ -20,12 +20,12 @@ const html = `${head.replace("EU261 flight compensation calculator", "UK airport
 <body>
 <main class="card">
   <h1>How often is your UK airport late?</h1>
-  <p class="sub">${d.year} figures from the UK Civil Aviation Authority punctuality data. Arrivals and departures combined.</p>
+  <p class="sub">${d.period ?? d.year} figures from the UK Civil Aviation Authority punctuality data. Arrivals and departures combined.</p>
   <label for="ap">Airport</label>
   <select id="ap"></select>
   <div class="result" id="out" aria-live="polite"></div>
   <a class="cta" id="cta" href="https://amiowedcompensation.com/uk-airport-delays/" target="_blank" rel="noopener">See the full airport page</a>
-  <p class="hint" style="margin-top:12px">Source: UK CAA punctuality statistics ${d.year}. Averages weighted by flights. Statistics, not legal advice.</p>
+  <p class="hint" style="margin-top:12px">Source: UK CAA punctuality statistics, ${d.period ?? d.year}. Averages weighted by flights. Statistics, not legal advice.</p>
   <p class="hint">Powered by <a href="https://amiowedcompensation.com" target="_blank" rel="noopener">AmIOwed</a></p>
 </main>
 <script>
@@ -39,7 +39,7 @@ const html = `${head.replace("EU261 flight compensation calculator", "UK airport
     out.className="result good";
     out.innerHTML='<p class="amount good">'+r.avg+' min</p><p class="verdict">average delay at '+r.n+'</p>'+
       '<p>'+r.c+'% of flights cancelled, '+r.l+'% more than 3 hours late. Roughly 1 flight in '+one+' is cancelled or over 3 hours late.</p>'+
-      '<p class="caveat">Based on '+n(r.f)+' flights in ${d.year}.</p>';
+      '<p class="caveat">Based on '+n(r.f)+' flights, ${d.period ?? d.year}.</p>';
     cta.href="https://amiowedcompensation.com/uk-airport-delays/"+r.s+"/";
     send();
   }
