@@ -1,4 +1,6 @@
-import { SITE, AFFILIATE } from "@/lib/site";
+import Link from "next/link";
+import { SITE, AFFILIATE, AUTHOR, CONTACT_EMAIL } from "@/lib/site";
+import { VERIFIED } from "@/lib/rules";
 
 export const metadata = {
   title: "About & affiliate disclosure",
@@ -22,6 +24,24 @@ export default function About() {
         <li>It puts the free claim route ahead of any paid agency.</li>
         <li>Every figure carries its source and the date it was last verified, listed on the methodology page.</li>
       </ul>
+      <h2 id="author" className="mt-8 scroll-mt-20 text-xl font-semibold text-slate-900">Who writes this</h2>
+      <p className="mt-2 text-slate-700">
+        {SITE.name} is written and maintained by {AUTHOR.name}, an independent developer. I&rsquo;m not a lawyer, and
+        I don&rsquo;t work for any airline or claim agency. I built this because the free way to claim is simple, but
+        most search results push you towards an agency that keeps up to a third of your money.
+      </p>
+      <p className="mt-2 text-slate-700">
+        Every rule on the site comes from Regulation (EC) 261/2004, its retained UK version, and published judgments of
+        the European Court of Justice, each cited on the page where it&rsquo;s used. Delay figures come from the UK Civil
+        Aviation Authority&rsquo;s punctuality data. Compensation amounts were last checked on {VERIFIED}, and every
+        change is logged in the <Link href="/changelog/" className="underline">changelog</Link>. The full method is on the{" "}
+        <Link href="/methodology/" className="underline">methodology page</Link>.
+      </p>
+      {CONTACT_EMAIL && (
+        <p className="mt-2 text-slate-700">
+          Spotted a mistake or a rule that changed? Email <a href={`mailto:${CONTACT_EMAIL}`} className="underline">{CONTACT_EMAIL}</a> and I&rsquo;ll fix it.
+        </p>
+      )}
       <h2 className="mt-8 text-xl font-semibold text-slate-900">How we make money</h2>
       <p className="mt-2 text-slate-700">{AFFILIATE.disclosure} {AFFILIATE.feeNote}</p>
       <p className="mt-2 text-slate-700">
