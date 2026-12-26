@@ -1,8 +1,8 @@
 // "What you keep" comparison. Pure arithmetic on the REAL entitlement the engine
 // produced, against the TYPICAL agency success-fee range from AFFILIATE.feeNote
-// in lib/site.js (15–35%). Neutral toward agencies: the fee is the price of them doing the work and
+// in lib/site.js (25–35% incl. VAT, up to 50% in court). Neutral toward agencies: the fee is the price of them doing the work and
 // carrying hard cases — this just makes the trade-off explicit. No specific agency named.
-const FEE_LOW = 0.15;
+const FEE_LOW = 0.25;
 const FEE_HIGH = 0.35;
 
 export default function KeepWidget({ symbol, amount, label }) {
