@@ -41,11 +41,6 @@ export default async function AirlinePage({ params }) {
     { name: "Flight delay compensation", path: "/flight-delay-compensation/" },
     { name: c.h1, path: `/${slug}/` },
   ];
-  const counterpart = scenario === "delay" ? "cancellation" : "delay";
-  const counterpartSlug = pageSlug(airline, counterpart);
-  // jet2-flight-cancellation-compensation redirect (worker.js, GSC-cannibalisatie
-  // 27 okt) -- de "Also see counterpart" link zou anders naar zichzelf terugwijzen.
-  const counterpartRetired = counterpartSlug === "jet2-flight-cancellation-compensation";
   const siblings = siblingAirlines(airline.slug, 5);
   const adr = getAirlineAdr(airline.slug);
   // Worked keep-100% example on the highest (long-haul) band of the regime that
@@ -191,16 +186,7 @@ export default async function AirlinePage({ params }) {
       <section className="mt-12 border-t border-slate-200 pt-8">
         <h2 className="text-xl font-semibold text-slate-900">Related</h2>
         <p className="mt-3 text-slate-700">
-          {!counterpartRetired && (
-            <>
-              Also see{" "}
-              <Link href={`/${counterpartSlug}/`} className="font-medium text-sky-700 underline">
-                {airline.name} flight {counterpart} compensation
-              </Link>
-              , or the rules:{" "}
-            </>
-          )}
-          {counterpartRetired && "See the rules: "}
+          See the rules:{" "}
           <Link href="/uk261" className="text-sky-700 underline">UK261</Link>,{" "}
           <Link href="/eu261" className="text-sky-700 underline">EU261</Link> and{" "}
           <Link href="/uk261-vs-eu261" className="text-sky-700 underline">UK261 vs EU261</Link>.
@@ -216,15 +202,8 @@ export default async function AirlinePage({ params }) {
           {siblings.map((s) => (
             <li key={s.slug} className="flex gap-2">
               <Link href={`/${pageSlug(s, "delay")}/`} className="inline-block rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm hover:border-sky-600">
-                {s.name} delay compensation
+                {s.name} delay and cancellation compensation
               </Link>
-              {/* jet2-flight-cancellation-compensation redirect naar de delay-variant
-                  (worker.js, GSC-cannibalisatie 27 okt) -- geen eigen link meer. */}
-              {s.slug !== "jet2" && (
-                <Link href={`/${pageSlug(s, "cancellation")}/`} className="inline-block rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm hover:border-sky-600">
-                  {s.name} cancellation compensation
-                </Link>
-              )}
             </li>
           ))}
         </ul>

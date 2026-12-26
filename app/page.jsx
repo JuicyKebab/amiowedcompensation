@@ -90,12 +90,7 @@ export default function Home() {
                     <span className="wf-row-none">not in the CAA 2025 table</span>
                   )}
                   <span className="wf-row-links">
-                    <Link href={`/${pageSlug(a, "delay")}/`}><span className="visually-hidden">{a.name} </span>delay compensation</Link>
-                    {/* jet2-flight-cancellation-compensation redirect naar de delay-variant
-                        (worker.js, GSC-cannibalisatie 27 okt) -- geen eigen link meer. */}
-                    {a.slug !== "jet2" && (
-                      <Link href={`/${pageSlug(a, "cancellation")}/`}><span className="visually-hidden">{a.name} </span>cancellation compensation</Link>
-                    )}
+                    <Link href={`/${pageSlug(a, "delay")}/`}><span className="visually-hidden">{a.name} </span>delay and cancellation compensation</Link>
                   </span>
                 </li>
               );

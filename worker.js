@@ -49,6 +49,8 @@ export default {
       url.hostname = "amiowedcompensation.com";
       return Response.redirect(url.toString(), 301);
     }
+    const cancel = url.pathname.match(/^\/([a-z0-9-]+)-flight-cancellation-compensation\/?$/);
+    if (cancel) return Response.redirect(new URL(`/${cancel[1]}-flight-delay-compensation/`, url).toString(), 301);
     const target = REDIRECTS[url.pathname];
     if (target) return Response.redirect(new URL(target, url).toString(), 301);
     // trailingSlash export: the assets layer answers /page with a temporary 307,

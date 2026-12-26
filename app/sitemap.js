@@ -11,10 +11,7 @@ export default function sitemap() {
   const statics = ["/", "/flight-delay-compensation/", "/flight-compensation-airline-rejected/", "/flight-status/", "/embed/", "/claim-letter/", "/uk261/", "/eu261/", "/uk261-vs-eu261/", "/changelog/", "/about/", "/methodology/", "/uk-flight-delay-statistics-2025/", "/uk-airport-delays/", "/tui-holiday-compensation/", "/jet2-holiday-compensation/", "/privacy/", "/terms/", "/alternatives/"];
   return [
     ...statics.map((p) => ({ url: absoluteUrl(p), lastModified, changeFrequency: "monthly", priority: p === "/" ? 1 : 0.5 })),
-    // jet2-flight-cancellation-compensation redirect naar de delay-variant
-    // (worker.js, GSC-cannibalisatie 27 okt) -- niet in de sitemap als redirect-URL.
     ...allAirlinePages()
-      .filter((p) => p.slug !== "jet2-flight-cancellation-compensation")
       .map((p) => ({ url: absoluteUrl(`/${p.slug}/`), lastModified, changeFrequency: "monthly", priority: 0.8 })),
     // Per-airport delay pages (UK CAA data).
     ...allAirports().map((a) => ({ url: absoluteUrl(`/uk-airport-delays/${a.slug}/`), lastModified, changeFrequency: "yearly", priority: 0.7 })),
