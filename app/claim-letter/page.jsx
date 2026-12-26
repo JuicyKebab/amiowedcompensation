@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { hreflang } from "@/lib/i18n";
 import PrintButton from "@/components/PrintButton";
 import ClaimLetterTemplate from "@/components/ClaimLetterTemplate";
 import { SITE } from "@/lib/site";
@@ -8,7 +9,7 @@ export const metadata = {
   title: "Free flight compensation claim letter template (UK261 / EU261)",
   description:
     "A free, ready-to-use claim letter for a delayed or cancelled flight under UK261 or EU261. Fill in the blanks, print or save as PDF, and send it to the airline yourself: keep 100% of the payout.",
-  alternates: { canonical: "/claim-letter/" },
+  alternates: { canonical: "/claim-letter/", languages: hreflang("letter") },
 };
 
 export default function ClaimLetter() {

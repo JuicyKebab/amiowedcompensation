@@ -3,6 +3,7 @@ import { allAirlinePages } from "@/data/airlines";
 import { allReasonSlugs } from "@/lib/reasons";
 import { VERIFIED } from "@/lib/rules";
 import { allAirports } from "@/lib/airportDelays";
+import { MARKETS, pathFor } from "@/lib/i18n";
 
 export const dynamic = "force-static";
 
@@ -15,6 +16,8 @@ export default function sitemap() {
       .map((p) => ({ url: absoluteUrl(`/${p.slug}/`), lastModified, changeFrequency: "monthly", priority: 0.8 })),
     // Per-airport delay pages (UK CAA data).
     ...allAirports().map((a) => ({ url: absoluteUrl(`/uk-airport-delays/${a.slug}/`), lastModified, changeFrequency: "yearly", priority: 0.7 })),
+    // EU markets in their own language (pillar, extraordinary circumstances, claim letter).
+    ...MARKETS.flatMap((m) => ["pillar", "extraordinary", "letter"].map((k) => ({ url: absoluteUrl(pathFor(m, k)), lastModified, changeFrequency: "monthly", priority: 0.7 }))),
     // Per-cause ("extraordinary circumstances") pages under the hub.
     ...allReasonSlugs().map((slug) => ({ url: absoluteUrl(`/flight-delay-compensation/${slug}/`), lastModified, changeFrequency: "monthly", priority: 0.7 })),
   ];

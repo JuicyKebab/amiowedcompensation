@@ -5,13 +5,14 @@ import Byline from "@/components/Byline";
 import JsonLd from "@/components/JsonLd";
 import { RULES, VERIFIED } from "@/lib/rules";
 import { absoluteUrl } from "@/lib/site";
+import { hreflang } from "@/lib/i18n";
 import { articleJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
 
 const r = RULES.EU261;
 export const metadata = {
   title: `EU261 compensation: amounts, rules and how to claim`,
   description: `EU261 gives ${r.symbol}${r.bands.short}–${r.symbol}${r.bands.long} for delayed or cancelled flights from the EU. Who qualifies, how much, and how to claim for free.`,
-  alternates: { canonical: "/eu261/" },
+  alternates: { canonical: "/eu261/", languages: hreflang("pillar") },
 };
 
 const faqs = [
