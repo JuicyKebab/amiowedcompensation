@@ -5,6 +5,7 @@ import Byline from "@/components/Byline";
 import KeepWidget from "@/components/KeepWidget";
 import JsonLd from "@/components/JsonLd";
 import { REASONS, findReason, allReasonSlugs } from "@/lib/reasons";
+import { hreflang } from "@/lib/i18n";
 import { RULES, VERIFIED } from "@/lib/rules";
 import { SITE, absoluteUrl } from "@/lib/site";
 import { articleJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }) {
   return {
     title: r.title,
     description: r.metaDescription,
-    alternates: { canonical: `/flight-delay-compensation/${reason}/` },
+    alternates: { canonical: `/flight-delay-compensation/${reason}/`, ...(reason === "extraordinary-circumstances" ? { languages: hreflang("extraordinary") } : {}) },
   };
 }
 
