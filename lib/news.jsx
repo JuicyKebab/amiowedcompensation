@@ -8,6 +8,58 @@ const H = ({ children }) => <h2 className="mt-8 text-2xl font-semibold text-slat
 
 export const POSTS = [
   {
+    slug: "easyjet-portugal-cabin-crew-strike-new-year",
+    date: "2026-12-26",
+    title: "easyJet cabin crew in Portugal plan a five-day New Year strike",
+    description:
+      "Cabin crew at easyJet's Lisbon, Porto and Faro bases plan to strike from 30 December to 3 January. What it could mean for compensation.",
+    Body: () => (
+      <>
+        <P>
+          Cabin crew at easyJet&rsquo;s Portuguese bases plan to stop work for five days, from 30 December 2026 to 3
+          January 2027, according to the crew union SNPVAC. The action covers the Lisbon, Porto and Faro bases, so
+          flights to and from the UK and other European cities could be cancelled over the New Year weekend.
+        </P>
+        <P>
+          Reports say the union called the strike after members rejected easyJet&rsquo;s latest offer in a dispute over
+          pay and rosters. An earlier strike planned for 19 to 23 December was called off. Portuguese authorities are
+          reported to have set minimum flight services for the strike days, so some flights should still operate. Neither
+          side had announced a deal when we checked, and a last-minute agreement could still lift the strike.
+        </P>
+        <P>
+          Strikes at easyJet&rsquo;s Portuguese bases earlier this year led to hundreds of cancellations, according to
+          the union. Expect the airline to cancel many flights in advance rather than at the airport.
+        </P>
+        <H>Are you owed compensation?</H>
+        <P>
+          Possibly. This is a strike by the airline&rsquo;s own staff. Courts have held that strikes by an
+          airline&rsquo;s own employees are usually not{" "}
+          <A href="/flight-delay-compensation/extraordinary-circumstances/">extraordinary circumstances</A> (CJEU
+          C-195/17 Krusemann and C-28/20 SAS). If your flight is cancelled with less than 14 days&rsquo; notice, or you
+          arrive 3 hours or more late, you may be owed £220, £350 or £520 under <A href="/uk261/">UK261</A>, or
+          &euro;250, &euro;400 or &euro;600 under <A href="/eu261/">EU261</A>, depending on distance.
+        </P>
+        <P>
+          Two caveats. Airlines sometimes argue that flights cancelled to meet a legal minimum service are outside their
+          control, and passengers rebooked early may not qualify. Whatever the cause, easyJet must offer a refund or
+          re-routing, plus meals and a hotel if you are stranded.
+        </P>
+        <H>What to do now</H>
+        <P>
+          Keep your booking confirmation, boarding passes and every receipt. Check your flight status and your email
+          before you leave for the airport. If your flight is cancelled, choose between a refund and re-routing, then
+          claim compensation from easyJet first, which is free. The{" "}
+          <A href="/#calculator">calculator</A> shows what a flight may be worth, and our{" "}
+          <A href="/claim-letter/">claim letter</A> page has a template.
+        </P>
+        <P>
+          Claim agencies will take a success fee, usually 25% to 35% including VAT. You can claim directly from the
+          airline without paying one.
+        </P>
+      </>
+    ),
+  },
+  {
     slug: "most-delayed-routes-into-the-uk-2026",
     date: "2026-12-26",
     title: "Tiree, Barra and Bahrain: the most disrupted routes into the UK in 2026",
