@@ -35,7 +35,7 @@ const SCOPE = {
       ["Flight arrives in the UK from outside the UK", "Non-UK, non-EU airline", "Not covered by UK261"],
       ["Flight departs from the EU to the UK", "Any airline", "Covered by EU261 instead"],
     ],
-    note: "Some flights fall under both schemes, for example a British Airways flight from Madrid to London. You can only be paid once for the same disruption.",
+    note: "Some flights are covered by both, such as a British Airways flight from Madrid to London. You'll only be paid once for the same disruption, though.",
   },
   EU261: {
     rows: [
@@ -44,27 +44,27 @@ const SCOPE = {
       ["Flight arrives in the EU from outside the EU", "Non-EU airline (including UK airlines)", "Not covered by EU261"],
       ["Flight departs from the UK", "Any airline", "Covered by UK261 instead"],
     ],
-    note: "Since Brexit, UK airlines count as non-EU airlines for EU261. A flight from New York to Paris on British Airways isn't covered by either scheme, but the same route on Air France is covered by EU261.",
+    note: "Since Brexit, UK airlines count as non-EU airlines for EU261. So a British Airways flight from New York to Paris isn't covered by either scheme, while the same route on Air France falls under EU261.",
   },
 };
 
 const ESCALATE = {
   UK261: [
     ["1. The airline", "Write to the airline, quote UK261 and give the flight number, date and how late you arrived. Most airlines have an online claim form. Give them up to 8 weeks."],
-    ["2. ADR scheme", "If the airline refuses or doesn't answer, go to its alternative dispute resolution (ADR) scheme. Most UK airlines belong to AviationADR. It's free for passengers and the decision binds the airline."],
-    ["3. CAA", "If the airline isn't in an ADR scheme, the CAA's Passenger Advice and Complaints Team (PACT) can review your complaint. It can't force the airline to pay."],
+    ["2. ADR scheme", "If the airline refuses or doesn't answer, go to its alternative dispute resolution (ADR) scheme. Most UK airlines belong to AviationADR. It costs passengers nothing, and the airline has to accept the decision."],
+    ["3. CAA", "If the airline isn't in an ADR scheme, the CAA's Passenger Advice and Complaints Team (PACT) can look at your complaint, although it can't make the airline pay."],
     ["4. Small claims court", "Money Claim Online in England and Wales, Simple Procedure in Scotland, or the Small Claims Court in Northern Ireland. There's a court fee, which you can add to your claim."],
   ],
   EU261: [
     ["1. The airline", "Write to the airline, quote Regulation (EC) 261/2004 and give the flight number, date and how late you arrived. Most airlines have an online claim form."],
     ["2. National enforcement body", "If the airline refuses, complain to the national enforcement body in the country where the problem happened (usually the departure airport). Some countries also have a dispute body for passengers, such as the söp in Germany."],
-    ["3. European Small Claims Procedure", "For claims up to €5,000 you can use the European Small Claims Procedure, a written process, so you don't have to travel to court. You can bring it in the country of departure or the country of arrival."],
+    ["3. European Small Claims Procedure", "Claims up to €5,000 can go through the European Small Claims Procedure. It's handled in writing, so there's no need to travel to a court. You can bring it in the country of departure or the country of arrival."],
   ],
 };
 
 const LIMITS = {
   UK261: "6 years in England, Wales and Northern Ireland, 5 years in Scotland. The Court of Appeal confirmed the 6-year limit in Dawson v Thomson Airways (2014).",
-  EU261: "Set by the national law of the country where you bring the claim, so it varies: for example 3 years in Germany and 5 years in France. A reform agreed in 2026 would bring in a 9-month limit, but it isn't in force yet.",
+  EU261: "This comes from the national law of the country where you bring the claim, so it varies: 3 years in Germany, for example, and 5 years in France. A reform agreed in 2026 would bring in a 9-month limit, but it isn't in force yet.",
 };
 
 export default function RegimeGuide({ regime }) {
@@ -86,12 +86,12 @@ export default function RegimeGuide({ regime }) {
       </nav>
 
       <H2 id="covered">Which flights does {regime} cover?</H2>
-      <P>What matters is where the flight left from and which airline operated it, not where you live or what passport you hold.</P>
+      <P>It comes down to where the flight left from and which airline operated it. Your nationality and where you live don't come into it.</P>
       <Table label={`Flights covered by ${regime}`} head={["Route", "Airline", regime]} rows={sc.rows} />
       <P>{sc.note}</P>
 
       <H2 id="amounts">How much {regime} compensation can you get?</H2>
-      <P>The amount is fixed by the flight distance, not by what you paid for the ticket. Distance is measured as a straight line between the departure airport and your final destination.</P>
+      <P>The amount is set by how far you flew. What you paid for the ticket makes no difference. Distance is measured in a straight line from the departure airport to your final destination.</P>
       <Table
         label={`${regime} compensation amounts`}
         head={["Flight distance", "Compensation", "Halved if..."]}
@@ -101,18 +101,18 @@ export default function RegimeGuide({ regime }) {
           ["Over 3,500 km", `${s}${b.long}`, `${s}${half} if you were re-routed and arrived less than 4 hours late, or your flight was 3 to 4 hours late`],
         ]}
       />
-      <P>Typical examples: London to Paris or Dublin is in the first band, London to Tenerife or Athens in the second, London to New York or Dubai in the third. On the longest band, a delay of 3 to 4 hours pays half ({s}{half}). The amount is per passenger, children included. Passengers who travelled free aren't covered.</P>
+      <P>To give you an idea, London to Paris or Dublin sits in the first band, London to Tenerife or Athens in the second and London to New York or Dubai in the third. On the longest band, a delay of 3 to 4 hours pays half ({s}{half}). It's paid per passenger, children included, but anyone who travelled free isn't covered.</P>
 
       <H2 id="delays">When does a delay count?</H2>
-      <P>You're owed compensation if you reached your final destination 3 hours or more late. The European Court set this rule in Sturgeon (C-402/07 and C-432/07), treating long delays like cancellations. Three things decide it:</P>
+      <P>You're owed compensation if you reached your final destination 3 hours or more late. The European Court set this rule in Sturgeon (C-402/07 and C-432/07), which said long delays should be treated like cancellations. How the delay is measured matters:</P>
       <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-700">
-        <li><strong>Arrival, not departure.</strong> A flight that leaves 3 hours late but makes up time in the air doesn't qualify.</li>
-        <li><strong>Doors open.</strong> Arrival is the moment at least one aircraft door opens, not touchdown (Germanwings v Henning, C-452/13). Those extra minutes on the stand can push you over 3 hours.</li>
+        <li><strong>Arrival time counts.</strong> A flight that leaves 3 hours late but makes up time in the air won't qualify.</li>
+        <li><strong>Doors open.</strong> You've arrived when at least one aircraft door opens, which is later than touchdown (Germanwings v Henning, C-452/13). Time spent waiting on the stand can tip you over 3 hours.</li>
         <li><strong>Final destination.</strong> On a single booking with a connection, the delay is measured at the end of the journey (Folkerts, C-11/11). See <Link href="/flight-delay-compensation/missed-connection/" className="text-sky-700 underline">missed connections</Link>.</li>
       </ul>
 
-      <H2 id="cancellations">Cancellations: how much notice changes things</H2>
-      <P>If your flight was cancelled, compensation depends on when you were told and what replacement flight you were offered.</P>
+      <H2 id="cancellations">Cancellations and how much notice you got</H2>
+      <P>With a cancellation, what you're owed depends on when you were told and which replacement flight you were offered.</P>
       <Table
         label="Cancellation notice rules"
         head={["When you were told", "Compensation owed unless the new flight..."]}
@@ -122,10 +122,10 @@ export default function RegimeGuide({ regime }) {
           ["Less than 7 days before", "Leaves no more than 1 hour earlier and arrives less than 2 hours later than planned"],
         ]}
       />
-      <P>Whatever the notice, you can choose between a full refund and a replacement flight. The airline can't just push a voucher on you.</P>
+      <P>However much notice you got, you can choose a full refund or a replacement flight. The airline can't fob you off with a voucher.</P>
 
       <H2 id="care">Meals, hotels and refunds while you wait</H2>
-      <P>These rights apply even when the cause was outside the airline's control, like a storm. Compensation and care are separate things.</P>
+      <P>You're entitled to these even when the cause was outside the airline's control, a storm for instance. Care is a separate right from compensation.</P>
       <Table
         label="Right to care thresholds"
         head={["Flight distance", "Care starts after a delay of"]}
@@ -137,10 +137,10 @@ export default function RegimeGuide({ regime }) {
         <li><strong>A hotel and transport to it</strong> if you're stuck overnight.</li>
         <li><strong>A refund</strong> if the delay reaches 5 hours and you decide not to fly, plus a flight back to where you started if you're partway through the journey.</li>
       </ul>
-      <P>If the airline gives you nothing, buy what's reasonable, keep the receipts and claim it back. Airlines pay for sensible meals and hotels, not for the best restaurant in the terminal.</P>
+      <P>If the airline gives you nothing, buy what's reasonable, keep the receipts and claim it back. Airlines will cover a sensible meal and a reasonable hotel. They won't cover the priciest restaurant in the terminal.</P>
 
       <H2 id="exceptions">When the airline doesn't have to pay</H2>
-      <P>The airline can refuse compensation (but not care) if the delay or cancellation was caused by extraordinary circumstances it couldn't have avoided with all reasonable measures. That covers less than many rejection letters claim. Here is how each common cause is treated:</P>
+      <P>The airline can refuse compensation (but not care) if the delay or cancellation was caused by extraordinary circumstances it couldn't have avoided with all reasonable measures. That covers less than a lot of rejection letters suggest. Here's how the usual causes are treated:</P>
       <ul className="mt-4 grid gap-2 sm:grid-cols-2">
         {REASONS.map((x) => (
           <li key={x.slug}>
@@ -153,9 +153,9 @@ export default function RegimeGuide({ regime }) {
       </ul>
 
       <H2 id="claim">How to claim {regime} compensation for free</H2>
-      <P>You don't need a claims company. Claiming yourself costs nothing, and you keep the full amount. Use our <Link href="/claim-letter" className="text-sky-700 underline">free claim letter</Link> to get the wording right.</P>
+      <P>You don't need a claims company. Doing it yourself is free and you keep the whole amount. Use our <Link href="/claim-letter" className="text-sky-700 underline">free claim letter</Link> to get the wording right.</P>
       <Table label={`How to escalate a ${regime} claim`} head={["Step", "What to do"]} rows={ESCALATE[regime]} />
-      <P>An agency is worth it mainly if you'd rather not deal with the paperwork or the airline digs in. Agencies usually keep 25 to 35% including VAT, and up to 50% if it goes to court.</P>
+      <P>An agency mostly earns its fee when you'd rather not handle the paperwork, or when the airline digs its heels in. They usually keep 25 to 35% including VAT, and up to 50% if it goes to court.</P>
 
       <H2 id="limits">How long you have to claim</H2>
       <P>{LIMITS[regime]}</P>

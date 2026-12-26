@@ -33,7 +33,7 @@ export default function UK261() {
         the airline&rsquo;s control. (As of {VERIFIED}.)
       </p>
       <RegimeGuide regime="UK261" />
-      <h2 className="mt-12 text-2xl font-semibold text-slate-900">Common questions about UK261</h2>
+      <h2 className="mt-12 text-2xl font-semibold text-slate-900">Quick answers on UK261</h2>
       <Faq faqs={faqs} />
       <p className="mt-6 text-sm text-slate-500">
         Compare with <Link href="/eu261" className="underline">EU261</Link> or see <Link href="/uk261-vs-eu261" className="underline">how UK261 and EU261 differ</Link>. Source: <a className="underline" href={r.source} rel="nofollow">CAA</a>.

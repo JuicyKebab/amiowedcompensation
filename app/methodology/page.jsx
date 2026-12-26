@@ -31,6 +31,21 @@ export default function Methodology() {
         data provider and reaches recent flights. Distances are computed from published airport coordinates.
       </p>
 
+      <h2 id="delay-statistics" className="mt-8 scroll-mt-20 text-xl font-semibold text-slate-900">Airport and airline delay statistics</h2>
+      <p className="mt-2 text-slate-700">
+        The delay figures on our airport and statistics pages come from the UK Civil Aviation Authority&rsquo;s
+        &ldquo;Punctuality Statistics, Full Analysis&rdquo; files. We count scheduled flights only, not charters. A flight
+        counts as 3 hours late when it arrived more than 180 minutes after its scheduled time, which is the CAA&rsquo;s
+        own banding. Cancellations are a share of planned arrivals, so cancelled flights are added back to the total
+        before dividing. Average delays are weighted by the number of flights.
+      </p>
+      <p className="mt-2 text-slate-700">
+        An airport is included if it had at least 10,000 scheduled arrivals a year, scaled down for part-year figures
+        (8,333 for January to October). Year-on-year comparisons use the same months of both years. The CAA
+        records the time the aircraft reaches its stand, which is close to, but not exactly, the &ldquo;doors open&rdquo; moment used for
+        compensation, so treat these as statistics rather than a ruling on any single flight.
+      </p>
+
       <h2 className="mt-8 text-xl font-semibold text-slate-900">Honest limits</h2>
       <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">
         <li>The live lookup reaches back roughly six months; for anything older, use the manual calculator.</li>

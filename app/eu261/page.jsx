@@ -43,7 +43,7 @@ export default function EU261() {
         </p>
       </div>
       <RegimeGuide regime="EU261" />
-      <h2 className="mt-12 text-2xl font-semibold text-slate-900">Common questions about EU261</h2>
+      <h2 className="mt-12 text-2xl font-semibold text-slate-900">Quick answers on EU261</h2>
       <Faq faqs={faqs} />
       <p className="mt-6 text-sm text-slate-500">
         Compare with <Link href="/uk261" className="underline">UK261</Link> or see the <Link href="/uk261-vs-eu261" className="underline">UK261 vs EU261 differences</Link>. Source: <a className="underline" href={r.source} rel="nofollow">EU Reg 261/2004</a>.
