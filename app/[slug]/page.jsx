@@ -54,7 +54,7 @@ export default async function AirlinePage({ params }) {
       </nav>
 
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">{c.h1}</h1>
-      <Byline className="mt-3" />
+      <Byline className="mt-3" updated="2026-12-26" />
       <p className="mt-4 text-lg text-slate-700">{c.lead}</p>
 
       <div className="mt-6 flex flex-wrap gap-3 text-sm">
@@ -209,7 +209,7 @@ export default async function AirlinePage({ params }) {
         </ul>
       </section>
 
-      <JsonLd data={articleJsonLd({ url, headline: c.h1, description: c.description, modified: VERIFIED, airline })} />
+      <JsonLd data={articleJsonLd({ url, headline: c.h1, description: c.description, modified: "2026-12-26", airline })} />
       <JsonLd data={breadcrumbJsonLd(trail)} />
       <JsonLd data={faqJsonLd(c.faqs)} />
     </div>
