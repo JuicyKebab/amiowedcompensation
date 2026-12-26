@@ -56,7 +56,7 @@ export default async function ReasonPage({ params }) {
       </nav>
 
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">{r.h1}</h1>
-      <Byline className="mt-3" />
+      <Byline className="mt-3" updated={r.updated} />
 
       <div className={`mt-4 inline-flex items-center rounded-full border px-3 py-1 text-sm font-medium ${v.cls}`}>
         {v.label}
@@ -159,7 +159,7 @@ export default async function ReasonPage({ params }) {
         </p>
       </section>
 
-      <JsonLd data={articleJsonLd({ url, headline: r.h1, description: r.metaDescription, modified: VERIFIED })} />
+      <JsonLd data={articleJsonLd({ url, headline: r.h1, description: r.metaDescription, modified: r.updated || VERIFIED })} />
       <JsonLd data={breadcrumbJsonLd(trail)} />
       <JsonLd data={faqJsonLd(r.faqs)} />
     </div>
