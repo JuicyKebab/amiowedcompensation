@@ -62,7 +62,7 @@ export default function AirportDelaysHub() {
       <p className="mt-6 text-slate-700">
         Source: UK Civil Aviation Authority punctuality statistics, {PERIOD}. Figures by airline are on the{" "}
         <Link href="/uk-flight-delay-statistics-2025/" className="text-sky-700 underline">UK flight delay statistics page</Link>.
-        Was your flight one of them? <Link href="/#check" className="text-sky-700 underline">Check what you are owed</Link>.
+        The worst individual routes are on the <Link href="/uk-flight-delays-by-route/" className="text-sky-700 underline">UK flight delays by route</Link> page. Was your flight one of them? <Link href="/#check" className="text-sky-700 underline">Check what you are owed</Link>.
       </p>
     </div>
   );

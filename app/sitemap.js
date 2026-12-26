@@ -8,7 +8,7 @@ export const dynamic = "force-static";
 
 export default function sitemap() {
   const lastModified = new Date(VERIFIED);
-  const statics = ["/", "/flight-delay-compensation/", "/flight-compensation-airline-rejected/", "/flight-status/", "/embed/", "/claim-letter/", "/uk261/", "/eu261/", "/uk261-vs-eu261/", "/changelog/", "/about/", "/methodology/", "/uk-flight-delay-statistics-2025/", "/uk-airport-delays/", "/tui-holiday-compensation/", "/jet2-holiday-compensation/", "/privacy/", "/terms/", "/alternatives/"];
+  const statics = ["/", "/flight-delay-compensation/", "/flight-compensation-airline-rejected/", "/flight-status/", "/embed/", "/claim-letter/", "/uk261/", "/eu261/", "/uk261-vs-eu261/", "/changelog/", "/about/", "/methodology/", "/uk-flight-delay-statistics-2025/", "/uk-airport-delays/", "/uk-flight-delays-by-route/", "/tui-holiday-compensation/", "/jet2-holiday-compensation/", "/privacy/", "/terms/", "/alternatives/"];
   return [
     ...statics.map((p) => ({ url: absoluteUrl(p), lastModified, changeFrequency: "monthly", priority: p === "/" ? 1 : 0.5 })),
     ...allAirlinePages()
