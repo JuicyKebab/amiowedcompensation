@@ -1,0 +1,10 @@
+[Unit]
+Description=AmIOwed auto-publish (pull main, build, deploy, IndexNow)
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=amiowed
+WorkingDirectory=/opt/amiowedcompensation
+EnvironmentFile=/etc/amiowed.env
+ExecStart=/opt/amiowedcompensation/scripts/autopublish.sh
