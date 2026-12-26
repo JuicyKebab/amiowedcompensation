@@ -6,12 +6,12 @@ import DelayTable from "@/components/DelayTable";
 import { RULES } from "@/lib/rules";
 import { absoluteUrl } from "@/lib/site";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
-import { YEAR, allAirports, findAirport, combined, oneIn, monthName, airlineDelayPath } from "@/lib/airportDelays";
+import { YEAR, PERIOD, COVERAGE, IN_PERIOD, IN_PERIOD_CAP, trend, allAirports, findAirport, combined, oneIn, monthName, airlineDelayPath } from "@/lib/airportDelays";
 import { routeRentalLink, airportRentalLink } from "@/lib/sisterSites";
 
 export const dynamicParams = false;
 
-const SOURCE = "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/flight-punctuality/uk-flight-punctuality-statistics/2025/";
+const SOURCE = "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/flight-punctuality/uk-flight-punctuality-statistics/2026/";
 const fmt = (n) => n.toLocaleString("en-GB");
 const ordinal = (n) => (n % 100 >= 11 && n % 100 <= 13 ? `${n}th` : `${n}${{ 1: "st", 2: "nd", 3: "rd" }[n % 10] ?? "th"}`);
 
@@ -21,7 +21,7 @@ export function generateStaticParams() {
 
 function summary(a) {
   const c = combined(a.arrivals);
-  return `In ${YEAR}, 1 in ${oneIn(c)} scheduled arrivals at ${a.display} landed 3 hours or more late or was cancelled (${c.toFixed(2)}%).`;
+  return `${IN_PERIOD_CAP}, 1 in ${oneIn(c)} scheduled arrivals at ${a.display} landed 3 hours or more late or was cancelled (${c.toFixed(2)}%).`;
 }
 
 export async function generateMetadata({ params }) {
@@ -41,7 +41,7 @@ function buildFaqs(a, worstMonth, worstAirline) {
   const faqs = [
     {
       q: `How often are flights to ${a.display} delayed?`,
-      a: `In ${YEAR}, ${a.arrivals.pctLate3h.toFixed(2)}% of scheduled arrivals at ${a.display} landed 3 hours or more late and ${a.arrivals.pctCancelled.toFixed(2)}% were cancelled, about 1 in ${oneIn(c)} flights combined. The average arrival delay was ${a.arrivals.avgDelayMin} minutes.`,
+      a: `${IN_PERIOD_CAP}, ${a.arrivals.pctLate3h.toFixed(2)}% of scheduled arrivals at ${a.display} landed 3 hours or more late and ${a.arrivals.pctCancelled.toFixed(2)}% were cancelled, about 1 in ${oneIn(c)} flights combined. The average arrival delay was ${a.arrivals.avgDelayMin} minutes.`,
     },
     {
       q: `Which month had the most delays at ${a.display}?`,
@@ -51,7 +51,7 @@ function buildFaqs(a, worstMonth, worstAirline) {
   if (worstAirline) {
     faqs.push({
       q: `Which airline had the most delays and cancellations at ${a.display}?`,
-      a: `Among airlines with at least 1,000 arrivals there, ${worstAirline.name} had the highest combined rate in ${YEAR}: ${combined(worstAirline).toFixed(2)}% of its flights were 3 hours or more late or cancelled.`,
+      a: `Among airlines with at least 1,000 arrivals there, ${worstAirline.name} had the highest combined rate ${IN_PERIOD}: ${combined(worstAirline).toFixed(2)}% of its flights were 3 hours or more late or cancelled.`,
     });
   }
   faqs.push({
@@ -94,9 +94,9 @@ export default async function AirportDelayPage({ params }) {
           "@context": "https://schema.org",
           "@type": "Dataset",
           name: `${a.name} airport delays and cancellations, ${YEAR}`,
-          description: `Share of scheduled arrivals at ${a.name} delayed 3 hours or more, and share cancelled, by airline, route and month in ${YEAR}, derived from UK CAA punctuality statistics.`,
+          description: `Share of scheduled arrivals at ${a.name} delayed 3 hours or more, and share cancelled, by airline, route and month ${IN_PERIOD}, derived from UK CAA punctuality statistics.`,
           url,
-          temporalCoverage: `${YEAR}-01/${YEAR}-12`,
+          temporalCoverage: COVERAGE,
           spatialCoverage: a.name,
           isBasedOn: SOURCE,
           creator: { "@type": "Organization", name: "AmIOwed" },
@@ -117,17 +117,20 @@ export default async function AirportDelayPage({ params }) {
 
       <h1 className="mt-3 text-3xl font-bold tracking-tight text-slate-900">{a.display} Airport delays and cancellations in {YEAR}</h1>
       <p className="mt-4 text-lg text-slate-700">
-        {fmt(a.arrivals.flights)} scheduled flights landed at {a.name} in {YEAR}. {fmt(a.arrivals.late3h)} of them
+        {fmt(a.arrivals.flights)} scheduled flights landed at {a.name} {IN_PERIOD}. {fmt(a.arrivals.late3h)} of them
         ({a.arrivals.pctLate3h.toFixed(2)}%) arrived 3 hours or more late and {fmt(a.arrivals.cancelled)} (
         {a.arrivals.pctCancelled.toFixed(2)}%) were cancelled: about <strong>1 in {oneIn(c)}</strong> flights. That
         ranks {a.display} {ordinal(a.rank)} of the {a.of} busiest UK airports for disruption, where 1st is the worst.
+        {trend(a) && (
+          <> In the same months of {trend(a).year} the rate was {trend(a).was.toFixed(2)}%, so it is {trend(a).up ? "up" : "down"} {Math.abs(trend(a).pct)}%{trend(a).up ? " on last year" : ""}.</>
+        )}
       </p>
-      <p className="mt-2 text-sm text-slate-600">Data: UK Civil Aviation Authority, calendar year {YEAR}, scheduled flights.</p>
+      <p className="mt-2 text-sm text-slate-600">Data: UK Civil Aviation Authority, {PERIOD}, scheduled flights.</p>
 
       <div className="mt-6 rounded-lg border border-sky-200 bg-sky-50 p-4 text-sm text-slate-800">
         <p className="font-semibold text-slate-900">Delayed at {a.display} right now?</p>
         <p className="mt-1">
-          These are last year&rsquo;s figures. For a flight today, <Link href="/flight-status/" className="text-sky-700 underline">look it up on our live flight status page</Link>,
+          These figures cover {PERIOD}. For a flight today, <Link href="/flight-status/" className="text-sky-700 underline">look it up on our live flight status page</Link>,
           then <Link href="/#check" className="text-sky-700 underline">check what you are owed</Link> once it lands.
         </p>
         {airportRentalLink(a.slug) && (
@@ -171,7 +174,7 @@ export default async function AirportDelayPage({ params }) {
       />
 
       <h2 className="mt-10 text-xl font-semibold text-slate-900">By month</h2>
-      <p className="mt-2 text-slate-700">Arrivals at {a.display} per month in {YEAR}.</p>
+      <p className="mt-2 text-slate-700">Arrivals at {a.display} per month {IN_PERIOD}.</p>
       <DelayTable
         caption={`${a.display} arrivals by month, ${YEAR}`}
         rows={months.map((m) => ({ ...m, name: monthName(m.month) }))}
@@ -181,7 +184,7 @@ export default async function AirportDelayPage({ params }) {
 
       <h2 className="mt-10 text-xl font-semibold text-slate-900">Routes with the most disruption</h2>
       <p className="mt-2 text-slate-700">
-        Flights into {a.display} from routes with at least 300 arrivals in {YEAR} ({a.routeCount} routes), worst first.
+        Flights into {a.display} from routes with at least 300 arrivals {IN_PERIOD} ({a.routeCount} routes), worst first.
       </p>
       <DelayTable caption={`${a.display}: routes with the highest delay and cancellation rate, ${YEAR}`} rows={a.worstRoutes} first="Flying in from" cell={routeCell} />
 
@@ -196,7 +199,7 @@ export default async function AirportDelayPage({ params }) {
 
       <h2 className="mt-10 text-xl font-semibold text-slate-900">Method and source</h2>
       <p className="mt-2 text-slate-700">
-        Source: UK Civil Aviation Authority, annual and monthly &ldquo;Punctuality Statistics, Full Analysis&rdquo; for {YEAR}
+        Source: UK Civil Aviation Authority, monthly &ldquo;Punctuality Statistics, Full Analysis&rdquo;, {PERIOD}
         (<a href={SOURCE} className="text-sky-700 underline" rel="noopener">CAA punctuality statistics {YEAR}</a>). Scheduled
         flights only. The 3-hour figure adds the CAA&rsquo;s 181 to 360 minutes and over 360 minutes late bands; the cancelled
         rate is cancelled flights divided by flown plus cancelled. Sister operators are merged under one brand. The CAA

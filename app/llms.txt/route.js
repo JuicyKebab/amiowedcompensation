@@ -18,8 +18,7 @@ export function GET() {
   L.push("## Tools", `- [Live flight-status checker](${absoluteUrl("/flight-status/")})`, `- [Compensation calculator](${absoluteUrl("/#calculator")})`, `- [Free claim letter template (UK261/EU261)](${absoluteUrl("/claim-letter/")})`, `- [UK flight delay and cancellation statistics 2025 by airline and airport (UK CAA data)](${absoluteUrl("/uk-flight-delay-statistics-2025/")})`, "");
   L.push("## Airlines (delay & cancellation)");
   for (const a of AIRLINES) {
-    L.push(`- [${a.name} delay compensation](${absoluteUrl(`/${pageSlug(a, "delay")}/`)})`);
-    L.push(`- [${a.name} cancellation compensation](${absoluteUrl(`/${pageSlug(a, "cancellation")}/`)})`);
+    L.push(`- [${a.name} delay and cancellation compensation](${absoluteUrl(`/${pageSlug(a, "delay")}/`)})`);
   }
   L.push("", "## By cause (is it 'extraordinary circumstances'?)");
   for (const r of REASONS) {

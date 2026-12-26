@@ -1,0 +1,4642 @@
+{
+ "year": 2026,
+ "period": "January to October 2026",
+ "partYear": true,
+ "from": "2026-01",
+ "to": "2026-10",
+ "source": "UK Civil Aviation Authority, Annual and monthly Punctuality Statistics Full Analysis (scheduled flights)",
+ "airports": [
+  {
+   "slug": "aberdeen",
+   "name": "Aberdeen",
+   "arrivals": {
+    "name": "Aberdeen",
+    "flights": 11265,
+    "cancelled": 289,
+    "late3h": 76,
+    "pctLate3h": 0.68,
+    "pctCancelled": 2.5,
+    "avgDelayMin": 12
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 11273,
+    "cancelled": 273,
+    "late3h": 94,
+    "pctLate3h": 0.84,
+    "pctCancelled": 2.36,
+    "avgDelayMin": 12.6
+   },
+   "rank": 1,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "Loganair",
+     "flights": 5056,
+     "cancelled": 144,
+     "late3h": 68,
+     "pctLate3h": 1.35,
+     "pctCancelled": 2.77,
+     "avgDelayMin": 16
+    },
+    {
+     "name": "British Airways",
+     "flights": 1751,
+     "cancelled": 56,
+     "late3h": 4,
+     "pctLate3h": 0.22,
+     "pctCancelled": 3.1,
+     "avgDelayMin": 8.8
+    },
+    {
+     "name": "KLM",
+     "flights": 1387,
+     "cancelled": 53,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 3.68,
+     "avgDelayMin": 8.4
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Sumburgh",
+     "flights": 1843,
+     "cancelled": 47,
+     "late3h": 48,
+     "pctLate3h": 2.6,
+     "pctCancelled": 2.49,
+     "avgDelayMin": 24,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Kirkwall",
+     "flights": 626,
+     "cancelled": 31,
+     "late3h": 1,
+     "pctLate3h": 0.15,
+     "pctCancelled": 4.72,
+     "avgDelayMin": 5.5,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Norwich",
+     "flights": 391,
+     "cancelled": 11,
+     "late3h": 5,
+     "pctLate3h": 1.23,
+     "pctCancelled": 2.74,
+     "avgDelayMin": 11.3,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1387,
+     "cancelled": 53,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 3.68,
+     "avgDelayMin": 8.4,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Heathrow",
+     "flights": 1757,
+     "cancelled": 57,
+     "late3h": 4,
+     "pctLate3h": 0.22,
+     "pctCancelled": 3.14,
+     "avgDelayMin": 8.8,
+     "country": "United Kingdom"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Sumburgh",
+     "flights": 1843,
+     "cancelled": 47,
+     "late3h": 48,
+     "pctLate3h": 2.6,
+     "pctCancelled": 2.49,
+     "avgDelayMin": 24,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Heathrow",
+     "flights": 1757,
+     "cancelled": 57,
+     "late3h": 4,
+     "pctLate3h": 0.22,
+     "pctCancelled": 3.14,
+     "avgDelayMin": 8.8,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1387,
+     "cancelled": 53,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 3.68,
+     "avgDelayMin": 8.4,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Stavanger",
+     "flights": 631,
+     "cancelled": 14,
+     "late3h": 1,
+     "pctLate3h": 0.16,
+     "pctCancelled": 2.17,
+     "avgDelayMin": 4.6,
+     "country": "Norway"
+    },
+    {
+     "name": "Kirkwall",
+     "flights": 626,
+     "cancelled": 31,
+     "late3h": 1,
+     "pctLate3h": 0.15,
+     "pctCancelled": 4.72,
+     "avgDelayMin": 5.5,
+     "country": "United Kingdom"
+    }
+   ],
+   "routeCount": 11,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 944,
+     "cancelled": 94,
+     "late3h": 12,
+     "pctLate3h": 1.27,
+     "pctCancelled": 9.06,
+     "avgDelayMin": 16.7
+    },
+    {
+     "month": "202602",
+     "flights": 1010,
+     "cancelled": 18,
+     "late3h": 7,
+     "pctLate3h": 0.68,
+     "pctCancelled": 1.75,
+     "avgDelayMin": 11.3
+    },
+    {
+     "month": "202603",
+     "flights": 1171,
+     "cancelled": 13,
+     "late3h": 13,
+     "pctLate3h": 1.09,
+     "pctCancelled": 1.1,
+     "avgDelayMin": 10.1
+    },
+    {
+     "month": "202604",
+     "flights": 1205,
+     "cancelled": 16,
+     "late3h": 3,
+     "pctLate3h": 0.25,
+     "pctCancelled": 1.31,
+     "avgDelayMin": 7.6
+    },
+    {
+     "month": "202605",
+     "flights": 1178,
+     "cancelled": 13,
+     "late3h": 4,
+     "pctLate3h": 0.33,
+     "pctCancelled": 1.09,
+     "avgDelayMin": 8.7
+    },
+    {
+     "month": "202606",
+     "flights": 1147,
+     "cancelled": 26,
+     "late3h": 12,
+     "pctLate3h": 1.07,
+     "pctCancelled": 2.22,
+     "avgDelayMin": 13.9
+    },
+    {
+     "month": "202607",
+     "flights": 1160,
+     "cancelled": 18,
+     "late3h": 10,
+     "pctLate3h": 0.84,
+     "pctCancelled": 1.53,
+     "avgDelayMin": 13.9
+    },
+    {
+     "month": "202608",
+     "flights": 1143,
+     "cancelled": 25,
+     "late3h": 4,
+     "pctLate3h": 0.35,
+     "pctCancelled": 2.14,
+     "avgDelayMin": 12.3
+    },
+    {
+     "month": "202609",
+     "flights": 1182,
+     "cancelled": 23,
+     "late3h": 5,
+     "pctLate3h": 0.42,
+     "pctCancelled": 1.91,
+     "avgDelayMin": 12.3
+    },
+    {
+     "month": "202610",
+     "flights": 1125,
+     "cancelled": 43,
+     "late3h": 7,
+     "pctLate3h": 0.61,
+     "pctCancelled": 3.68,
+     "avgDelayMin": 14.8
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.55,
+    "pctCancelled": 3.16
+   }
+  },
+  {
+   "slug": "belfast-city",
+   "name": "Belfast City (George Best)",
+   "arrivals": {
+    "name": "Belfast City (George Best)",
+    "flights": 12490,
+    "cancelled": 227,
+    "late3h": 77,
+    "pctLate3h": 0.62,
+    "pctCancelled": 1.79,
+    "avgDelayMin": 13
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 12538,
+    "cancelled": 205,
+    "late3h": 81,
+    "pctLate3h": 0.64,
+    "pctCancelled": 1.61,
+    "avgDelayMin": 12.4
+   },
+   "rank": 5,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "Aer Lingus Regional (Emerald)",
+     "flights": 6748,
+     "cancelled": 131,
+     "late3h": 72,
+     "pctLate3h": 1.07,
+     "pctCancelled": 1.9,
+     "avgDelayMin": 15.3
+    },
+    {
+     "name": "easyJet",
+     "flights": 2435,
+     "cancelled": 21,
+     "late3h": 4,
+     "pctLate3h": 0.16,
+     "pctCancelled": 0.86,
+     "avgDelayMin": 10.8
+    },
+    {
+     "name": "British Airways",
+     "flights": 2384,
+     "cancelled": 49,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 2.01,
+     "avgDelayMin": 10.7
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Glasgow",
+     "flights": 577,
+     "cancelled": 8,
+     "late3h": 13,
+     "pctLate3h": 2.24,
+     "pctCancelled": 1.37,
+     "avgDelayMin": 20.2,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Birmingham",
+     "flights": 1743,
+     "cancelled": 45,
+     "late3h": 17,
+     "pctLate3h": 0.95,
+     "pctCancelled": 2.52,
+     "avgDelayMin": 15.2,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Leeds Bradford",
+     "flights": 1053,
+     "cancelled": 24,
+     "late3h": 9,
+     "pctLate3h": 0.85,
+     "pctCancelled": 2.23,
+     "avgDelayMin": 11.7,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 521,
+     "cancelled": 16,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 2.98,
+     "avgDelayMin": 8.1,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Edinburgh",
+     "flights": 1214,
+     "cancelled": 18,
+     "late3h": 14,
+     "pctLate3h": 1.14,
+     "pctCancelled": 1.46,
+     "avgDelayMin": 18,
+     "country": "United Kingdom"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Heathrow",
+     "flights": 1783,
+     "cancelled": 38,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 2.09,
+     "avgDelayMin": 10.2,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Birmingham",
+     "flights": 1743,
+     "cancelled": 45,
+     "late3h": 17,
+     "pctLate3h": 0.95,
+     "pctCancelled": 2.52,
+     "avgDelayMin": 15.2,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Manchester",
+     "flights": 1456,
+     "cancelled": 22,
+     "late3h": 11,
+     "pctLate3h": 0.75,
+     "pctCancelled": 1.49,
+     "avgDelayMin": 16.1,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Edinburgh",
+     "flights": 1214,
+     "cancelled": 18,
+     "late3h": 14,
+     "pctLate3h": 1.14,
+     "pctCancelled": 1.46,
+     "avgDelayMin": 18,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Leeds Bradford",
+     "flights": 1053,
+     "cancelled": 24,
+     "late3h": 9,
+     "pctLate3h": 0.85,
+     "pctCancelled": 2.23,
+     "avgDelayMin": 11.7,
+     "country": "United Kingdom"
+    }
+   ],
+   "routeCount": 12,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 1078,
+     "cancelled": 58,
+     "late3h": 9,
+     "pctLate3h": 0.8,
+     "pctCancelled": 5.11,
+     "avgDelayMin": 11.4
+    },
+    {
+     "month": "202602",
+     "flights": 1077,
+     "cancelled": 16,
+     "late3h": 6,
+     "pctLate3h": 0.55,
+     "pctCancelled": 1.46,
+     "avgDelayMin": 8.1
+    },
+    {
+     "month": "202603",
+     "flights": 1251,
+     "cancelled": 22,
+     "late3h": 15,
+     "pctLate3h": 1.19,
+     "pctCancelled": 1.73,
+     "avgDelayMin": 13.3
+    },
+    {
+     "month": "202604",
+     "flights": 1323,
+     "cancelled": 7,
+     "late3h": 6,
+     "pctLate3h": 0.45,
+     "pctCancelled": 0.53,
+     "avgDelayMin": 9.8
+    },
+    {
+     "month": "202605",
+     "flights": 1358,
+     "cancelled": 14,
+     "late3h": 2,
+     "pctLate3h": 0.15,
+     "pctCancelled": 1.02,
+     "avgDelayMin": 11.2
+    },
+    {
+     "month": "202606",
+     "flights": 1263,
+     "cancelled": 11,
+     "late3h": 8,
+     "pctLate3h": 0.63,
+     "pctCancelled": 0.86,
+     "avgDelayMin": 16.7
+    },
+    {
+     "month": "202607",
+     "flights": 1272,
+     "cancelled": 16,
+     "late3h": 6,
+     "pctLate3h": 0.47,
+     "pctCancelled": 1.24,
+     "avgDelayMin": 14.8
+    },
+    {
+     "month": "202608",
+     "flights": 1289,
+     "cancelled": 10,
+     "late3h": 4,
+     "pctLate3h": 0.31,
+     "pctCancelled": 0.77,
+     "avgDelayMin": 13.6
+    },
+    {
+     "month": "202609",
+     "flights": 1297,
+     "cancelled": 33,
+     "late3h": 19,
+     "pctLate3h": 1.44,
+     "pctCancelled": 2.48,
+     "avgDelayMin": 18.8
+    },
+    {
+     "month": "202610",
+     "flights": 1282,
+     "cancelled": 40,
+     "late3h": 3,
+     "pctLate3h": 0.23,
+     "pctCancelled": 3.03,
+     "avgDelayMin": 11.6
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.63,
+    "pctCancelled": 2.39
+   }
+  },
+  {
+   "slug": "belfast-international",
+   "name": "Belfast International",
+   "arrivals": {
+    "name": "Belfast International",
+    "flights": 18935,
+    "cancelled": 144,
+    "late3h": 101,
+    "pctLate3h": 0.53,
+    "pctCancelled": 0.75,
+    "avgDelayMin": 14.5
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 18945,
+    "cancelled": 137,
+    "late3h": 94,
+    "pctLate3h": 0.5,
+    "pctCancelled": 0.72,
+    "avgDelayMin": 13.4
+   },
+   "rank": 15,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "easyJet",
+     "flights": 13767,
+     "cancelled": 138,
+     "late3h": 62,
+     "pctLate3h": 0.45,
+     "pctCancelled": 0.99,
+     "avgDelayMin": 14.6
+    },
+    {
+     "name": "Ryanair",
+     "flights": 3276,
+     "cancelled": 3,
+     "late3h": 23,
+     "pctLate3h": 0.7,
+     "pctCancelled": 0.09,
+     "avgDelayMin": 13
+    },
+    {
+     "name": "Jet2",
+     "flights": 1875,
+     "cancelled": 3,
+     "late3h": 16,
+     "pctLate3h": 0.85,
+     "pctCancelled": 0.16,
+     "avgDelayMin": 16
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Palma de Mallorca",
+     "flights": 613,
+     "cancelled": 4,
+     "late3h": 8,
+     "pctLate3h": 1.29,
+     "pctCancelled": 0.65,
+     "avgDelayMin": 24.2,
+     "country": "Spain"
+    },
+    {
+     "name": "Gatwick",
+     "flights": 1163,
+     "cancelled": 16,
+     "late3h": 5,
+     "pctLate3h": 0.43,
+     "pctCancelled": 1.36,
+     "avgDelayMin": 13,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Paris (Charles de Gaulle)",
+     "flights": 348,
+     "cancelled": 6,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 1.69,
+     "avgDelayMin": 13,
+     "country": "France"
+    },
+    {
+     "name": "Birmingham",
+     "flights": 1033,
+     "cancelled": 9,
+     "late3h": 8,
+     "pctLate3h": 0.76,
+     "pctCancelled": 0.86,
+     "avgDelayMin": 14.1,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Manchester",
+     "flights": 1651,
+     "cancelled": 14,
+     "late3h": 11,
+     "pctLate3h": 0.66,
+     "pctCancelled": 0.84,
+     "avgDelayMin": 17.6,
+     "country": "United Kingdom"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Manchester",
+     "flights": 1651,
+     "cancelled": 14,
+     "late3h": 11,
+     "pctLate3h": 0.66,
+     "pctCancelled": 0.84,
+     "avgDelayMin": 17.6,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Stansted",
+     "flights": 1630,
+     "cancelled": 8,
+     "late3h": 5,
+     "pctLate3h": 0.3,
+     "pctCancelled": 0.49,
+     "avgDelayMin": 11.9,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Edinburgh",
+     "flights": 1540,
+     "cancelled": 13,
+     "late3h": 6,
+     "pctLate3h": 0.38,
+     "pctCancelled": 0.84,
+     "avgDelayMin": 13.7,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Gatwick",
+     "flights": 1163,
+     "cancelled": 16,
+     "late3h": 5,
+     "pctLate3h": 0.43,
+     "pctCancelled": 1.36,
+     "avgDelayMin": 13,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Liverpool (John Lennon)",
+     "flights": 1063,
+     "cancelled": 12,
+     "late3h": 2,
+     "pctLate3h": 0.18,
+     "pctCancelled": 1.12,
+     "avgDelayMin": 10.7,
+     "country": "United Kingdom"
+    }
+   ],
+   "routeCount": 17,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 1322,
+     "cancelled": 30,
+     "late3h": 22,
+     "pctLate3h": 1.64,
+     "pctCancelled": 2.22,
+     "avgDelayMin": 19.3
+    },
+    {
+     "month": "202602",
+     "flights": 1530,
+     "cancelled": 2,
+     "late3h": 9,
+     "pctLate3h": 0.59,
+     "pctCancelled": 0.13,
+     "avgDelayMin": 11.4
+    },
+    {
+     "month": "202603",
+     "flights": 1820,
+     "cancelled": 4,
+     "late3h": 6,
+     "pctLate3h": 0.33,
+     "pctCancelled": 0.22,
+     "avgDelayMin": 11.2
+    },
+    {
+     "month": "202604",
+     "flights": 1956,
+     "cancelled": 3,
+     "late3h": 5,
+     "pctLate3h": 0.26,
+     "pctCancelled": 0.15,
+     "avgDelayMin": 7.9
+    },
+    {
+     "month": "202605",
+     "flights": 2088,
+     "cancelled": 3,
+     "late3h": 6,
+     "pctLate3h": 0.29,
+     "pctCancelled": 0.14,
+     "avgDelayMin": 12.6
+    },
+    {
+     "month": "202606",
+     "flights": 2020,
+     "cancelled": 7,
+     "late3h": 5,
+     "pctLate3h": 0.25,
+     "pctCancelled": 0.35,
+     "avgDelayMin": 14.2
+    },
+    {
+     "month": "202607",
+     "flights": 2070,
+     "cancelled": 6,
+     "late3h": 6,
+     "pctLate3h": 0.29,
+     "pctCancelled": 0.29,
+     "avgDelayMin": 15.2
+    },
+    {
+     "month": "202608",
+     "flights": 2048,
+     "cancelled": 21,
+     "late3h": 10,
+     "pctLate3h": 0.48,
+     "pctCancelled": 1.01,
+     "avgDelayMin": 17
+    },
+    {
+     "month": "202609",
+     "flights": 2036,
+     "cancelled": 35,
+     "late3h": 12,
+     "pctLate3h": 0.58,
+     "pctCancelled": 1.69,
+     "avgDelayMin": 16.3
+    },
+    {
+     "month": "202610",
+     "flights": 2045,
+     "cancelled": 33,
+     "late3h": 21,
+     "pctLate3h": 1.01,
+     "pctCancelled": 1.59,
+     "avgDelayMin": 20
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.55,
+    "pctCancelled": 0.59
+   }
+  },
+  {
+   "slug": "birmingham",
+   "name": "Birmingham",
+   "arrivals": {
+    "name": "Birmingham",
+    "flights": 37080,
+    "cancelled": 403,
+    "late3h": 265,
+    "pctLate3h": 0.72,
+    "pctCancelled": 1.08,
+    "avgDelayMin": 17
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 37030,
+    "cancelled": 478,
+    "late3h": 249,
+    "pctLate3h": 0.67,
+    "pctCancelled": 1.27,
+    "avgDelayMin": 18.8
+   },
+   "rank": 10,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "Ryanair",
+     "flights": 9996,
+     "cancelled": 13,
+     "late3h": 81,
+     "pctLate3h": 0.81,
+     "pctCancelled": 0.13,
+     "avgDelayMin": 17.8
+    },
+    {
+     "name": "Jet2",
+     "flights": 7228,
+     "cancelled": 14,
+     "late3h": 75,
+     "pctLate3h": 1.03,
+     "pctCancelled": 0.19,
+     "avgDelayMin": 23.1
+    },
+    {
+     "name": "easyJet",
+     "flights": 6814,
+     "cancelled": 74,
+     "late3h": 33,
+     "pctLate3h": 0.49,
+     "pctCancelled": 1.07,
+     "avgDelayMin": 17.3
+    },
+    {
+     "name": "Aer Lingus",
+     "flights": 3287,
+     "cancelled": 58,
+     "late3h": 23,
+     "pctLate3h": 0.69,
+     "pctCancelled": 1.73,
+     "avgDelayMin": 10.9
+    },
+    {
+     "name": "KLM",
+     "flights": 1332,
+     "cancelled": 50,
+     "late3h": 3,
+     "pctLate3h": 0.25,
+     "pctCancelled": 3.62,
+     "avgDelayMin": 10.3
+    },
+    {
+     "name": "Air France",
+     "flights": 1036,
+     "cancelled": 10,
+     "late3h": 4,
+     "pctLate3h": 0.38,
+     "pctCancelled": 0.96,
+     "avgDelayMin": 11.4
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Dubai",
+     "flights": 468,
+     "cancelled": 37,
+     "late3h": 2,
+     "pctLate3h": 0.51,
+     "pctCancelled": 7.33,
+     "avgDelayMin": 15.7,
+     "country": "United Arab Emirates"
+    },
+    {
+     "name": "Frankfurt",
+     "flights": 741,
+     "cancelled": 48,
+     "late3h": 1,
+     "pctLate3h": 0.13,
+     "pctCancelled": 6.08,
+     "avgDelayMin": 11,
+     "country": "Germany"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1797,
+     "cancelled": 65,
+     "late3h": 4,
+     "pctLate3h": 0.23,
+     "pctCancelled": 3.49,
+     "avgDelayMin": 11,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Belfast City (George Best)",
+     "flights": 1758,
+     "cancelled": 37,
+     "late3h": 12,
+     "pctLate3h": 0.66,
+     "pctCancelled": 2.06,
+     "avgDelayMin": 10.2,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Dusseldorf",
+     "flights": 511,
+     "cancelled": 12,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 2.29,
+     "avgDelayMin": 11.7,
+     "country": "Germany"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Dublin",
+     "flights": 3128,
+     "cancelled": 22,
+     "late3h": 22,
+     "pctLate3h": 0.7,
+     "pctCancelled": 0.7,
+     "avgDelayMin": 12.6,
+     "country": "Ireland"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1797,
+     "cancelled": 65,
+     "late3h": 4,
+     "pctLate3h": 0.23,
+     "pctCancelled": 3.49,
+     "avgDelayMin": 11,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Belfast City (George Best)",
+     "flights": 1758,
+     "cancelled": 37,
+     "late3h": 12,
+     "pctLate3h": 0.66,
+     "pctCancelled": 2.06,
+     "avgDelayMin": 10.2,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Paris (Charles de Gaulle)",
+     "flights": 1428,
+     "cancelled": 20,
+     "late3h": 5,
+     "pctLate3h": 0.34,
+     "pctCancelled": 1.38,
+     "avgDelayMin": 13.1,
+     "country": "France"
+    },
+    {
+     "name": "Alicante",
+     "flights": 1162,
+     "cancelled": 0,
+     "late3h": 8,
+     "pctLate3h": 0.69,
+     "pctCancelled": 0,
+     "avgDelayMin": 17.3,
+     "country": "Spain"
+    }
+   ],
+   "routeCount": 32,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 2653,
+     "cancelled": 81,
+     "late3h": 46,
+     "pctLate3h": 1.72,
+     "pctCancelled": 2.96,
+     "avgDelayMin": 20.1
+    },
+    {
+     "month": "202602",
+     "flights": 2767,
+     "cancelled": 25,
+     "late3h": 15,
+     "pctLate3h": 0.54,
+     "pctCancelled": 0.9,
+     "avgDelayMin": 12.1
+    },
+    {
+     "month": "202603",
+     "flights": 3336,
+     "cancelled": 71,
+     "late3h": 22,
+     "pctLate3h": 0.67,
+     "pctCancelled": 2.08,
+     "avgDelayMin": 12.3
+    },
+    {
+     "month": "202604",
+     "flights": 3560,
+     "cancelled": 72,
+     "late3h": 9,
+     "pctLate3h": 0.25,
+     "pctCancelled": 1.98,
+     "avgDelayMin": 10.7
+    },
+    {
+     "month": "202605",
+     "flights": 4016,
+     "cancelled": 24,
+     "late3h": 11,
+     "pctLate3h": 0.27,
+     "pctCancelled": 0.59,
+     "avgDelayMin": 13
+    },
+    {
+     "month": "202606",
+     "flights": 4044,
+     "cancelled": 25,
+     "late3h": 20,
+     "pctLate3h": 0.49,
+     "pctCancelled": 0.61,
+     "avgDelayMin": 19.7
+    },
+    {
+     "month": "202607",
+     "flights": 4277,
+     "cancelled": 16,
+     "late3h": 28,
+     "pctLate3h": 0.65,
+     "pctCancelled": 0.37,
+     "avgDelayMin": 20.2
+    },
+    {
+     "month": "202608",
+     "flights": 4354,
+     "cancelled": 27,
+     "late3h": 55,
+     "pctLate3h": 1.26,
+     "pctCancelled": 0.62,
+     "avgDelayMin": 23.8
+    },
+    {
+     "month": "202609",
+     "flights": 4115,
+     "cancelled": 27,
+     "late3h": 36,
+     "pctLate3h": 0.87,
+     "pctCancelled": 0.65,
+     "avgDelayMin": 18.9
+    },
+    {
+     "month": "202610",
+     "flights": 3958,
+     "cancelled": 35,
+     "late3h": 24,
+     "pctLate3h": 0.6,
+     "pctCancelled": 0.88,
+     "avgDelayMin": 16.5
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.49,
+    "pctCancelled": 0.88
+   }
+  },
+  {
+   "slug": "bristol",
+   "name": "Bristol",
+   "arrivals": {
+    "name": "Bristol",
+    "flights": 30695,
+    "cancelled": 340,
+    "late3h": 213,
+    "pctLate3h": 0.69,
+    "pctCancelled": 1.1,
+    "avgDelayMin": 17.9
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 30742,
+    "cancelled": 308,
+    "late3h": 145,
+    "pctLate3h": 0.47,
+    "pctCancelled": 0.99,
+    "avgDelayMin": 14.6
+   },
+   "rank": 11,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "easyJet",
+     "flights": 17036,
+     "cancelled": 234,
+     "late3h": 110,
+     "pctLate3h": 0.65,
+     "pctCancelled": 1.35,
+     "avgDelayMin": 18.4
+    },
+    {
+     "name": "Ryanair",
+     "flights": 6545,
+     "cancelled": 16,
+     "late3h": 43,
+     "pctLate3h": 0.65,
+     "pctCancelled": 0.24,
+     "avgDelayMin": 14.4
+    },
+    {
+     "name": "Jet2",
+     "flights": 3456,
+     "cancelled": 8,
+     "late3h": 37,
+     "pctLate3h": 1.07,
+     "pctCancelled": 0.23,
+     "avgDelayMin": 26.8
+    },
+    {
+     "name": "Aer Lingus Regional (Emerald)",
+     "flights": 1168,
+     "cancelled": 11,
+     "late3h": 12,
+     "pctLate3h": 1.02,
+     "pctCancelled": 0.93,
+     "avgDelayMin": 11.9
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Jersey",
+     "flights": 309,
+     "cancelled": 10,
+     "late3h": 2,
+     "pctLate3h": 0.61,
+     "pctCancelled": 3.13,
+     "avgDelayMin": 7.8,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Cork",
+     "flights": 380,
+     "cancelled": 7,
+     "late3h": 6,
+     "pctLate3h": 1.55,
+     "pctCancelled": 1.81,
+     "avgDelayMin": 10.8,
+     "country": "Ireland"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1673,
+     "cancelled": 51,
+     "late3h": 4,
+     "pctLate3h": 0.27,
+     "pctCancelled": 2.96,
+     "avgDelayMin": 12.1,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Antalya",
+     "flights": 486,
+     "cancelled": 5,
+     "late3h": 9,
+     "pctLate3h": 1.85,
+     "pctCancelled": 1.02,
+     "avgDelayMin": 30.7,
+     "country": "Turkey"
+    },
+    {
+     "name": "Dalaman",
+     "flights": 403,
+     "cancelled": 6,
+     "late3h": 5,
+     "pctLate3h": 1.23,
+     "pctCancelled": 1.47,
+     "avgDelayMin": 35.7,
+     "country": "Turkey"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Dublin",
+     "flights": 1779,
+     "cancelled": 6,
+     "late3h": 7,
+     "pctLate3h": 0.39,
+     "pctCancelled": 0.34,
+     "avgDelayMin": 12.5,
+     "country": "Ireland"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1673,
+     "cancelled": 51,
+     "late3h": 4,
+     "pctLate3h": 0.27,
+     "pctCancelled": 2.96,
+     "avgDelayMin": 12.1,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Alicante",
+     "flights": 1393,
+     "cancelled": 8,
+     "late3h": 6,
+     "pctLate3h": 0.43,
+     "pctCancelled": 0.57,
+     "avgDelayMin": 13.6,
+     "country": "Spain"
+    },
+    {
+     "name": "Palma de Mallorca",
+     "flights": 1340,
+     "cancelled": 19,
+     "late3h": 13,
+     "pctLate3h": 0.96,
+     "pctCancelled": 1.4,
+     "avgDelayMin": 24.7,
+     "country": "Spain"
+    },
+    {
+     "name": "Malaga",
+     "flights": 1146,
+     "cancelled": 3,
+     "late3h": 5,
+     "pctLate3h": 0.43,
+     "pctCancelled": 0.26,
+     "avgDelayMin": 13.9,
+     "country": "Spain"
+    }
+   ],
+   "routeCount": 29,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 1988,
+     "cancelled": 41,
+     "late3h": 20,
+     "pctLate3h": 1.01,
+     "pctCancelled": 2.02,
+     "avgDelayMin": 17.6
+    },
+    {
+     "month": "202602",
+     "flights": 2255,
+     "cancelled": 19,
+     "late3h": 11,
+     "pctLate3h": 0.48,
+     "pctCancelled": 0.84,
+     "avgDelayMin": 12.8
+    },
+    {
+     "month": "202603",
+     "flights": 2756,
+     "cancelled": 15,
+     "late3h": 8,
+     "pctLate3h": 0.29,
+     "pctCancelled": 0.54,
+     "avgDelayMin": 11.5
+    },
+    {
+     "month": "202604",
+     "flights": 2996,
+     "cancelled": 14,
+     "late3h": 6,
+     "pctLate3h": 0.2,
+     "pctCancelled": 0.47,
+     "avgDelayMin": 9.4
+    },
+    {
+     "month": "202605",
+     "flights": 3455,
+     "cancelled": 11,
+     "late3h": 14,
+     "pctLate3h": 0.41,
+     "pctCancelled": 0.32,
+     "avgDelayMin": 14.3
+    },
+    {
+     "month": "202606",
+     "flights": 3419,
+     "cancelled": 52,
+     "late3h": 27,
+     "pctLate3h": 0.78,
+     "pctCancelled": 1.5,
+     "avgDelayMin": 23.4
+    },
+    {
+     "month": "202607",
+     "flights": 3579,
+     "cancelled": 19,
+     "late3h": 23,
+     "pctLate3h": 0.64,
+     "pctCancelled": 0.53,
+     "avgDelayMin": 21.1
+    },
+    {
+     "month": "202608",
+     "flights": 3524,
+     "cancelled": 61,
+     "late3h": 67,
+     "pctLate3h": 1.91,
+     "pctCancelled": 1.7,
+     "avgDelayMin": 28.5
+    },
+    {
+     "month": "202609",
+     "flights": 3409,
+     "cancelled": 71,
+     "late3h": 24,
+     "pctLate3h": 0.69,
+     "pctCancelled": 2.04,
+     "avgDelayMin": 18.6
+    },
+    {
+     "month": "202610",
+     "flights": 3314,
+     "cancelled": 37,
+     "late3h": 14,
+     "pctLate3h": 0.42,
+     "pctCancelled": 1.1,
+     "avgDelayMin": 16.9
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.64,
+    "pctCancelled": 0.6
+   }
+  },
+  {
+   "slug": "east-midlands-international",
+   "name": "East Midlands International",
+   "arrivals": {
+    "name": "East Midlands International",
+    "flights": 9721,
+    "cancelled": 27,
+    "late3h": 71,
+    "pctLate3h": 0.73,
+    "pctCancelled": 0.28,
+    "avgDelayMin": 16.2
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 9678,
+    "cancelled": 20,
+    "late3h": 56,
+    "pctLate3h": 0.58,
+    "pctCancelled": 0.21,
+    "avgDelayMin": 13.2
+   },
+   "rank": 17,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "Ryanair",
+     "flights": 5009,
+     "cancelled": 15,
+     "late3h": 40,
+     "pctLate3h": 0.8,
+     "pctCancelled": 0.3,
+     "avgDelayMin": 17.7
+    },
+    {
+     "name": "Jet2",
+     "flights": 3910,
+     "cancelled": 6,
+     "late3h": 28,
+     "pctLate3h": 0.72,
+     "pctCancelled": 0.15,
+     "avgDelayMin": 15.3
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Palma de Mallorca",
+     "flights": 759,
+     "cancelled": 0,
+     "late3h": 11,
+     "pctLate3h": 1.45,
+     "pctCancelled": 0,
+     "avgDelayMin": 21.4,
+     "country": "Spain"
+    },
+    {
+     "name": "Malaga",
+     "flights": 657,
+     "cancelled": 2,
+     "late3h": 5,
+     "pctLate3h": 0.76,
+     "pctCancelled": 0.3,
+     "avgDelayMin": 12.6,
+     "country": "Spain"
+    },
+    {
+     "name": "Alicante",
+     "flights": 891,
+     "cancelled": 1,
+     "late3h": 8,
+     "pctLate3h": 0.9,
+     "pctCancelled": 0.11,
+     "avgDelayMin": 17.2,
+     "country": "Spain"
+    },
+    {
+     "name": "Belfast City (George Best)",
+     "flights": 300,
+     "cancelled": 2,
+     "late3h": 1,
+     "pctLate3h": 0.33,
+     "pctCancelled": 0.66,
+     "avgDelayMin": 7.1,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Dublin",
+     "flights": 419,
+     "cancelled": 1,
+     "late3h": 3,
+     "pctLate3h": 0.72,
+     "pctCancelled": 0.24,
+     "avgDelayMin": 15.7,
+     "country": "Ireland"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Alicante",
+     "flights": 891,
+     "cancelled": 1,
+     "late3h": 8,
+     "pctLate3h": 0.9,
+     "pctCancelled": 0.11,
+     "avgDelayMin": 17.2,
+     "country": "Spain"
+    },
+    {
+     "name": "Palma de Mallorca",
+     "flights": 759,
+     "cancelled": 0,
+     "late3h": 11,
+     "pctLate3h": 1.45,
+     "pctCancelled": 0,
+     "avgDelayMin": 21.4,
+     "country": "Spain"
+    },
+    {
+     "name": "Malaga",
+     "flights": 657,
+     "cancelled": 2,
+     "late3h": 5,
+     "pctLate3h": 0.76,
+     "pctCancelled": 0.3,
+     "avgDelayMin": 12.6,
+     "country": "Spain"
+    },
+    {
+     "name": "Faro",
+     "flights": 561,
+     "cancelled": 0,
+     "late3h": 2,
+     "pctLate3h": 0.36,
+     "pctCancelled": 0,
+     "avgDelayMin": 6.7,
+     "country": "Portugal"
+    },
+    {
+     "name": "Tenerife South",
+     "flights": 556,
+     "cancelled": 0,
+     "late3h": 2,
+     "pctLate3h": 0.36,
+     "pctCancelled": 0,
+     "avgDelayMin": 11.1,
+     "country": "Spain (Canary Islands)"
+    }
+   ],
+   "routeCount": 8,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 421,
+     "cancelled": 3,
+     "late3h": 13,
+     "pctLate3h": 3.08,
+     "pctCancelled": 0.71,
+     "avgDelayMin": 25.3
+    },
+    {
+     "month": "202602",
+     "flights": 385,
+     "cancelled": 0,
+     "late3h": 3,
+     "pctLate3h": 0.78,
+     "pctCancelled": 0,
+     "avgDelayMin": 15.1
+    },
+    {
+     "month": "202603",
+     "flights": 581,
+     "cancelled": 0,
+     "late3h": 2,
+     "pctLate3h": 0.34,
+     "pctCancelled": 0,
+     "avgDelayMin": 12.5
+    },
+    {
+     "month": "202604",
+     "flights": 989,
+     "cancelled": 2,
+     "late3h": 2,
+     "pctLate3h": 0.2,
+     "pctCancelled": 0.2,
+     "avgDelayMin": 8.4
+    },
+    {
+     "month": "202605",
+     "flights": 1184,
+     "cancelled": 3,
+     "late3h": 8,
+     "pctLate3h": 0.67,
+     "pctCancelled": 0.25,
+     "avgDelayMin": 14.6
+    },
+    {
+     "month": "202606",
+     "flights": 1257,
+     "cancelled": 2,
+     "late3h": 3,
+     "pctLate3h": 0.24,
+     "pctCancelled": 0.16,
+     "avgDelayMin": 16.7
+    },
+    {
+     "month": "202607",
+     "flights": 1288,
+     "cancelled": 2,
+     "late3h": 6,
+     "pctLate3h": 0.47,
+     "pctCancelled": 0.16,
+     "avgDelayMin": 17
+    },
+    {
+     "month": "202608",
+     "flights": 1313,
+     "cancelled": 6,
+     "late3h": 14,
+     "pctLate3h": 1.07,
+     "pctCancelled": 0.45,
+     "avgDelayMin": 21
+    },
+    {
+     "month": "202609",
+     "flights": 1219,
+     "cancelled": 7,
+     "late3h": 13,
+     "pctLate3h": 1.06,
+     "pctCancelled": 0.57,
+     "avgDelayMin": 18.1
+    },
+    {
+     "month": "202610",
+     "flights": 1084,
+     "cancelled": 2,
+     "late3h": 7,
+     "pctLate3h": 0.64,
+     "pctCancelled": 0.18,
+     "avgDelayMin": 14.3
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.64,
+    "pctCancelled": 0.16
+   }
+  },
+  {
+   "slug": "edinburgh",
+   "name": "Edinburgh",
+   "arrivals": {
+    "name": "Edinburgh",
+    "flights": 51154,
+    "cancelled": 642,
+    "late3h": 329,
+    "pctLate3h": 0.64,
+    "pctCancelled": 1.24,
+    "avgDelayMin": 16.5
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 51160,
+    "cancelled": 659,
+    "late3h": 321,
+    "pctLate3h": 0.63,
+    "pctCancelled": 1.27,
+    "avgDelayMin": 16.6
+   },
+   "rank": 8,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "Ryanair",
+     "flights": 13400,
+     "cancelled": 51,
+     "late3h": 103,
+     "pctLate3h": 0.77,
+     "pctCancelled": 0.38,
+     "avgDelayMin": 18.7
+    },
+    {
+     "name": "easyJet",
+     "flights": 13166,
+     "cancelled": 163,
+     "late3h": 85,
+     "pctLate3h": 0.64,
+     "pctCancelled": 1.22,
+     "avgDelayMin": 17.2
+    },
+    {
+     "name": "British Airways",
+     "flights": 4697,
+     "cancelled": 89,
+     "late3h": 13,
+     "pctLate3h": 0.27,
+     "pctCancelled": 1.86,
+     "avgDelayMin": 11.1
+    },
+    {
+     "name": "Aer Lingus",
+     "flights": 3209,
+     "cancelled": 35,
+     "late3h": 27,
+     "pctLate3h": 0.83,
+     "pctCancelled": 1.08,
+     "avgDelayMin": 15.6
+    },
+    {
+     "name": "Jet2",
+     "flights": 3201,
+     "cancelled": 10,
+     "late3h": 27,
+     "pctLate3h": 0.84,
+     "pctCancelled": 0.31,
+     "avgDelayMin": 23.9
+    },
+    {
+     "name": "Loganair",
+     "flights": 2303,
+     "cancelled": 87,
+     "late3h": 17,
+     "pctLate3h": 0.73,
+     "pctCancelled": 3.64,
+     "avgDelayMin": 15.8
+    },
+    {
+     "name": "KLM",
+     "flights": 1227,
+     "cancelled": 43,
+     "late3h": 4,
+     "pctLate3h": 0.35,
+     "pctCancelled": 3.39,
+     "avgDelayMin": 13.1
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Doha Hamad",
+     "flights": 450,
+     "cancelled": 44,
+     "late3h": 2,
+     "pctLate3h": 0.44,
+     "pctCancelled": 8.91,
+     "avgDelayMin": 14.1,
+     "country": "Qatar"
+    },
+    {
+     "name": "Sumburgh",
+     "flights": 427,
+     "cancelled": 28,
+     "late3h": 2,
+     "pctLate3h": 0.42,
+     "pctCancelled": 6.15,
+     "avgDelayMin": 13,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Kirkwall",
+     "flights": 447,
+     "cancelled": 27,
+     "late3h": 3,
+     "pctLate3h": 0.75,
+     "pctCancelled": 5.7,
+     "avgDelayMin": 13.6,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1901,
+     "cancelled": 61,
+     "late3h": 7,
+     "pctLate3h": 0.38,
+     "pctCancelled": 3.11,
+     "avgDelayMin": 14.8,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Frankfurt",
+     "flights": 769,
+     "cancelled": 26,
+     "late3h": 1,
+     "pctLate3h": 0.12,
+     "pctCancelled": 3.27,
+     "avgDelayMin": 11.1,
+     "country": "Germany"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Dublin",
+     "flights": 3556,
+     "cancelled": 22,
+     "late3h": 19,
+     "pctLate3h": 0.53,
+     "pctCancelled": 0.61,
+     "avgDelayMin": 14.8,
+     "country": "Ireland"
+    },
+    {
+     "name": "Heathrow",
+     "flights": 3006,
+     "cancelled": 51,
+     "late3h": 11,
+     "pctLate3h": 0.36,
+     "pctCancelled": 1.67,
+     "avgDelayMin": 11.2,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1901,
+     "cancelled": 61,
+     "late3h": 7,
+     "pctLate3h": 0.38,
+     "pctCancelled": 3.11,
+     "avgDelayMin": 14.8,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Stansted",
+     "flights": 1777,
+     "cancelled": 10,
+     "late3h": 16,
+     "pctLate3h": 0.89,
+     "pctCancelled": 0.56,
+     "avgDelayMin": 16.2,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "London City",
+     "flights": 1605,
+     "cancelled": 38,
+     "late3h": 2,
+     "pctLate3h": 0.12,
+     "pctCancelled": 2.31,
+     "avgDelayMin": 10.1,
+     "country": "United Kingdom"
+    }
+   ],
+   "routeCount": 46,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 3609,
+     "cancelled": 76,
+     "late3h": 22,
+     "pctLate3h": 0.6,
+     "pctCancelled": 2.06,
+     "avgDelayMin": 13.6
+    },
+    {
+     "month": "202602",
+     "flights": 3685,
+     "cancelled": 26,
+     "late3h": 20,
+     "pctLate3h": 0.54,
+     "pctCancelled": 0.7,
+     "avgDelayMin": 11.7
+    },
+    {
+     "month": "202603",
+     "flights": 4419,
+     "cancelled": 91,
+     "late3h": 22,
+     "pctLate3h": 0.51,
+     "pctCancelled": 2.02,
+     "avgDelayMin": 12.6
+    },
+    {
+     "month": "202604",
+     "flights": 5145,
+     "cancelled": 54,
+     "late3h": 10,
+     "pctLate3h": 0.19,
+     "pctCancelled": 1.04,
+     "avgDelayMin": 9.1
+    },
+    {
+     "month": "202605",
+     "flights": 5696,
+     "cancelled": 22,
+     "late3h": 12,
+     "pctLate3h": 0.21,
+     "pctCancelled": 0.38,
+     "avgDelayMin": 11.6
+    },
+    {
+     "month": "202606",
+     "flights": 5719,
+     "cancelled": 67,
+     "late3h": 54,
+     "pctLate3h": 0.95,
+     "pctCancelled": 1.16,
+     "avgDelayMin": 22.7
+    },
+    {
+     "month": "202607",
+     "flights": 5955,
+     "cancelled": 47,
+     "late3h": 39,
+     "pctLate3h": 0.65,
+     "pctCancelled": 0.78,
+     "avgDelayMin": 20.6
+    },
+    {
+     "month": "202608",
+     "flights": 5864,
+     "cancelled": 56,
+     "late3h": 54,
+     "pctLate3h": 0.91,
+     "pctCancelled": 0.95,
+     "avgDelayMin": 20.3
+    },
+    {
+     "month": "202609",
+     "flights": 5574,
+     "cancelled": 101,
+     "late3h": 55,
+     "pctLate3h": 0.98,
+     "pctCancelled": 1.78,
+     "avgDelayMin": 20.1
+    },
+    {
+     "month": "202610",
+     "flights": 5488,
+     "cancelled": 102,
+     "late3h": 42,
+     "pctLate3h": 0.77,
+     "pctCancelled": 1.82,
+     "avgDelayMin": 17.7
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.42,
+    "pctCancelled": 1.08
+   }
+  },
+  {
+   "slug": "glasgow",
+   "name": "Glasgow",
+   "arrivals": {
+    "name": "Glasgow",
+    "flights": 27652,
+    "cancelled": 576,
+    "late3h": 123,
+    "pctLate3h": 0.44,
+    "pctCancelled": 2.04,
+    "avgDelayMin": 13.6
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 27643,
+    "cancelled": 526,
+    "late3h": 129,
+    "pctLate3h": 0.47,
+    "pctCancelled": 1.87,
+    "avgDelayMin": 13.5
+   },
+   "rank": 3,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "easyJet",
+     "flights": 8568,
+     "cancelled": 118,
+     "late3h": 38,
+     "pctLate3h": 0.45,
+     "pctCancelled": 1.36,
+     "avgDelayMin": 16.3
+    },
+    {
+     "name": "British Airways",
+     "flights": 4370,
+     "cancelled": 81,
+     "late3h": 8,
+     "pctLate3h": 0.18,
+     "pctCancelled": 1.82,
+     "avgDelayMin": 10.3
+    },
+    {
+     "name": "Loganair",
+     "flights": 3995,
+     "cancelled": 296,
+     "late3h": 16,
+     "pctLate3h": 0.4,
+     "pctCancelled": 6.9,
+     "avgDelayMin": 9.8
+    },
+    {
+     "name": "Jet2",
+     "flights": 3761,
+     "cancelled": 6,
+     "late3h": 23,
+     "pctLate3h": 0.61,
+     "pctCancelled": 0.16,
+     "avgDelayMin": 16.9
+    },
+    {
+     "name": "Ryanair",
+     "flights": 2055,
+     "cancelled": 3,
+     "late3h": 7,
+     "pctLate3h": 0.34,
+     "pctCancelled": 0.15,
+     "avgDelayMin": 11.6
+    },
+    {
+     "name": "Aer Lingus",
+     "flights": 1904,
+     "cancelled": 20,
+     "late3h": 17,
+     "pctLate3h": 0.88,
+     "pctCancelled": 1.04,
+     "avgDelayMin": 13
+    },
+    {
+     "name": "KLM",
+     "flights": 1059,
+     "cancelled": 26,
+     "late3h": 2,
+     "pctLate3h": 0.23,
+     "pctCancelled": 2.4,
+     "avgDelayMin": 13.1
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Tiree",
+     "flights": 506,
+     "cancelled": 71,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 12.31,
+     "avgDelayMin": 9.1,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Barra",
+     "flights": 514,
+     "cancelled": 67,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 11.53,
+     "avgDelayMin": 11,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Islay",
+     "flights": 478,
+     "cancelled": 45,
+     "late3h": 3,
+     "pctLate3h": 0.58,
+     "pctCancelled": 8.6,
+     "avgDelayMin": 9.1,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Benbecula",
+     "flights": 386,
+     "cancelled": 27,
+     "late3h": 2,
+     "pctLate3h": 0.5,
+     "pctCancelled": 6.54,
+     "avgDelayMin": 13.1,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Campbeltown",
+     "flights": 424,
+     "cancelled": 32,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 7.02,
+     "avgDelayMin": 5.8,
+     "country": "United Kingdom"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Heathrow",
+     "flights": 2844,
+     "cancelled": 52,
+     "late3h": 6,
+     "pctLate3h": 0.2,
+     "pctCancelled": 1.8,
+     "avgDelayMin": 10.7,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Dublin",
+     "flights": 2322,
+     "cancelled": 14,
+     "late3h": 7,
+     "pctLate3h": 0.3,
+     "pctCancelled": 0.6,
+     "avgDelayMin": 11.6,
+     "country": "Ireland"
+    },
+    {
+     "name": "Gatwick",
+     "flights": 1464,
+     "cancelled": 13,
+     "late3h": 4,
+     "pctLate3h": 0.27,
+     "pctCancelled": 0.88,
+     "avgDelayMin": 11.8,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1202,
+     "cancelled": 39,
+     "late3h": 3,
+     "pctLate3h": 0.29,
+     "pctCancelled": 3.14,
+     "avgDelayMin": 13,
+     "country": "Netherlands"
+    },
+    {
+     "name": "London City",
+     "flights": 1185,
+     "cancelled": 23,
+     "late3h": 1,
+     "pctLate3h": 0.08,
+     "pctCancelled": 1.9,
+     "avgDelayMin": 10.4,
+     "country": "United Kingdom"
+    }
+   ],
+   "routeCount": 27,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 2114,
+     "cancelled": 75,
+     "late3h": 14,
+     "pctLate3h": 0.65,
+     "pctCancelled": 3.43,
+     "avgDelayMin": 13.2
+    },
+    {
+     "month": "202602",
+     "flights": 2114,
+     "cancelled": 22,
+     "late3h": 6,
+     "pctLate3h": 0.28,
+     "pctCancelled": 1.03,
+     "avgDelayMin": 10.1
+    },
+    {
+     "month": "202603",
+     "flights": 2498,
+     "cancelled": 55,
+     "late3h": 15,
+     "pctLate3h": 0.59,
+     "pctCancelled": 2.15,
+     "avgDelayMin": 11.8
+    },
+    {
+     "month": "202604",
+     "flights": 2804,
+     "cancelled": 28,
+     "late3h": 5,
+     "pctLate3h": 0.18,
+     "pctCancelled": 0.99,
+     "avgDelayMin": 8.5
+    },
+    {
+     "month": "202605",
+     "flights": 3121,
+     "cancelled": 29,
+     "late3h": 6,
+     "pctLate3h": 0.19,
+     "pctCancelled": 0.92,
+     "avgDelayMin": 10.8
+    },
+    {
+     "month": "202606",
+     "flights": 2993,
+     "cancelled": 50,
+     "late3h": 13,
+     "pctLate3h": 0.43,
+     "pctCancelled": 1.64,
+     "avgDelayMin": 15.1
+    },
+    {
+     "month": "202607",
+     "flights": 3034,
+     "cancelled": 74,
+     "late3h": 13,
+     "pctLate3h": 0.42,
+     "pctCancelled": 2.38,
+     "avgDelayMin": 15.5
+    },
+    {
+     "month": "202608",
+     "flights": 3052,
+     "cancelled": 43,
+     "late3h": 14,
+     "pctLate3h": 0.46,
+     "pctCancelled": 1.39,
+     "avgDelayMin": 15.8
+    },
+    {
+     "month": "202609",
+     "flights": 3001,
+     "cancelled": 87,
+     "late3h": 27,
+     "pctLate3h": 0.91,
+     "pctCancelled": 2.82,
+     "avgDelayMin": 17.8
+    },
+    {
+     "month": "202610",
+     "flights": 2921,
+     "cancelled": 113,
+     "late3h": 10,
+     "pctLate3h": 0.36,
+     "pctCancelled": 3.72,
+     "avgDelayMin": 16.2
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.36,
+    "pctCancelled": 1.67
+   }
+  },
+  {
+   "slug": "leeds-bradford",
+   "name": "Leeds Bradford",
+   "arrivals": {
+    "name": "Leeds Bradford",
+    "flights": 14395,
+    "cancelled": 160,
+    "late3h": 107,
+    "pctLate3h": 0.74,
+    "pctCancelled": 1.1,
+    "avgDelayMin": 16.5
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 14447,
+    "cancelled": 130,
+    "late3h": 96,
+    "pctLate3h": 0.67,
+    "pctCancelled": 0.89,
+    "avgDelayMin": 16.2
+   },
+   "rank": 9,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "Jet2",
+     "flights": 6533,
+     "cancelled": 44,
+     "late3h": 66,
+     "pctLate3h": 1.01,
+     "pctCancelled": 0.67,
+     "avgDelayMin": 21
+    },
+    {
+     "name": "Ryanair",
+     "flights": 4354,
+     "cancelled": 35,
+     "late3h": 24,
+     "pctLate3h": 0.54,
+     "pctCancelled": 0.8,
+     "avgDelayMin": 13.5
+    },
+    {
+     "name": "Aer Lingus",
+     "flights": 1742,
+     "cancelled": 42,
+     "late3h": 12,
+     "pctLate3h": 0.67,
+     "pctCancelled": 2.35,
+     "avgDelayMin": 12.1
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Amsterdam",
+     "flights": 883,
+     "cancelled": 31,
+     "late3h": 1,
+     "pctLate3h": 0.09,
+     "pctCancelled": 3.39,
+     "avgDelayMin": 9.4,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Belfast City (George Best)",
+     "flights": 1055,
+     "cancelled": 19,
+     "late3h": 6,
+     "pctLate3h": 0.56,
+     "pctCancelled": 1.77,
+     "avgDelayMin": 10.6,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Dublin",
+     "flights": 1554,
+     "cancelled": 25,
+     "late3h": 8,
+     "pctLate3h": 0.5,
+     "pctCancelled": 1.58,
+     "avgDelayMin": 14.2,
+     "country": "Ireland"
+    },
+    {
+     "name": "Faro",
+     "flights": 615,
+     "cancelled": 7,
+     "late3h": 5,
+     "pctLate3h": 0.81,
+     "pctCancelled": 1.13,
+     "avgDelayMin": 16.7,
+     "country": "Portugal"
+    },
+    {
+     "name": "Malaga",
+     "flights": 865,
+     "cancelled": 8,
+     "late3h": 6,
+     "pctLate3h": 0.69,
+     "pctCancelled": 0.92,
+     "avgDelayMin": 17,
+     "country": "Spain"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Dublin",
+     "flights": 1554,
+     "cancelled": 25,
+     "late3h": 8,
+     "pctLate3h": 0.5,
+     "pctCancelled": 1.58,
+     "avgDelayMin": 14.2,
+     "country": "Ireland"
+    },
+    {
+     "name": "Alicante",
+     "flights": 1118,
+     "cancelled": 3,
+     "late3h": 9,
+     "pctLate3h": 0.81,
+     "pctCancelled": 0.27,
+     "avgDelayMin": 15.5,
+     "country": "Spain"
+    },
+    {
+     "name": "Belfast City (George Best)",
+     "flights": 1055,
+     "cancelled": 19,
+     "late3h": 6,
+     "pctLate3h": 0.56,
+     "pctCancelled": 1.77,
+     "avgDelayMin": 10.6,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Palma de Mallorca",
+     "flights": 985,
+     "cancelled": 7,
+     "late3h": 9,
+     "pctLate3h": 0.9,
+     "pctCancelled": 0.71,
+     "avgDelayMin": 26.4,
+     "country": "Spain"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 883,
+     "cancelled": 31,
+     "late3h": 1,
+     "pctLate3h": 0.09,
+     "pctCancelled": 3.39,
+     "avgDelayMin": 9.4,
+     "country": "Netherlands"
+    }
+   ],
+   "routeCount": 10,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 763,
+     "cancelled": 29,
+     "late3h": 4,
+     "pctLate3h": 0.5,
+     "pctCancelled": 3.66,
+     "avgDelayMin": 15.4
+    },
+    {
+     "month": "202602",
+     "flights": 815,
+     "cancelled": 7,
+     "late3h": 15,
+     "pctLate3h": 1.8,
+     "pctCancelled": 0.85,
+     "avgDelayMin": 15.7
+    },
+    {
+     "month": "202603",
+     "flights": 1043,
+     "cancelled": 27,
+     "late3h": 3,
+     "pctLate3h": 0.27,
+     "pctCancelled": 2.52,
+     "avgDelayMin": 9.7
+    },
+    {
+     "month": "202604",
+     "flights": 1389,
+     "cancelled": 11,
+     "late3h": 6,
+     "pctLate3h": 0.43,
+     "pctCancelled": 0.79,
+     "avgDelayMin": 11
+    },
+    {
+     "month": "202605",
+     "flights": 1728,
+     "cancelled": 0,
+     "late3h": 5,
+     "pctLate3h": 0.29,
+     "pctCancelled": 0,
+     "avgDelayMin": 12.2
+    },
+    {
+     "month": "202606",
+     "flights": 1759,
+     "cancelled": 7,
+     "late3h": 11,
+     "pctLate3h": 0.62,
+     "pctCancelled": 0.4,
+     "avgDelayMin": 21.6
+    },
+    {
+     "month": "202607",
+     "flights": 1836,
+     "cancelled": 3,
+     "late3h": 9,
+     "pctLate3h": 0.49,
+     "pctCancelled": 0.16,
+     "avgDelayMin": 17.8
+    },
+    {
+     "month": "202608",
+     "flights": 1846,
+     "cancelled": 10,
+     "late3h": 19,
+     "pctLate3h": 1.02,
+     "pctCancelled": 0.54,
+     "avgDelayMin": 20.3
+    },
+    {
+     "month": "202609",
+     "flights": 1706,
+     "cancelled": 24,
+     "late3h": 17,
+     "pctLate3h": 1.03,
+     "pctCancelled": 1.39,
+     "avgDelayMin": 19.2
+    },
+    {
+     "month": "202610",
+     "flights": 1510,
+     "cancelled": 42,
+     "late3h": 18,
+     "pctLate3h": 1.22,
+     "pctCancelled": 2.71,
+     "avgDelayMin": 16.5
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.64,
+    "pctCancelled": 1.26
+   }
+  },
+  {
+   "slug": "liverpool",
+   "name": "Liverpool (John Lennon)",
+   "arrivals": {
+    "name": "Liverpool (John Lennon)",
+    "flights": 16983,
+    "cancelled": 163,
+    "late3h": 92,
+    "pctLate3h": 0.54,
+    "pctCancelled": 0.95,
+    "avgDelayMin": 14
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 17009,
+    "cancelled": 120,
+    "late3h": 78,
+    "pctLate3h": 0.46,
+    "pctCancelled": 0.7,
+    "avgDelayMin": 10.5
+   },
+   "rank": 13,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "easyJet",
+     "flights": 6797,
+     "cancelled": 104,
+     "late3h": 30,
+     "pctLate3h": 0.45,
+     "pctCancelled": 1.51,
+     "avgDelayMin": 14.2
+    },
+    {
+     "name": "Ryanair",
+     "flights": 6492,
+     "cancelled": 18,
+     "late3h": 37,
+     "pctLate3h": 0.57,
+     "pctCancelled": 0.28,
+     "avgDelayMin": 13.5
+    },
+    {
+     "name": "Jet2",
+     "flights": 2206,
+     "cancelled": 11,
+     "late3h": 14,
+     "pctLate3h": 0.63,
+     "pctCancelled": 0.5,
+     "avgDelayMin": 15.9
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Isle of Man",
+     "flights": 825,
+     "cancelled": 26,
+     "late3h": 6,
+     "pctLate3h": 0.69,
+     "pctCancelled": 3.06,
+     "avgDelayMin": 13.1,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Belfast City (George Best)",
+     "flights": 315,
+     "cancelled": 5,
+     "late3h": 1,
+     "pctLate3h": 0.32,
+     "pctCancelled": 1.56,
+     "avgDelayMin": 8.7,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Belfast International",
+     "flights": 1061,
+     "cancelled": 16,
+     "late3h": 1,
+     "pctLate3h": 0.09,
+     "pctCancelled": 1.49,
+     "avgDelayMin": 11.7,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Barcelona",
+     "flights": 309,
+     "cancelled": 1,
+     "late3h": 3,
+     "pctLate3h": 0.97,
+     "pctCancelled": 0.32,
+     "avgDelayMin": 17.5,
+     "country": "Spain"
+    },
+    {
+     "name": "Dublin",
+     "flights": 2007,
+     "cancelled": 10,
+     "late3h": 13,
+     "pctLate3h": 0.64,
+     "pctCancelled": 0.5,
+     "avgDelayMin": 11.9,
+     "country": "Ireland"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Dublin",
+     "flights": 2007,
+     "cancelled": 10,
+     "late3h": 13,
+     "pctLate3h": 0.64,
+     "pctCancelled": 0.5,
+     "avgDelayMin": 11.9,
+     "country": "Ireland"
+    },
+    {
+     "name": "Alicante",
+     "flights": 1167,
+     "cancelled": 7,
+     "late3h": 1,
+     "pctLate3h": 0.09,
+     "pctCancelled": 0.6,
+     "avgDelayMin": 14,
+     "country": "Spain"
+    },
+    {
+     "name": "Belfast International",
+     "flights": 1061,
+     "cancelled": 16,
+     "late3h": 1,
+     "pctLate3h": 0.09,
+     "pctCancelled": 1.49,
+     "avgDelayMin": 11.7,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Malaga",
+     "flights": 946,
+     "cancelled": 6,
+     "late3h": 1,
+     "pctLate3h": 0.11,
+     "pctCancelled": 0.63,
+     "avgDelayMin": 13.1,
+     "country": "Spain"
+    },
+    {
+     "name": "Palma de Mallorca",
+     "flights": 867,
+     "cancelled": 3,
+     "late3h": 7,
+     "pctLate3h": 0.8,
+     "pctCancelled": 0.34,
+     "avgDelayMin": 20.6,
+     "country": "Spain"
+    }
+   ],
+   "routeCount": 13,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 1074,
+     "cancelled": 59,
+     "late3h": 17,
+     "pctLate3h": 1.54,
+     "pctCancelled": 5.21,
+     "avgDelayMin": 17.6
+    },
+    {
+     "month": "202602",
+     "flights": 1226,
+     "cancelled": 5,
+     "late3h": 9,
+     "pctLate3h": 0.73,
+     "pctCancelled": 0.41,
+     "avgDelayMin": 10.9
+    },
+    {
+     "month": "202603",
+     "flights": 1540,
+     "cancelled": 16,
+     "late3h": 7,
+     "pctLate3h": 0.44,
+     "pctCancelled": 1.03,
+     "avgDelayMin": 11.5
+    },
+    {
+     "month": "202604",
+     "flights": 1690,
+     "cancelled": 7,
+     "late3h": 3,
+     "pctLate3h": 0.18,
+     "pctCancelled": 0.41,
+     "avgDelayMin": 6.9
+    },
+    {
+     "month": "202605",
+     "flights": 1820,
+     "cancelled": 5,
+     "late3h": 1,
+     "pctLate3h": 0.05,
+     "pctCancelled": 0.27,
+     "avgDelayMin": 11.1
+    },
+    {
+     "month": "202606",
+     "flights": 1875,
+     "cancelled": 14,
+     "late3h": 11,
+     "pctLate3h": 0.58,
+     "pctCancelled": 0.74,
+     "avgDelayMin": 14.5
+    },
+    {
+     "month": "202607",
+     "flights": 1937,
+     "cancelled": 8,
+     "late3h": 9,
+     "pctLate3h": 0.46,
+     "pctCancelled": 0.41,
+     "avgDelayMin": 14.8
+    },
+    {
+     "month": "202608",
+     "flights": 2015,
+     "cancelled": 8,
+     "late3h": 17,
+     "pctLate3h": 0.84,
+     "pctCancelled": 0.4,
+     "avgDelayMin": 19.3
+    },
+    {
+     "month": "202609",
+     "flights": 1919,
+     "cancelled": 24,
+     "late3h": 14,
+     "pctLate3h": 0.73,
+     "pctCancelled": 1.24,
+     "avgDelayMin": 16.9
+    },
+    {
+     "month": "202610",
+     "flights": 1887,
+     "cancelled": 17,
+     "late3h": 5,
+     "pctLate3h": 0.26,
+     "pctCancelled": 0.89,
+     "avgDelayMin": 15.2
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.58,
+    "pctCancelled": 0.9
+   }
+  },
+  {
+   "slug": "gatwick",
+   "name": "Gatwick",
+   "arrivals": {
+    "name": "Gatwick",
+    "flights": 105363,
+    "cancelled": 1482,
+    "late3h": 828,
+    "pctLate3h": 0.79,
+    "pctCancelled": 1.39,
+    "avgDelayMin": 17.4
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 105386,
+    "cancelled": 1208,
+    "late3h": 553,
+    "pctLate3h": 0.52,
+    "pctCancelled": 1.13,
+    "avgDelayMin": 17
+   },
+   "rank": 7,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "easyJet",
+     "flights": 52508,
+     "cancelled": 758,
+     "late3h": 436,
+     "pctLate3h": 0.83,
+     "pctCancelled": 1.42,
+     "avgDelayMin": 18.5
+    },
+    {
+     "name": "British Airways",
+     "flights": 14707,
+     "cancelled": 263,
+     "late3h": 177,
+     "pctLate3h": 1.2,
+     "pctCancelled": 1.76,
+     "avgDelayMin": 21.7
+    },
+    {
+     "name": "Vueling",
+     "flights": 6079,
+     "cancelled": 36,
+     "late3h": 20,
+     "pctLate3h": 0.33,
+     "pctCancelled": 0.59,
+     "avgDelayMin": 9.7
+    },
+    {
+     "name": "Norwegian",
+     "flights": 4440,
+     "cancelled": 32,
+     "late3h": 5,
+     "pctLate3h": 0.11,
+     "pctCancelled": 0.72,
+     "avgDelayMin": 8.2
+    },
+    {
+     "name": "Ryanair",
+     "flights": 3514,
+     "cancelled": 5,
+     "late3h": 11,
+     "pctLate3h": 0.31,
+     "pctCancelled": 0.14,
+     "avgDelayMin": 11.7
+    },
+    {
+     "name": "Wizz Air",
+     "flights": 3156,
+     "cancelled": 46,
+     "late3h": 24,
+     "pctLate3h": 0.76,
+     "pctCancelled": 1.44,
+     "avgDelayMin": 16.9
+    },
+    {
+     "name": "Jet2",
+     "flights": 2044,
+     "cancelled": 5,
+     "late3h": 22,
+     "pctLate3h": 1.07,
+     "pctCancelled": 0.24,
+     "avgDelayMin": 31.2
+    },
+    {
+     "name": "Aurigny",
+     "flights": 1772,
+     "cancelled": 62,
+     "late3h": 6,
+     "pctLate3h": 0.32,
+     "pctCancelled": 3.38,
+     "avgDelayMin": 12.9
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Catania (Fontanarossa)",
+     "flights": 583,
+     "cancelled": 50,
+     "late3h": 13,
+     "pctLate3h": 2.2,
+     "pctCancelled": 7.9,
+     "avgDelayMin": 29.7,
+     "country": "Italy"
+    },
+    {
+     "name": "Dubai",
+     "flights": 945,
+     "cancelled": 63,
+     "late3h": 1,
+     "pctLate3h": 0.09,
+     "pctCancelled": 6.25,
+     "avgDelayMin": 14.3,
+     "country": "United Arab Emirates"
+    },
+    {
+     "name": "Funchal",
+     "flights": 828,
+     "cancelled": 37,
+     "late3h": 6,
+     "pctLate3h": 0.7,
+     "pctCancelled": 4.28,
+     "avgDelayMin": 15.5,
+     "country": "Portugal (Madeira)"
+    },
+    {
+     "name": "Berlin Brandenburg",
+     "flights": 819,
+     "cancelled": 28,
+     "late3h": 10,
+     "pctLate3h": 1.2,
+     "pctCancelled": 3.31,
+     "avgDelayMin": 15.9,
+     "country": "Germany"
+    },
+    {
+     "name": "Gibraltar",
+     "flights": 310,
+     "cancelled": 9,
+     "late3h": 5,
+     "pctLate3h": 1.54,
+     "pctCancelled": 2.82,
+     "avgDelayMin": 17.6,
+     "country": "Gibraltar"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Barcelona",
+     "flights": 3318,
+     "cancelled": 28,
+     "late3h": 24,
+     "pctLate3h": 0.71,
+     "pctCancelled": 0.84,
+     "avgDelayMin": 14.3,
+     "country": "Spain"
+    },
+    {
+     "name": "Malaga",
+     "flights": 3159,
+     "cancelled": 36,
+     "late3h": 30,
+     "pctLate3h": 0.94,
+     "pctCancelled": 1.13,
+     "avgDelayMin": 18,
+     "country": "Spain"
+    },
+    {
+     "name": "Dublin",
+     "flights": 2632,
+     "cancelled": 5,
+     "late3h": 10,
+     "pctLate3h": 0.38,
+     "pctCancelled": 0.19,
+     "avgDelayMin": 13.1,
+     "country": "Ireland"
+    },
+    {
+     "name": "Alicante",
+     "flights": 2406,
+     "cancelled": 9,
+     "late3h": 18,
+     "pctLate3h": 0.75,
+     "pctCancelled": 0.37,
+     "avgDelayMin": 19.1,
+     "country": "Spain"
+    },
+    {
+     "name": "Faro",
+     "flights": 2363,
+     "cancelled": 21,
+     "late3h": 13,
+     "pctLate3h": 0.55,
+     "pctCancelled": 0.88,
+     "avgDelayMin": 14.2,
+     "country": "Portugal"
+    }
+   ],
+   "routeCount": 106,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 7290,
+     "cancelled": 109,
+     "late3h": 86,
+     "pctLate3h": 1.18,
+     "pctCancelled": 1.47,
+     "avgDelayMin": 16.1
+    },
+    {
+     "month": "202602",
+     "flights": 7860,
+     "cancelled": 78,
+     "late3h": 49,
+     "pctLate3h": 0.63,
+     "pctCancelled": 0.98,
+     "avgDelayMin": 12.1
+    },
+    {
+     "month": "202603",
+     "flights": 9375,
+     "cancelled": 207,
+     "late3h": 43,
+     "pctLate3h": 0.46,
+     "pctCancelled": 2.16,
+     "avgDelayMin": 11.6
+    },
+    {
+     "month": "202604",
+     "flights": 10394,
+     "cancelled": 79,
+     "late3h": 31,
+     "pctLate3h": 0.29,
+     "pctCancelled": 0.75,
+     "avgDelayMin": 8.5
+    },
+    {
+     "month": "202605",
+     "flights": 11462,
+     "cancelled": 52,
+     "late3h": 52,
+     "pctLate3h": 0.45,
+     "pctCancelled": 0.45,
+     "avgDelayMin": 12.4
+    },
+    {
+     "month": "202606",
+     "flights": 11460,
+     "cancelled": 175,
+     "late3h": 125,
+     "pctLate3h": 1.09,
+     "pctCancelled": 1.5,
+     "avgDelayMin": 22
+    },
+    {
+     "month": "202607",
+     "flights": 12297,
+     "cancelled": 136,
+     "late3h": 104,
+     "pctLate3h": 0.84,
+     "pctCancelled": 1.09,
+     "avgDelayMin": 22
+    },
+    {
+     "month": "202608",
+     "flights": 12491,
+     "cancelled": 186,
+     "late3h": 123,
+     "pctLate3h": 0.98,
+     "pctCancelled": 1.47,
+     "avgDelayMin": 25.1
+    },
+    {
+     "month": "202609",
+     "flights": 11597,
+     "cancelled": 301,
+     "late3h": 114,
+     "pctLate3h": 0.98,
+     "pctCancelled": 2.53,
+     "avgDelayMin": 19.9
+    },
+    {
+     "month": "202610",
+     "flights": 11137,
+     "cancelled": 159,
+     "late3h": 102,
+     "pctLate3h": 0.92,
+     "pctCancelled": 1.41,
+     "avgDelayMin": 19.7
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.74,
+    "pctCancelled": 0.96
+   }
+  },
+  {
+   "slug": "heathrow",
+   "name": "Heathrow",
+   "arrivals": {
+    "name": "Heathrow",
+    "flights": 194617,
+    "cancelled": 3563,
+    "late3h": 1331,
+    "pctLate3h": 0.68,
+    "pctCancelled": 1.8,
+    "avgDelayMin": 13.6
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 194671,
+    "cancelled": 3615,
+    "late3h": 816,
+    "pctLate3h": 0.42,
+    "pctCancelled": 1.82,
+    "avgDelayMin": 12.7
+   },
+   "rank": 4,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "British Airways",
+     "flights": 98113,
+     "cancelled": 1826,
+     "late3h": 644,
+     "pctLate3h": 0.66,
+     "pctCancelled": 1.83,
+     "avgDelayMin": 13.4
+    },
+    {
+     "name": "Virgin Atlantic",
+     "flights": 9286,
+     "cancelled": 204,
+     "late3h": 44,
+     "pctLate3h": 0.48,
+     "pctCancelled": 2.15,
+     "avgDelayMin": 10.4
+    },
+    {
+     "name": "American Airlines",
+     "flights": 6020,
+     "cancelled": 177,
+     "late3h": 139,
+     "pctLate3h": 2.31,
+     "pctCancelled": 2.86,
+     "avgDelayMin": 25
+    },
+    {
+     "name": "Aer Lingus",
+     "flights": 5816,
+     "cancelled": 34,
+     "late3h": 8,
+     "pctLate3h": 0.14,
+     "pctCancelled": 0.58,
+     "avgDelayMin": 7.9
+    },
+    {
+     "name": "United Airlines",
+     "flights": 5731,
+     "cancelled": 112,
+     "late3h": 133,
+     "pctLate3h": 2.33,
+     "pctCancelled": 1.92,
+     "avgDelayMin": 19.5
+    },
+    {
+     "name": "Lufthansa",
+     "flights": 5586,
+     "cancelled": 193,
+     "late3h": 4,
+     "pctLate3h": 0.07,
+     "pctCancelled": 3.34,
+     "avgDelayMin": 9.2
+    },
+    {
+     "name": "SAS",
+     "flights": 4007,
+     "cancelled": 86,
+     "late3h": 2,
+     "pctLate3h": 0.05,
+     "pctCancelled": 2.1,
+     "avgDelayMin": 7.6
+    },
+    {
+     "name": "Swiss",
+     "flights": 3581,
+     "cancelled": 36,
+     "late3h": 4,
+     "pctLate3h": 0.11,
+     "pctCancelled": 1,
+     "avgDelayMin": 11
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Kuwait",
+     "flights": 373,
+     "cancelled": 87,
+     "late3h": 4,
+     "pctLate3h": 1.07,
+     "pctCancelled": 18.91,
+     "avgDelayMin": 12.9,
+     "country": "Kuwait"
+    },
+    {
+     "name": "Bahrain",
+     "flights": 555,
+     "cancelled": 60,
+     "late3h": 4,
+     "pctLate3h": 0.72,
+     "pctCancelled": 9.76,
+     "avgDelayMin": 18,
+     "country": "Bahrain"
+    },
+    {
+     "name": "Riyadh",
+     "flights": 1122,
+     "cancelled": 79,
+     "late3h": 11,
+     "pctLate3h": 0.97,
+     "pctCancelled": 6.58,
+     "avgDelayMin": 17.3,
+     "country": "Saudi Arabia"
+    },
+    {
+     "name": "New York (Newark)",
+     "flights": 2573,
+     "cancelled": 99,
+     "late3h": 73,
+     "pctLate3h": 2.84,
+     "pctCancelled": 3.71,
+     "avgDelayMin": 21.6,
+     "country": "USA"
+    },
+    {
+     "name": "Tel Aviv",
+     "flights": 539,
+     "cancelled": 33,
+     "late3h": 3,
+     "pctLate3h": 0.55,
+     "pctCancelled": 5.77,
+     "avgDelayMin": 10.4,
+     "country": "Israel"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "New York (JFK)",
+     "flights": 6026,
+     "cancelled": 187,
+     "late3h": 53,
+     "pctLate3h": 0.88,
+     "pctCancelled": 3.01,
+     "avgDelayMin": 11.5,
+     "country": "USA"
+    },
+    {
+     "name": "Dublin",
+     "flights": 5258,
+     "cancelled": 59,
+     "late3h": 16,
+     "pctLate3h": 0.29,
+     "pctCancelled": 1.11,
+     "avgDelayMin": 10.5,
+     "country": "Ireland"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 4401,
+     "cancelled": 148,
+     "late3h": 20,
+     "pctLate3h": 0.46,
+     "pctCancelled": 3.25,
+     "avgDelayMin": 13.2,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Frankfurt",
+     "flights": 4040,
+     "cancelled": 132,
+     "late3h": 7,
+     "pctLate3h": 0.17,
+     "pctCancelled": 3.16,
+     "avgDelayMin": 10.7,
+     "country": "Germany"
+    },
+    {
+     "name": "Madrid",
+     "flights": 3906,
+     "cancelled": 57,
+     "late3h": 9,
+     "pctLate3h": 0.23,
+     "pctCancelled": 1.44,
+     "avgDelayMin": 10.3,
+     "country": "Spain"
+    }
+   ],
+   "routeCount": 141,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 19116,
+     "cancelled": 367,
+     "late3h": 151,
+     "pctLate3h": 0.79,
+     "pctCancelled": 1.88,
+     "avgDelayMin": 16.3
+    },
+    {
+     "month": "202602",
+     "flights": 17581,
+     "cancelled": 277,
+     "late3h": 93,
+     "pctLate3h": 0.53,
+     "pctCancelled": 1.55,
+     "avgDelayMin": 10.5
+    },
+    {
+     "month": "202603",
+     "flights": 19203,
+     "cancelled": 549,
+     "late3h": 110,
+     "pctLate3h": 0.57,
+     "pctCancelled": 2.78,
+     "avgDelayMin": 10.6
+    },
+    {
+     "month": "202604",
+     "flights": 19163,
+     "cancelled": 313,
+     "late3h": 56,
+     "pctLate3h": 0.29,
+     "pctCancelled": 1.61,
+     "avgDelayMin": 9.8
+    },
+    {
+     "month": "202605",
+     "flights": 20108,
+     "cancelled": 237,
+     "late3h": 131,
+     "pctLate3h": 0.65,
+     "pctCancelled": 1.16,
+     "avgDelayMin": 13.1
+    },
+    {
+     "month": "202606",
+     "flights": 19511,
+     "cancelled": 348,
+     "late3h": 139,
+     "pctLate3h": 0.71,
+     "pctCancelled": 1.75,
+     "avgDelayMin": 16
+    },
+    {
+     "month": "202607",
+     "flights": 20399,
+     "cancelled": 285,
+     "late3h": 152,
+     "pctLate3h": 0.74,
+     "pctCancelled": 1.38,
+     "avgDelayMin": 14
+    },
+    {
+     "month": "202608",
+     "flights": 20423,
+     "cancelled": 256,
+     "late3h": 136,
+     "pctLate3h": 0.67,
+     "pctCancelled": 1.24,
+     "avgDelayMin": 14.5
+    },
+    {
+     "month": "202609",
+     "flights": 19311,
+     "cancelled": 530,
+     "late3h": 220,
+     "pctLate3h": 1.14,
+     "pctCancelled": 2.67,
+     "avgDelayMin": 17.2
+    },
+    {
+     "month": "202610",
+     "flights": 19802,
+     "cancelled": 401,
+     "late3h": 143,
+     "pctLate3h": 0.72,
+     "pctCancelled": 1.98,
+     "avgDelayMin": 14
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.62,
+    "pctCancelled": 1.45
+   }
+  },
+  {
+   "slug": "london-city",
+   "name": "London City",
+   "arrivals": {
+    "name": "London City",
+    "flights": 18502,
+    "cancelled": 479,
+    "late3h": 74,
+    "pctLate3h": 0.4,
+    "pctCancelled": 2.52,
+    "avgDelayMin": 12.1
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 18626,
+    "cancelled": 472,
+    "late3h": 43,
+    "pctLate3h": 0.23,
+    "pctCancelled": 2.47,
+    "avgDelayMin": 16.5
+   },
+   "rank": 2,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "British Airways",
+     "flights": 12049,
+     "cancelled": 295,
+     "late3h": 71,
+     "pctLate3h": 0.59,
+     "pctCancelled": 2.39,
+     "avgDelayMin": 14.6
+    },
+    {
+     "name": "KLM",
+     "flights": 1693,
+     "cancelled": 56,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 3.2,
+     "avgDelayMin": 6.1
+    },
+    {
+     "name": "ITA Airways",
+     "flights": 1364,
+     "cancelled": 10,
+     "late3h": 1,
+     "pctLate3h": 0.07,
+     "pctCancelled": 0.73,
+     "avgDelayMin": 5.1
+    },
+    {
+     "name": "Luxair",
+     "flights": 1279,
+     "cancelled": 26,
+     "late3h": 2,
+     "pctLate3h": 0.16,
+     "pctCancelled": 1.99,
+     "avgDelayMin": 10.1
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Guernsey",
+     "flights": 341,
+     "cancelled": 34,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 9.07,
+     "avgDelayMin": 6.7,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Florence",
+     "flights": 557,
+     "cancelled": 21,
+     "late3h": 9,
+     "pctLate3h": 1.55,
+     "pctCancelled": 3.63,
+     "avgDelayMin": 26,
+     "country": "Italy"
+    },
+    {
+     "name": "Nice",
+     "flights": 495,
+     "cancelled": 12,
+     "late3h": 9,
+     "pctLate3h": 1.76,
+     "pctCancelled": 2.37,
+     "avgDelayMin": 33.5,
+     "country": "France"
+    },
+    {
+     "name": "Berlin Brandenburg",
+     "flights": 877,
+     "cancelled": 27,
+     "late3h": 6,
+     "pctLate3h": 0.65,
+     "pctCancelled": 2.99,
+     "avgDelayMin": 14.9,
+     "country": "Germany"
+    },
+    {
+     "name": "Frankfurt",
+     "flights": 556,
+     "cancelled": 21,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 3.64,
+     "avgDelayMin": 5.9,
+     "country": "Germany"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Amsterdam",
+     "flights": 2936,
+     "cancelled": 90,
+     "late3h": 7,
+     "pctLate3h": 0.23,
+     "pctCancelled": 2.97,
+     "avgDelayMin": 8.7,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Milan (Linate)",
+     "flights": 1857,
+     "cancelled": 24,
+     "late3h": 2,
+     "pctLate3h": 0.1,
+     "pctCancelled": 1.28,
+     "avgDelayMin": 6.8,
+     "country": "Italy"
+    },
+    {
+     "name": "Zurich",
+     "flights": 1636,
+     "cancelled": 36,
+     "late3h": 3,
+     "pctLate3h": 0.17,
+     "pctCancelled": 2.15,
+     "avgDelayMin": 13.8,
+     "country": "Switzerland"
+    },
+    {
+     "name": "Edinburgh",
+     "flights": 1602,
+     "cancelled": 36,
+     "late3h": 7,
+     "pctLate3h": 0.43,
+     "pctCancelled": 2.2,
+     "avgDelayMin": 9.5,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Dublin",
+     "flights": 1351,
+     "cancelled": 28,
+     "late3h": 5,
+     "pctLate3h": 0.36,
+     "pctCancelled": 2.03,
+     "avgDelayMin": 8.9,
+     "country": "Ireland"
+    }
+   ],
+   "routeCount": 16,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 1626,
+     "cancelled": 47,
+     "late3h": 4,
+     "pctLate3h": 0.23,
+     "pctCancelled": 2.81,
+     "avgDelayMin": 8.9
+    },
+    {
+     "month": "202602",
+     "flights": 1736,
+     "cancelled": 40,
+     "late3h": 2,
+     "pctLate3h": 0.11,
+     "pctCancelled": 2.25,
+     "avgDelayMin": 7
+    },
+    {
+     "month": "202603",
+     "flights": 2006,
+     "cancelled": 75,
+     "late3h": 15,
+     "pctLate3h": 0.77,
+     "pctCancelled": 3.6,
+     "avgDelayMin": 11.5
+    },
+    {
+     "month": "202604",
+     "flights": 1908,
+     "cancelled": 15,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 0.78,
+     "avgDelayMin": 5.8
+    },
+    {
+     "month": "202605",
+     "flights": 1855,
+     "cancelled": 31,
+     "late3h": 3,
+     "pctLate3h": 0.16,
+     "pctCancelled": 1.64,
+     "avgDelayMin": 10.4
+    },
+    {
+     "month": "202606",
+     "flights": 1904,
+     "cancelled": 71,
+     "late3h": 14,
+     "pctLate3h": 0.71,
+     "pctCancelled": 3.59,
+     "avgDelayMin": 17.2
+    },
+    {
+     "month": "202607",
+     "flights": 1956,
+     "cancelled": 56,
+     "late3h": 6,
+     "pctLate3h": 0.3,
+     "pctCancelled": 2.78,
+     "avgDelayMin": 15.4
+    },
+    {
+     "month": "202608",
+     "flights": 1686,
+     "cancelled": 55,
+     "late3h": 13,
+     "pctLate3h": 0.8,
+     "pctCancelled": 3.16,
+     "avgDelayMin": 17.8
+    },
+    {
+     "month": "202609",
+     "flights": 1926,
+     "cancelled": 67,
+     "late3h": 7,
+     "pctLate3h": 0.35,
+     "pctCancelled": 3.36,
+     "avgDelayMin": 13.9
+    },
+    {
+     "month": "202610",
+     "flights": 1899,
+     "cancelled": 22,
+     "late3h": 10,
+     "pctLate3h": 0.52,
+     "pctCancelled": 1.15,
+     "avgDelayMin": 12.5
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.28,
+    "pctCancelled": 1.51
+   }
+  },
+  {
+   "slug": "luton",
+   "name": "Luton",
+   "arrivals": {
+    "name": "Luton",
+    "flights": 46367,
+    "cancelled": 393,
+    "late3h": 319,
+    "pctLate3h": 0.69,
+    "pctCancelled": 0.84,
+    "avgDelayMin": 17.8
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 46434,
+    "cancelled": 285,
+    "late3h": 252,
+    "pctLate3h": 0.54,
+    "pctCancelled": 0.61,
+    "avgDelayMin": 16.1
+   },
+   "rank": 12,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "easyJet",
+     "flights": 19150,
+     "cancelled": 252,
+     "late3h": 123,
+     "pctLate3h": 0.64,
+     "pctCancelled": 1.3,
+     "avgDelayMin": 18.9
+    },
+    {
+     "name": "Wizz Air",
+     "flights": 18175,
+     "cancelled": 107,
+     "late3h": 121,
+     "pctLate3h": 0.67,
+     "pctCancelled": 0.59,
+     "avgDelayMin": 15.4
+    },
+    {
+     "name": "Ryanair",
+     "flights": 6701,
+     "cancelled": 18,
+     "late3h": 42,
+     "pctLate3h": 0.63,
+     "pctCancelled": 0.27,
+     "avgDelayMin": 17.7
+    },
+    {
+     "name": "Jet2",
+     "flights": 1579,
+     "cancelled": 11,
+     "late3h": 23,
+     "pctLate3h": 1.45,
+     "pctCancelled": 0.69,
+     "avgDelayMin": 27.3
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Milan (Malpensa)",
+     "flights": 686,
+     "cancelled": 13,
+     "late3h": 12,
+     "pctLate3h": 1.73,
+     "pctCancelled": 1.86,
+     "avgDelayMin": 24.8,
+     "country": "Italy"
+    },
+    {
+     "name": "Jersey",
+     "flights": 338,
+     "cancelled": 7,
+     "late3h": 5,
+     "pctLate3h": 1.48,
+     "pctCancelled": 2.03,
+     "avgDelayMin": 18.4,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1267,
+     "cancelled": 36,
+     "late3h": 7,
+     "pctLate3h": 0.54,
+     "pctCancelled": 2.76,
+     "avgDelayMin": 15.1,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Tel Aviv",
+     "flights": 689,
+     "cancelled": 13,
+     "late3h": 9,
+     "pctLate3h": 1.3,
+     "pctCancelled": 1.85,
+     "avgDelayMin": 29.6,
+     "country": "Israel"
+    },
+    {
+     "name": "Nice",
+     "flights": 330,
+     "cancelled": 4,
+     "late3h": 6,
+     "pctLate3h": 1.8,
+     "pctCancelled": 1.2,
+     "avgDelayMin": 31,
+     "country": "France"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Barcelona",
+     "flights": 1329,
+     "cancelled": 6,
+     "late3h": 10,
+     "pctLate3h": 0.75,
+     "pctCancelled": 0.45,
+     "avgDelayMin": 23,
+     "country": "Spain"
+    },
+    {
+     "name": "Palma de Mallorca",
+     "flights": 1289,
+     "cancelled": 7,
+     "late3h": 12,
+     "pctLate3h": 0.92,
+     "pctCancelled": 0.54,
+     "avgDelayMin": 25.4,
+     "country": "Spain"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1267,
+     "cancelled": 36,
+     "late3h": 7,
+     "pctLate3h": 0.54,
+     "pctCancelled": 2.76,
+     "avgDelayMin": 15.1,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Alicante",
+     "flights": 1230,
+     "cancelled": 6,
+     "late3h": 14,
+     "pctLate3h": 1.13,
+     "pctCancelled": 0.49,
+     "avgDelayMin": 23.7,
+     "country": "Spain"
+    },
+    {
+     "name": "Bucharest (Otopeni)",
+     "flights": 1168,
+     "cancelled": 9,
+     "late3h": 4,
+     "pctLate3h": 0.34,
+     "pctCancelled": 0.76,
+     "avgDelayMin": 15,
+     "country": "Romania"
+    }
+   ],
+   "routeCount": 53,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 3612,
+     "cancelled": 45,
+     "late3h": 38,
+     "pctLate3h": 1.04,
+     "pctCancelled": 1.23,
+     "avgDelayMin": 16.5
+    },
+    {
+     "month": "202602",
+     "flights": 3570,
+     "cancelled": 20,
+     "late3h": 11,
+     "pctLate3h": 0.3,
+     "pctCancelled": 0.56,
+     "avgDelayMin": 11.1
+    },
+    {
+     "month": "202603",
+     "flights": 4073,
+     "cancelled": 28,
+     "late3h": 24,
+     "pctLate3h": 0.59,
+     "pctCancelled": 0.68,
+     "avgDelayMin": 12.5
+    },
+    {
+     "month": "202604",
+     "flights": 4691,
+     "cancelled": 23,
+     "late3h": 14,
+     "pctLate3h": 0.3,
+     "pctCancelled": 0.49,
+     "avgDelayMin": 10.2
+    },
+    {
+     "month": "202605",
+     "flights": 5067,
+     "cancelled": 14,
+     "late3h": 15,
+     "pctLate3h": 0.29,
+     "pctCancelled": 0.28,
+     "avgDelayMin": 13.3
+    },
+    {
+     "month": "202606",
+     "flights": 5050,
+     "cancelled": 17,
+     "late3h": 38,
+     "pctLate3h": 0.75,
+     "pctCancelled": 0.34,
+     "avgDelayMin": 21.8
+    },
+    {
+     "month": "202607",
+     "flights": 5240,
+     "cancelled": 32,
+     "late3h": 36,
+     "pctLate3h": 0.68,
+     "pctCancelled": 0.61,
+     "avgDelayMin": 21.8
+    },
+    {
+     "month": "202608",
+     "flights": 5212,
+     "cancelled": 85,
+     "late3h": 71,
+     "pctLate3h": 1.36,
+     "pctCancelled": 1.6,
+     "avgDelayMin": 26.7
+    },
+    {
+     "month": "202609",
+     "flights": 4939,
+     "cancelled": 97,
+     "late3h": 35,
+     "pctLate3h": 0.7,
+     "pctCancelled": 1.93,
+     "avgDelayMin": 18.6
+    },
+    {
+     "month": "202610",
+     "flights": 4913,
+     "cancelled": 32,
+     "late3h": 39,
+     "pctLate3h": 0.79,
+     "pctCancelled": 0.65,
+     "avgDelayMin": 20.8
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.7,
+    "pctCancelled": 0.43
+   }
+  },
+  {
+   "slug": "stansted",
+   "name": "Stansted",
+   "arrivals": {
+    "name": "Stansted",
+    "flights": 78267,
+    "cancelled": 510,
+    "late3h": 654,
+    "pctLate3h": 0.84,
+    "pctCancelled": 0.65,
+    "avgDelayMin": 18.2
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 78226,
+    "cancelled": 353,
+    "late3h": 367,
+    "pctLate3h": 0.47,
+    "pctCancelled": 0.45,
+    "avgDelayMin": 17.2
+   },
+   "rank": 14,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "Ryanair",
+     "flights": 62217,
+     "cancelled": 317,
+     "late3h": 572,
+     "pctLate3h": 0.92,
+     "pctCancelled": 0.51,
+     "avgDelayMin": 18.7
+    },
+    {
+     "name": "Jet2",
+     "flights": 6850,
+     "cancelled": 26,
+     "late3h": 49,
+     "pctLate3h": 0.71,
+     "pctCancelled": 0.38,
+     "avgDelayMin": 21.5
+    },
+    {
+     "name": "easyJet",
+     "flights": 2806,
+     "cancelled": 34,
+     "late3h": 6,
+     "pctLate3h": 0.21,
+     "pctCancelled": 1.2,
+     "avgDelayMin": 10
+    },
+    {
+     "name": "Pegasus",
+     "flights": 2322,
+     "cancelled": 36,
+     "late3h": 2,
+     "pctLate3h": 0.09,
+     "pctCancelled": 1.53,
+     "avgDelayMin": 12.4
+    },
+    {
+     "name": "AJet",
+     "flights": 1007,
+     "cancelled": 14,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 1.37,
+     "avgDelayMin": 5.9
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Dubai",
+     "flights": 473,
+     "cancelled": 35,
+     "late3h": 0,
+     "pctLate3h": 0.08,
+     "pctCancelled": 6.89,
+     "avgDelayMin": 13.8,
+     "country": "United Arab Emirates"
+    },
+    {
+     "name": "Dubrovnik",
+     "flights": 340,
+     "cancelled": 14,
+     "late3h": 3,
+     "pctLate3h": 0.88,
+     "pctCancelled": 3.95,
+     "avgDelayMin": 16.6,
+     "country": "Croatia"
+    },
+    {
+     "name": "Istanbul",
+     "flights": 437,
+     "cancelled": 22,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 4.79,
+     "avgDelayMin": 5.5,
+     "country": "Turkey"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 383,
+     "cancelled": 18,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 4.49,
+     "avgDelayMin": 10.1,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Gdansk",
+     "flights": 659,
+     "cancelled": 17,
+     "late3h": 5,
+     "pctLate3h": 0.74,
+     "pctCancelled": 2.51,
+     "avgDelayMin": 13.6,
+     "country": "Poland"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Dublin",
+     "flights": 2540,
+     "cancelled": 2,
+     "late3h": 17,
+     "pctLate3h": 0.67,
+     "pctCancelled": 0.08,
+     "avgDelayMin": 15.5,
+     "country": "Ireland"
+    },
+    {
+     "name": "Istanbul (Sabiha Gokcen)",
+     "flights": 2441,
+     "cancelled": 21,
+     "late3h": 2,
+     "pctLate3h": 0.08,
+     "pctCancelled": 0.85,
+     "avgDelayMin": 10,
+     "country": "Turkey"
+    },
+    {
+     "name": "Edinburgh",
+     "flights": 1780,
+     "cancelled": 16,
+     "late3h": 15,
+     "pctLate3h": 0.84,
+     "pctCancelled": 0.89,
+     "avgDelayMin": 15.1,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Belfast International",
+     "flights": 1629,
+     "cancelled": 9,
+     "late3h": 9,
+     "pctLate3h": 0.55,
+     "pctCancelled": 0.55,
+     "avgDelayMin": 11.2,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Rome (Ciampino)",
+     "flights": 1359,
+     "cancelled": 5,
+     "late3h": 6,
+     "pctLate3h": 0.44,
+     "pctCancelled": 0.37,
+     "avgDelayMin": 10.4,
+     "country": "Italy"
+    }
+   ],
+   "routeCount": 88,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 5907,
+     "cancelled": 37,
+     "late3h": 54,
+     "pctLate3h": 0.91,
+     "pctCancelled": 0.62,
+     "avgDelayMin": 16.2
+    },
+    {
+     "month": "202602",
+     "flights": 6179,
+     "cancelled": 35,
+     "late3h": 29,
+     "pctLate3h": 0.46,
+     "pctCancelled": 0.56,
+     "avgDelayMin": 11.2
+    },
+    {
+     "month": "202603",
+     "flights": 7043,
+     "cancelled": 69,
+     "late3h": 17,
+     "pctLate3h": 0.25,
+     "pctCancelled": 0.97,
+     "avgDelayMin": 9.9
+    },
+    {
+     "month": "202604",
+     "flights": 7928,
+     "cancelled": 25,
+     "late3h": 21,
+     "pctLate3h": 0.26,
+     "pctCancelled": 0.31,
+     "avgDelayMin": 10.8
+    },
+    {
+     "month": "202605",
+     "flights": 8439,
+     "cancelled": 9,
+     "late3h": 30,
+     "pctLate3h": 0.36,
+     "pctCancelled": 0.11,
+     "avgDelayMin": 12.8
+    },
+    {
+     "month": "202606",
+     "flights": 8268,
+     "cancelled": 21,
+     "late3h": 86,
+     "pctLate3h": 1.04,
+     "pctCancelled": 0.25,
+     "avgDelayMin": 25
+    },
+    {
+     "month": "202607",
+     "flights": 8826,
+     "cancelled": 61,
+     "late3h": 94,
+     "pctLate3h": 1.06,
+     "pctCancelled": 0.69,
+     "avgDelayMin": 23.3
+    },
+    {
+     "month": "202608",
+     "flights": 8991,
+     "cancelled": 45,
+     "late3h": 140,
+     "pctLate3h": 1.56,
+     "pctCancelled": 0.5,
+     "avgDelayMin": 26.1
+    },
+    {
+     "month": "202609",
+     "flights": 8447,
+     "cancelled": 131,
+     "late3h": 110,
+     "pctLate3h": 1.3,
+     "pctCancelled": 1.53,
+     "avgDelayMin": 21.3
+    },
+    {
+     "month": "202610",
+     "flights": 8239,
+     "cancelled": 77,
+     "late3h": 74,
+     "pctLate3h": 0.89,
+     "pctCancelled": 0.93,
+     "avgDelayMin": 20.2
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.63,
+    "pctCancelled": 0.36
+   }
+  },
+  {
+   "slug": "manchester",
+   "name": "Manchester",
+   "arrivals": {
+    "name": "Manchester",
+    "flights": 80344,
+    "cancelled": 1241,
+    "late3h": 638,
+    "pctLate3h": 0.79,
+    "pctCancelled": 1.52,
+    "avgDelayMin": 21.5
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 80292,
+    "cancelled": 1181,
+    "late3h": 544,
+    "pctLate3h": 0.68,
+    "pctCancelled": 1.45,
+    "avgDelayMin": 20.9
+   },
+   "rank": 6,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "Ryanair",
+     "flights": 22781,
+     "cancelled": 72,
+     "late3h": 196,
+     "pctLate3h": 0.86,
+     "pctCancelled": 0.32,
+     "avgDelayMin": 19.9
+    },
+    {
+     "name": "easyJet",
+     "flights": 17678,
+     "cancelled": 283,
+     "late3h": 168,
+     "pctLate3h": 0.95,
+     "pctCancelled": 1.58,
+     "avgDelayMin": 28.7
+    },
+    {
+     "name": "Jet2",
+     "flights": 10542,
+     "cancelled": 58,
+     "late3h": 136,
+     "pctLate3h": 1.29,
+     "pctCancelled": 0.55,
+     "avgDelayMin": 34.7
+    },
+    {
+     "name": "Aer Lingus",
+     "flights": 3481,
+     "cancelled": 46,
+     "late3h": 20,
+     "pctLate3h": 0.57,
+     "pctCancelled": 1.3,
+     "avgDelayMin": 13.2
+    },
+    {
+     "name": "Loganair",
+     "flights": 2482,
+     "cancelled": 111,
+     "late3h": 8,
+     "pctLate3h": 0.33,
+     "pctCancelled": 4.28,
+     "avgDelayMin": 9.5
+    },
+    {
+     "name": "British Airways",
+     "flights": 2043,
+     "cancelled": 22,
+     "late3h": 6,
+     "pctLate3h": 0.29,
+     "pctCancelled": 1.07,
+     "avgDelayMin": 15.1
+    },
+    {
+     "name": "Lufthansa",
+     "flights": 1663,
+     "cancelled": 59,
+     "late3h": 1,
+     "pctLate3h": 0.06,
+     "pctCancelled": 3.43,
+     "avgDelayMin": 10.8
+    },
+    {
+     "name": "KLM",
+     "flights": 1643,
+     "cancelled": 38,
+     "late3h": 4,
+     "pctLate3h": 0.26,
+     "pctCancelled": 2.26,
+     "avgDelayMin": 10.7
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Southampton",
+     "flights": 351,
+     "cancelled": 37,
+     "late3h": 1,
+     "pctLate3h": 0.2,
+     "pctCancelled": 9.54,
+     "avgDelayMin": 6.3,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Doha Hamad",
+     "flights": 835,
+     "cancelled": 65,
+     "late3h": 5,
+     "pctLate3h": 0.62,
+     "pctCancelled": 7.22,
+     "avgDelayMin": 10.2,
+     "country": "Qatar"
+    },
+    {
+     "name": "Antalya",
+     "flights": 1512,
+     "cancelled": 111,
+     "late3h": 13,
+     "pctLate3h": 0.88,
+     "pctCancelled": 6.84,
+     "avgDelayMin": 28.7,
+     "country": "Turkey"
+    },
+    {
+     "name": "Abu Dhabi International",
+     "flights": 585,
+     "cancelled": 48,
+     "late3h": 0,
+     "pctLate3h": 0.09,
+     "pctCancelled": 7.58,
+     "avgDelayMin": 19.9,
+     "country": "United Arab Emirates"
+    },
+    {
+     "name": "Berlin Brandenburg",
+     "flights": 661,
+     "cancelled": 29,
+     "late3h": 1,
+     "pctLate3h": 0.15,
+     "pctCancelled": 4.2,
+     "avgDelayMin": 19.8,
+     "country": "Germany"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Dublin",
+     "flights": 4268,
+     "cancelled": 15,
+     "late3h": 22,
+     "pctLate3h": 0.51,
+     "pctCancelled": 0.35,
+     "avgDelayMin": 14.5,
+     "country": "Ireland"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 2977,
+     "cancelled": 76,
+     "late3h": 12,
+     "pctLate3h": 0.39,
+     "pctCancelled": 2.49,
+     "avgDelayMin": 19,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Paris (Charles de Gaulle)",
+     "flights": 2291,
+     "cancelled": 39,
+     "late3h": 11,
+     "pctLate3h": 0.47,
+     "pctCancelled": 1.67,
+     "avgDelayMin": 22,
+     "country": "France"
+    },
+    {
+     "name": "Alicante",
+     "flights": 2230,
+     "cancelled": 4,
+     "late3h": 27,
+     "pctLate3h": 1.21,
+     "pctCancelled": 0.18,
+     "avgDelayMin": 26.5,
+     "country": "Spain"
+    },
+    {
+     "name": "Heathrow",
+     "flights": 2040,
+     "cancelled": 21,
+     "late3h": 6,
+     "pctLate3h": 0.29,
+     "pctCancelled": 1.02,
+     "avgDelayMin": 15.1,
+     "country": "United Kingdom"
+    }
+   ],
+   "routeCount": 81,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 6124,
+     "cancelled": 123,
+     "late3h": 70,
+     "pctLate3h": 1.15,
+     "pctCancelled": 1.97,
+     "avgDelayMin": 20.5
+    },
+    {
+     "month": "202602",
+     "flights": 6156,
+     "cancelled": 54,
+     "late3h": 34,
+     "pctLate3h": 0.55,
+     "pctCancelled": 0.87,
+     "avgDelayMin": 18.5
+    },
+    {
+     "month": "202603",
+     "flights": 7135,
+     "cancelled": 214,
+     "late3h": 33,
+     "pctLate3h": 0.46,
+     "pctCancelled": 2.91,
+     "avgDelayMin": 13.9
+    },
+    {
+     "month": "202604",
+     "flights": 7832,
+     "cancelled": 81,
+     "late3h": 37,
+     "pctLate3h": 0.47,
+     "pctCancelled": 1.02,
+     "avgDelayMin": 12.9
+    },
+    {
+     "month": "202605",
+     "flights": 8571,
+     "cancelled": 32,
+     "late3h": 35,
+     "pctLate3h": 0.41,
+     "pctCancelled": 0.37,
+     "avgDelayMin": 17.1
+    },
+    {
+     "month": "202606",
+     "flights": 8622,
+     "cancelled": 99,
+     "late3h": 60,
+     "pctLate3h": 0.69,
+     "pctCancelled": 1.14,
+     "avgDelayMin": 23.7
+    },
+    {
+     "month": "202607",
+     "flights": 9269,
+     "cancelled": 156,
+     "late3h": 108,
+     "pctLate3h": 1.17,
+     "pctCancelled": 1.66,
+     "avgDelayMin": 28.1
+    },
+    {
+     "month": "202608",
+     "flights": 9351,
+     "cancelled": 144,
+     "late3h": 108,
+     "pctLate3h": 1.15,
+     "pctCancelled": 1.52,
+     "avgDelayMin": 28.2
+    },
+    {
+     "month": "202609",
+     "flights": 8721,
+     "cancelled": 219,
+     "late3h": 93,
+     "pctLate3h": 1.06,
+     "pctCancelled": 2.45,
+     "avgDelayMin": 25.5
+    },
+    {
+     "month": "202610",
+     "flights": 8563,
+     "cancelled": 119,
+     "late3h": 61,
+     "pctLate3h": 0.72,
+     "pctCancelled": 1.37,
+     "avgDelayMin": 21.7
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.8,
+    "pctCancelled": 1.06
+   }
+  },
+  {
+   "slug": "newcastle",
+   "name": "Newcastle",
+   "arrivals": {
+    "name": "Newcastle",
+    "flights": 17484,
+    "cancelled": 115,
+    "late3h": 85,
+    "pctLate3h": 0.48,
+    "pctCancelled": 0.65,
+    "avgDelayMin": 16
+   },
+   "departures": {
+    "name": "departures",
+    "flights": 17527,
+    "cancelled": 128,
+    "late3h": 76,
+    "pctLate3h": 0.43,
+    "pctCancelled": 0.73,
+    "avgDelayMin": 13.7
+   },
+   "rank": 16,
+   "of": 17,
+   "airlines": [
+    {
+     "name": "Jet2",
+     "flights": 3946,
+     "cancelled": 3,
+     "late3h": 19,
+     "pctLate3h": 0.48,
+     "pctCancelled": 0.08,
+     "avgDelayMin": 16.1
+    },
+    {
+     "name": "Ryanair",
+     "flights": 3402,
+     "cancelled": 9,
+     "late3h": 16,
+     "pctLate3h": 0.47,
+     "pctCancelled": 0.26,
+     "avgDelayMin": 12.9
+    },
+    {
+     "name": "easyJet",
+     "flights": 2708,
+     "cancelled": 28,
+     "late3h": 11,
+     "pctLate3h": 0.41,
+     "pctCancelled": 1.02,
+     "avgDelayMin": 15.5
+    },
+    {
+     "name": "TUI",
+     "flights": 2109,
+     "cancelled": 1,
+     "late3h": 25,
+     "pctLate3h": 1.18,
+     "pctCancelled": 0.05,
+     "avgDelayMin": 35.8
+    },
+    {
+     "name": "British Airways",
+     "flights": 1499,
+     "cancelled": 20,
+     "late3h": 1,
+     "pctLate3h": 0.06,
+     "pctCancelled": 1.32,
+     "avgDelayMin": 10.9
+    },
+    {
+     "name": "KLM",
+     "flights": 1302,
+     "cancelled": 19,
+     "late3h": 6,
+     "pctLate3h": 0.46,
+     "pctCancelled": 1.44,
+     "avgDelayMin": 11.4
+    }
+   ],
+   "worstRoutes": [
+    {
+     "name": "Bristol",
+     "flights": 487,
+     "cancelled": 12,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 2.4,
+     "avgDelayMin": 12.9,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1435,
+     "cancelled": 22,
+     "late3h": 8,
+     "pctLate3h": 0.56,
+     "pctCancelled": 1.51,
+     "avgDelayMin": 11.3,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Southampton",
+     "flights": 489,
+     "cancelled": 6,
+     "late3h": 1,
+     "pctLate3h": 0.2,
+     "pctCancelled": 1.21,
+     "avgDelayMin": 6.5,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Heathrow",
+     "flights": 1499,
+     "cancelled": 20,
+     "late3h": 1,
+     "pctLate3h": 0.06,
+     "pctCancelled": 1.32,
+     "avgDelayMin": 10.9,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Tenerife South",
+     "flights": 678,
+     "cancelled": 2,
+     "late3h": 5,
+     "pctLate3h": 0.73,
+     "pctCancelled": 0.29,
+     "avgDelayMin": 16.5,
+     "country": "Spain (Canary Islands)"
+    }
+   ],
+   "busiestRoutes": [
+    {
+     "name": "Heathrow",
+     "flights": 1499,
+     "cancelled": 20,
+     "late3h": 1,
+     "pctLate3h": 0.06,
+     "pctCancelled": 1.32,
+     "avgDelayMin": 10.9,
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Amsterdam",
+     "flights": 1435,
+     "cancelled": 22,
+     "late3h": 8,
+     "pctLate3h": 0.56,
+     "pctCancelled": 1.51,
+     "avgDelayMin": 11.3,
+     "country": "Netherlands"
+    },
+    {
+     "name": "Alicante",
+     "flights": 941,
+     "cancelled": 2,
+     "late3h": 5,
+     "pctLate3h": 0.53,
+     "pctCancelled": 0.21,
+     "avgDelayMin": 14.3,
+     "country": "Spain"
+    },
+    {
+     "name": "Dublin",
+     "flights": 928,
+     "cancelled": 2,
+     "late3h": 6,
+     "pctLate3h": 0.64,
+     "pctCancelled": 0.22,
+     "avgDelayMin": 12.4,
+     "country": "Ireland"
+    },
+    {
+     "name": "Paris (Charles de Gaulle)",
+     "flights": 865,
+     "cancelled": 6,
+     "late3h": 0,
+     "pctLate3h": 0,
+     "pctCancelled": 0.69,
+     "avgDelayMin": 12.9,
+     "country": "France"
+    }
+   ],
+   "routeCount": 15,
+   "byMonth": [
+    {
+     "month": "202601",
+     "flights": 1136,
+     "cancelled": 1,
+     "late3h": 11,
+     "pctLate3h": 0.97,
+     "pctCancelled": 0.09,
+     "avgDelayMin": 15
+    },
+    {
+     "month": "202602",
+     "flights": 1148,
+     "cancelled": 7,
+     "late3h": 5,
+     "pctLate3h": 0.44,
+     "pctCancelled": 0.61,
+     "avgDelayMin": 8.9
+    },
+    {
+     "month": "202603",
+     "flights": 1433,
+     "cancelled": 19,
+     "late3h": 3,
+     "pctLate3h": 0.2,
+     "pctCancelled": 1.31,
+     "avgDelayMin": 9.8
+    },
+    {
+     "month": "202604",
+     "flights": 1669,
+     "cancelled": 10,
+     "late3h": 2,
+     "pctLate3h": 0.12,
+     "pctCancelled": 0.6,
+     "avgDelayMin": 9.4
+    },
+    {
+     "month": "202605",
+     "flights": 1980,
+     "cancelled": 4,
+     "late3h": 5,
+     "pctLate3h": 0.25,
+     "pctCancelled": 0.2,
+     "avgDelayMin": 14
+    },
+    {
+     "month": "202606",
+     "flights": 1988,
+     "cancelled": 11,
+     "late3h": 4,
+     "pctLate3h": 0.2,
+     "pctCancelled": 0.55,
+     "avgDelayMin": 19.6
+    },
+    {
+     "month": "202607",
+     "flights": 2023,
+     "cancelled": 10,
+     "late3h": 14,
+     "pctLate3h": 0.69,
+     "pctCancelled": 0.49,
+     "avgDelayMin": 21.4
+    },
+    {
+     "month": "202608",
+     "flights": 2101,
+     "cancelled": 14,
+     "late3h": 17,
+     "pctLate3h": 0.81,
+     "pctCancelled": 0.66,
+     "avgDelayMin": 20.1
+    },
+    {
+     "month": "202609",
+     "flights": 2044,
+     "cancelled": 28,
+     "late3h": 14,
+     "pctLate3h": 0.68,
+     "pctCancelled": 1.35,
+     "avgDelayMin": 18.7
+    },
+    {
+     "month": "202610",
+     "flights": 1962,
+     "cancelled": 11,
+     "late3h": 10,
+     "pctLate3h": 0.51,
+     "pctCancelled": 0.56,
+     "avgDelayMin": 16.8
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "pctLate3h": 0.48,
+    "pctCancelled": 0.82
+   }
+  }
+ ]
+}
