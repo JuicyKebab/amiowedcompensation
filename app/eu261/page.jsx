@@ -27,7 +27,7 @@ export default function EU261() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">EU261 flight compensation, explained</h1>
-      <Byline className="mt-3" />
+      <Byline className="mt-3" updated="2026-12-26" />
       <p className="mt-4 text-lg text-slate-700">
         If your flight left the EU and landed 3+ hours late, or was cancelled on under 14 days&rsquo; notice, EU261 puts
         you in line for {r.symbol}{r.bands.short}–{r.symbol}{r.bands.long}, set by distance, unless the cause was
@@ -48,7 +48,7 @@ export default function EU261() {
       <p className="mt-6 text-sm text-slate-500">
         Compare with <Link href="/uk261" className="underline">UK261</Link> or see the <Link href="/uk261-vs-eu261" className="underline">UK261 vs EU261 differences</Link>. Source: <a className="underline" href={r.source} rel="nofollow">EU Reg 261/2004</a>.
       </p>
-      <JsonLd data={articleJsonLd({ url: absoluteUrl("/eu261/"), headline: "EU261 flight compensation, explained", description: metadata.description, modified: VERIFIED })} />
+      <JsonLd data={articleJsonLd({ url: absoluteUrl("/eu261/"), headline: "EU261 flight compensation, explained", description: metadata.description, modified: "2026-12-26" })} />
       <JsonLd data={breadcrumbJsonLd(trail)} />
       <JsonLd data={faqJsonLd(faqs)} />
     </div>
