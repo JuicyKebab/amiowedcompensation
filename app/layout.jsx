@@ -1,9 +1,11 @@
+import "vanilla-cookieconsent/dist/cookieconsent.css";
 import "./globals.css";
 import "./_wayfind/site.css";
 import Link from "next/link";
 import { Chivo_Mono } from "next/font/google";
 import Nav from "./_wayfind/Nav";
 import JsonLd from "@/components/JsonLd";
+import CookieConsent from "@/components/CookieConsent";
 import { SITE } from "@/lib/site";
 import { organizationJsonLd } from "@/lib/schema";
 
@@ -93,6 +95,7 @@ export default function RootLayout({ children }) {
           </div>
         </footer>
         <JsonLd data={organizationJsonLd()} />
+        <CookieConsent />
       </body>
     </html>
   );
